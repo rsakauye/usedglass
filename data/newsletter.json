@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "note": "Data hook for the weekly Kit broadcast; regenerated daily.",
  "fx": {
   "USD": {
@@ -46,7 +46,7 @@
    "url": "https://www.ebay.com/itm/800387827859?_skw=Leica+Q3&hash=itemba5ad50893:g:P-MAAeSwmaVqYIll",
    "price": 30.51,
    "currency": "USD",
-   "as_of": "2026-11-28T19:13:10+00:00",
+   "as_of": "2026-11-29T19:38:11+00:00",
    "rate": 1.4247,
    "goods_cad": 43.47,
    "ship_cad": 9.19,
@@ -70,7 +70,7 @@
    "url": "https://www.ebay.com/itm/800874525846?_skw=Nikon+Z9&hash=itemba77d77496:g:yCoAAeSww~1q6swq",
    "price": 25.19,
    "currency": "USD",
-   "as_of": "2026-11-28T19:13:10+00:00",
+   "as_of": "2026-11-29T19:38:11+00:00",
    "rate": 1.4247,
    "goods_cad": 35.89,
    "ship_cad": 9.19,
@@ -94,7 +94,7 @@
    "url": "https://www.ebay.com/itm/366834519639?_skw=Canon+EOS+R5+Mark+II&hash=item55690a8e57:g:JUcAAeSwJDtrBWGa",
    "price": 27.73,
    "currency": "USD",
-   "as_of": "2026-11-28T19:13:10+00:00",
+   "as_of": "2026-11-29T19:38:11+00:00",
    "rate": 1.4247,
    "goods_cad": 39.51,
    "ship_cad": 9.42,
@@ -118,7 +118,7 @@
    "url": "https://www.ebay.com/itm/387903320595?_skw=Sony+A7S+III&hash=item5a50d6f213:g:U~kAAeSwB9ZqzUGW",
    "price": 11.0,
    "currency": "USD",
-   "as_of": "2026-11-28T19:13:10+00:00",
+   "as_of": "2026-11-29T19:38:11+00:00",
    "rate": 1.4247,
    "goods_cad": 15.67,
    "ship_cad": 0.0,
@@ -142,7 +142,7 @@
    "url": "https://www.ebay.com/itm/236170303986?_skw=Sony+A7R+V&hash=item36fcd8d9f2:g:GAEAAOSw2Itk3B4o",
    "price": 38.0,
    "currency": "USD",
-   "as_of": "2026-11-28T19:13:10+00:00",
+   "as_of": "2026-11-29T19:38:11+00:00",
    "rate": 1.4247,
    "goods_cad": 54.14,
    "ship_cad": 15.14,
@@ -179,7 +179,7 @@
    "price_cad": 60.0,
    "deal_score": 100,
    "score_why": [
-    "59% below the median of 24 comparable listings",
+    "60% below the median of 25 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "model_name": "Pentax SPOTMATIC"
@@ -195,6 +195,19 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "model_name": "Pentax K1000"
+  },
+  {
+   "title": "Canon PowerShot ELPH SD1100 / Digital IXUS 80 IS 8.0MP Digital Camera - Silver",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/880160639261?hash=itemcceda9891d%3Ag%3AufEAAeSweIZrC26B&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 150.0,
+   "deal_score": 100,
+   "score_why": [
+    "48% below the median of 69 comparable listings",
+    "28% of the new price ($529); used ones this age typically sell around 75%",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "model_name": "Canon POWERSHOTELPH"
   },
   {
    "title": "Minolta XG-M (EX)(New Seals) used",
@@ -221,6 +234,18 @@
    "model_name": "Pentax 28mm f/2.8 (Pentax K)"
   },
   {
+   "title": "Pentax Spotmatic SPII + SMC Takumar 55mm f1.8 (BGN) used",
+   "dealer": "McBain Camera",
+   "url": "https://www.mcbaincamera.com/productdetail.php?mcbain_id=U8908143",
+   "price_cad": 69.99,
+   "deal_score": 100,
+   "score_why": [
+    "53% below the median of 25 comparable listings",
+    "looks like a kit or a different version, so it is only compared with similar listings"
+   ],
+   "model_name": "Pentax SPOTMATIC"
+  },
+  {
    "title": "Minolta XG-M 35mm SLR Film Camera 80-200mm f/4 Macro Zoom Lens Tested Working",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/820337705847?hash=itembefff00377%3Ag%3A82YAAeSwiw9q8Wxn&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
@@ -231,18 +256,6 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "model_name": "Minolta XGM"
-  },
-  {
-   "title": "Pentax Spotmatic SPII + SMC Takumar 55mm f1.8 (BGN) used",
-   "dealer": "McBain Camera",
-   "url": "https://www.mcbaincamera.com/productdetail.php?mcbain_id=U8908143",
-   "price_cad": 69.99,
-   "deal_score": 100,
-   "score_why": [
-    "53% below the median of 24 comparable listings",
-    "looks like a kit or a different version, so it is only compared with similar listings"
-   ],
-   "model_name": "Pentax SPOTMATIC"
   },
   {
    "title": "Nikon FE 35mm Film SLR Camera Silver w/ AF Nikkor 50mm f/1.8D Lens & Lowepro Bag",
@@ -257,28 +270,16 @@
    "model_name": "Nikon FE"
   },
   {
-   "title": "Canon EF 75–300mm f/4-5.6",
+   "title": "Panasonic Lumix G Vario 45-150mm f/4-5.6",
    "dealer": "Gosselin Photo",
-   "url": "https://gosselinphoto.ca/products/canon-usage-7-canon-ef-75300mm-f-4-56-u108787",
-   "price_cad": 89.99,
+   "url": "https://gosselinphoto.ca/products/panasonic-usage-8-panasonic-lumix-g-vario-45-150mm-f-4-56-u108799",
+   "price_cad": 69.0,
    "deal_score": 100,
    "score_why": [
-    "50% below the median of 3 comparable listings",
+    "51% below the median of 3 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
-   "model_name": "Canon 75-300mm f/4-5.6 (Canon EF)"
-  },
-  {
-   "title": "Pentax ME Super with Tokina 28mm F2.8 Used Film Camera",
-   "dealer": "McBain Camera",
-   "url": "https://www.mcbaincamera.com/productdetail.php?mcbain_id=U1905430",
-   "price_cad": 99.99,
-   "deal_score": 100,
-   "score_why": [
-    "50% below the median of 19 comparable listings",
-    "looks like a kit or a different version, so it is only compared with similar listings"
-   ],
-   "model_name": "Pentax MESUPER"
+   "model_name": "Panasonic 45-150mm f/4-5.6 (Micro Four Thirds)"
   }
  ]
 }

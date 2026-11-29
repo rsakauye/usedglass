@@ -1,7 +1,7 @@
 {
- "week_start": "2026-11-21",
- "week_end": "2026-11-28",
- "generated_at": "2026-11-28T19:13:10+00:00",
+ "week_start": "2026-11-22",
+ "week_end": "2026-11-29",
+ "generated_at": "2026-11-29T19:38:11+00:00",
  "count": 25,
  "items": [
   {
@@ -50,21 +50,6 @@
    "model_path": null
   },
   {
-   "id": "ebay-73e8559c8a",
-   "title": "Nikon COOLPIX S4200 16.0MP Digital Camera - Black",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/206729053294?hash=item302203046e%3Ag%3A6igAAeSwdGVrCH1I&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "camera-nikon-coolpixs4200",
-   "model_name": "Nikon COOLPIXS4200",
-   "category": "camera",
-   "old_price": 199.99,
-   "new_price": 119.99,
-   "pct": 0.4,
-   "saved_cad": 80,
-   "drop_date": "2026-11-27",
-   "model_path": "/model/camera-nikon-coolpixs4200/"
-  },
-  {
    "id": "ebay-ce6deb6dab",
    "title": "Nikon F65 35mm Film SLR Camera w/ 28-80mm & 70-300mm AF Nikkor Lenses Tested",
    "dealer": "eBay (Canadian sellers)",
@@ -77,6 +62,21 @@
    "pct": 0.35,
    "saved_cad": 44.1,
    "drop_date": "2026-11-27",
+   "model_path": null
+  },
+  {
+   "id": "ebay-9bce12e9fb",
+   "title": "Nikon AF NIKKOR 50mm f/1.8 Manual Lens F",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/128199139363?hash=item1dd943a023%3Ag%3ArY8AAeSw40tq-3xf&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 144.99,
+   "new_price": 94.99,
+   "pct": 0.345,
+   "saved_cad": 50,
+   "drop_date": "2026-11-29",
    "model_path": null
   },
   {
@@ -230,21 +230,6 @@
    "model_path": "/model/lens-tamron-nikon-f-350mm-f-macro/"
   },
   {
-   "id": "ebay-fdf506ca80",
-   "title": "Canon Zoom Lens EF-S 55-250mm f/4-5.6 IS Telephoto Zoom Lens w/ Canon ET-60 Hood",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/840139393333?hash=itemc39c35c935%3Ag%3A5r4AAeSw9mFq%7EMnX&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-canon-canon-ef-55-250mm-f4-5_6-stab",
-   "model_name": "Canon 55-250mm f/4-5.6 STAB (Canon EF)",
-   "category": "lens",
-   "old_price": 139.99,
-   "new_price": 99.99,
-   "pct": 0.286,
-   "saved_cad": 40,
-   "drop_date": "2026-11-25",
-   "model_path": "/model/lens-canon-canon-ef-55-250mm-f4-5_6-stab/"
-  },
-  {
    "id": "ebay-2d2c9d8e9c",
    "title": "Sigma 28-200mm/f4-5.6 Macro Lens for Pentax KA/KPR Mount",
    "dealer": "eBay (Canadian sellers)",
@@ -258,6 +243,21 @@
    "saved_cad": 27.75,
    "drop_date": "2026-11-26",
    "model_path": "/model/lens-sigma-pentax-k-28-200mm-f4-5_6-macro/"
+  },
+  {
+   "id": "ebay-fdbc0d3f72",
+   "title": "Canon Sure Shot 105u Date 35mm Point and Shoot Film Camera",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/800978059972?hash=itemba7e0342c4%3Ag%3AsXQAAeSwE%7EprCxaV&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 120,
+   "new_price": 86,
+   "pct": 0.283,
+   "saved_cad": 34,
+   "drop_date": "2026-11-29",
+   "model_path": null
   },
   {
    "id": "ebay-febf6d98dc",
@@ -275,19 +275,19 @@
    "model_path": null
   },
   {
-   "id": "ebay-5b7169533a",
-   "title": "Nikon COOLPIX 8700 8.0MP Digital Camera 8x Optical Zoom",
+   "id": "ebay-379f3c47ac",
+   "title": "pentax k1000 camera",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/117525124243?hash=item1b5d0b1493%3Ag%3A%7EOMAAeSwhfxq-wfy&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "camera-nikon-coolpix8700",
-   "model_name": "Nikon COOLPIX8700",
+   "url": "https://www.ebay.ca/itm/900121572897?hash=itemd1936d3621%3Ag%3Ak98AAeSwm%7E5rBy9K&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-pentax-k1000",
+   "model_name": "Pentax K1000",
    "category": "camera",
-   "old_price": 445,
-   "new_price": 325,
-   "pct": 0.27,
-   "saved_cad": 120,
-   "drop_date": "2026-11-25",
-   "model_path": "/model/camera-nikon-coolpix8700/"
+   "old_price": 275,
+   "new_price": 200,
+   "pct": 0.273,
+   "saved_cad": 75,
+   "drop_date": "2026-11-29",
+   "model_path": "/model/camera-pentax-k1000/"
   },
   {
    "id": "ebay-d0af769baa",
@@ -301,21 +301,6 @@
    "new_price": 125,
    "pct": 0.265,
    "saved_cad": 45,
-   "drop_date": "2026-11-23",
-   "model_path": null
-  },
-  {
-   "id": "ebay-5c0d17490a",
-   "title": "Sony Cyber-shot 7.2 mega pixels model DSC-W35",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/960197693979?hash=itemdf903e121b%3Ag%3AS6MAAeSwx0lq-PY6&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 155,
-   "new_price": 114,
-   "pct": 0.265,
-   "saved_cad": 41,
    "drop_date": "2026-11-23",
    "model_path": null
   },
@@ -350,21 +335,6 @@
    "model_path": null
   },
   {
-   "id": "ebay-245449ce62",
-   "title": "Panasonic Lumix DMC-FZ28 Digital Camera Used Tested",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/117505790512?hash=item1b5be41230%3Ag%3ADJ0AAeSwpg1obbNC&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 141.15,
-   "new_price": 105,
-   "pct": 0.256,
-   "saved_cad": 36.15,
-   "drop_date": "2026-11-26",
-   "model_path": null
-  },
-  {
    "id": "ebay-379b564d1a",
    "title": "Canon EOS Rebel T7 DSLR Camera Bundle – 18-135mm Lens + Flash + Accessories",
    "dealer": "eBay (Canadian sellers)",
@@ -377,6 +347,36 @@
    "pct": 0.255,
    "saved_cad": 120,
    "drop_date": "2026-11-28",
+   "model_path": null
+  },
+  {
+   "id": "ebay-acdf5d24b9",
+   "title": "Vintage Bauer C1 Super 8 Movie Camera Schneider Kreuznach Lens West Germany Case",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/860030297411?hash=itemc83dcce543%3Ag%3ACGAAAeSwvJVqynWA&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 199,
+   "new_price": 149,
+   "pct": 0.251,
+   "saved_cad": 50,
+   "drop_date": "2026-11-29",
+   "model_path": null
+  },
+  {
+   "id": "ebay-7c9096cc8b",
+   "title": "Leica R4s with Summicron-R 50mm fs Lens",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/198824081289?hash=item2e4ad6b789%3Ag%3APXAAAeSw4PVrBu6X&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 800,
+   "new_price": 600,
+   "pct": 0.25,
+   "saved_cad": 200,
+   "drop_date": "2026-11-26",
    "model_path": null
   }
  ]

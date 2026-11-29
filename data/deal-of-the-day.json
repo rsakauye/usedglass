@@ -1002,5 +1002,32 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-11-28T19:13:10+00:00",
   "date": "2026-11-28"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-fe09033705",
+  "title": "Canon PowerShot ELPH SD1100 / Digital IXUS 80 IS 8.0MP Digital Camera - Silver",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/880160639261?hash=itemcceda9891d%3Ag%3AufEAAeSweIZrC26B&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 150.0,
+  "comp_median": 289.99,
+  "comps": 69,
+  "model_key": "camera-canon-powershotelph",
+  "model_name": "Canon POWERSHOTELPH",
+  "condition": null,
+  "reasons": [
+   "48% below the median of 69 comparable listings"
+  ],
+  "score": 66.3,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "48% below the median of 69 comparable listings",
+   "28% of the new price ($529); used ones this age typically sell around 75%",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-11-29T19:38:11+00:00",
+  "date": "2026-11-29"
  }
 ]
