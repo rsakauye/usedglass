@@ -1,24 +1,9 @@
 {
- "week_start": "2026-11-22",
- "week_end": "2026-11-29",
- "generated_at": "2026-11-29T19:38:11+00:00",
+ "week_start": "2026-11-23",
+ "week_end": "2026-11-30",
+ "generated_at": "2026-12-01T00:31:27+00:00",
  "count": 25,
  "items": [
-  {
-   "id": "ebay-44bf8488fc",
-   "title": "tamron sp 60-300mm",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/237177500349?hash=item3738e172bd%3Ag%3AH%7EYAAeSwfTlrBHNq&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-tamron-60-300mm-f",
-   "model_name": "Tamron 60-300mm",
-   "category": "lens",
-   "old_price": 200,
-   "new_price": 90,
-   "pct": 0.55,
-   "saved_cad": 110,
-   "drop_date": "2026-11-23",
-   "model_path": "/model/lens-tamron-60-300mm-f/"
-  },
   {
    "id": "ebay-45ebd10089",
    "title": "TAMRON Telephoto Zoom Lens AF 70-300mm F4-5.6 Di LD MACRO 1:2 A17",
@@ -50,19 +35,19 @@
    "model_path": null
   },
   {
-   "id": "ebay-ce6deb6dab",
-   "title": "Nikon F65 35mm Film SLR Camera w/ 28-80mm & 70-300mm AF Nikkor Lenses Tested",
+   "id": "ebay-8d14c386b7",
+   "title": "Canon EOS 5D Mark III 22.3 MP Digital SLR Camera - Black (Body Only)",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/178523974336?hash=item2990dbaac0%3Ag%3AdtoAAeSwpT5qtMZu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
+   "url": "https://www.ebay.ca/itm/117533102214?hash=item1b5d84d086%3Ag%3A8DsAAeSwcolrAM6%7E&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-canon-5d-iii",
+   "model_name": "Canon 5D III",
    "category": "camera",
-   "old_price": 125.99,
-   "new_price": 81.89,
-   "pct": 0.35,
-   "saved_cad": 44.1,
-   "drop_date": "2026-11-27",
-   "model_path": null
+   "old_price": 700,
+   "new_price": 418.24,
+   "pct": 0.403,
+   "saved_cad": 281.76,
+   "drop_date": "2026-11-30",
+   "model_path": "/model/camera-canon-5d-iii/"
   },
   {
    "id": "ebay-9bce12e9fb",
@@ -95,36 +80,6 @@
    "model_path": "/model/camera-nikon-d5000/"
   },
   {
-   "id": "ebay-c463ddee61",
-   "title": "Canon EOS Rebel XS 1000D DSLR Camera Kit 18-55mm Lens BG-E5 Grip Charger Bag",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/366828506634?hash=item5568aece0a%3Ag%3Aq8cAAeSwDO1rAg%7EM&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 179.99,
-   "new_price": 119.99,
-   "pct": 0.333,
-   "saved_cad": 60,
-   "drop_date": "2026-11-24",
-   "model_path": null
-  },
-  {
-   "id": "ebay-d0a3cfb399",
-   "title": "Canon EOS Rebel T1i / EOS 500D 15.1MP camera w/ EF-S IS 18-55mm Lens + Charger",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/840159781242?hash=itemc39d6ce17a%3Ag%3A00oAAeSwqLprBJuV&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 149.99,
-   "new_price": 99.99,
-   "pct": 0.333,
-   "saved_cad": 50,
-   "drop_date": "2026-11-27",
-   "model_path": null
-  },
-  {
    "id": "ebay-94d2c8f66c",
    "title": "7 Artisians 7.5 Mm 1.28 Ed Sony E Mount",
    "dealer": "eBay (Canadian sellers)",
@@ -138,6 +93,66 @@
    "saved_cad": 40,
    "drop_date": "2026-11-27",
    "model_path": null
+  },
+  {
+   "id": "ebay-b9ccda05e4",
+   "title": "nikon coolpix p100 10.3MP Full HD Digital Camera",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/168894002618?hash=item2752ddf5ba%3Ag%3AXJYAAeSw5xRrBZ3K&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-nikon-coolpixp100",
+   "model_name": "Nikon COOLPIXP100",
+   "category": "camera",
+   "old_price": 103,
+   "new_price": 70,
+   "pct": 0.32,
+   "saved_cad": 33,
+   "drop_date": "2026-11-30",
+   "model_path": "/model/camera-nikon-coolpixp100/"
+  },
+  {
+   "id": "ebay-65afcefa62",
+   "title": "Taron Chic Half Frame Camera",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/307248878067?hash=item478975d1f3%3Ag%3A7J8AAeSwcJxq3iWk&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 130,
+   "new_price": 90,
+   "pct": 0.308,
+   "saved_cad": 40,
+   "drop_date": "2026-11-30",
+   "model_path": null
+  },
+  {
+   "id": "ebay-fdf506ca80",
+   "title": "Canon Zoom Lens EF-S 55-250mm f/4-5.6 IS Telephoto Zoom Lens w/ Canon ET-60 Hood",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/840139393333?hash=itemc39c35c935%3Ag%3A5r4AAeSw9mFq%7EMnX&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-canon-canon-ef-55-250mm-f4-5_6-stab",
+   "model_name": "Canon 55-250mm f/4-5.6 STAB (Canon EF)",
+   "category": "lens",
+   "old_price": 129.99,
+   "new_price": 89.99,
+   "pct": 0.308,
+   "saved_cad": 40,
+   "drop_date": "2026-11-30",
+   "model_path": "/model/lens-canon-canon-ef-55-250mm-f4-5_6-stab/"
+  },
+  {
+   "id": "downtowncamera-fab53ba1ec",
+   "title": "CANON 50-300F4.5 L FD",
+   "dealer": "Downtown Camera",
+   "url": "https://downtowncamera.com/used-equipment",
+   "model_key": "lens-canon-canon-fd-50-300mm-f4_5",
+   "model_name": "Canon 50-300mm f/4.5 (Canon FD)",
+   "category": "lens",
+   "old_price": 2500,
+   "new_price": 1750,
+   "pct": 0.3,
+   "saved_cad": 750,
+   "drop_date": "2026-11-30",
+   "model_path": "/model/lens-canon-canon-fd-50-300mm-f4_5/"
   },
   {
    "id": "ebay-24ece7e7a1",
@@ -170,19 +185,34 @@
    "model_path": "/model/camera-canon-powershotsd3500/"
   },
   {
-   "id": "ebay-eb1dae62a3",
-   "title": "Olympus Stylus 7000 (u7000) 12MP Compact Digital Camera Bundle Tested Working!",
+   "id": "ebay-50ffd2cc74",
+   "title": "Minolta Maxxum 4 Dynax SLR Film Camera 28-80mm lens & Sigma 70-200mm 4-5.6",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/800930633333?hash=itemba7b2f9675%3Ag%3Ar0MAAeSwzfhq%7EJh1&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "url": "https://www.ebay.ca/itm/287732582483?hash=item42fe32c853%3Ag%3ApBQAAeSwtJ9q-mfR&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
    "model_key": null,
    "model_name": null,
    "category": "camera",
-   "old_price": 165,
-   "new_price": 117.15,
-   "pct": 0.29,
-   "saved_cad": 47.85,
-   "drop_date": "2026-11-27",
+   "old_price": 99.99,
+   "new_price": 69.99,
+   "pct": 0.3,
+   "saved_cad": 30,
+   "drop_date": "2026-11-30",
    "model_path": null
+  },
+  {
+   "id": "ebay-edda9cd22f",
+   "title": "Nikon z30 mirrorless camera, 16-50mm lens and vlogger kit",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/227626900439?hash=item34ff9edbd7%3Ag%3AA8gAAeSw9F5rAM%7E%7E&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-nikon-z30",
+   "model_name": "Nikon Z30",
+   "category": "camera",
+   "old_price": 850,
+   "new_price": 600,
+   "pct": 0.294,
+   "saved_cad": 250,
+   "drop_date": "2026-11-30",
+   "model_path": "/model/camera-nikon-z30/"
   },
   {
    "id": "ebay-b7e5d4e70c",
@@ -198,21 +228,6 @@
    "saved_cad": 65,
    "drop_date": "2026-11-25",
    "model_path": null
-  },
-  {
-   "id": "ebay-8d14c386b7",
-   "title": "Canon EOS 5D Mark III 22.3 MP Digital SLR Camera - Black (Body Only)",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/117533102214?hash=item1b5d84d086%3Ag%3A8DsAAeSwcolrAM6%7E&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "camera-canon-5d-iii",
-   "model_name": "Canon 5D III",
-   "category": "camera",
-   "old_price": 700,
-   "new_price": 499,
-   "pct": 0.287,
-   "saved_cad": 201,
-   "drop_date": "2026-11-27",
-   "model_path": "/model/camera-canon-5d-iii/"
   },
   {
    "id": "ebay-34f0632757",
@@ -245,21 +260,6 @@
    "model_path": "/model/lens-sigma-pentax-k-28-200mm-f4-5_6-macro/"
   },
   {
-   "id": "ebay-fdbc0d3f72",
-   "title": "Canon Sure Shot 105u Date 35mm Point and Shoot Film Camera",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/800978059972?hash=itemba7e0342c4%3Ag%3AsXQAAeSwE%7EprCxaV&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 120,
-   "new_price": 86,
-   "pct": 0.283,
-   "saved_cad": 34,
-   "drop_date": "2026-11-29",
-   "model_path": null
-  },
-  {
    "id": "ebay-febf6d98dc",
    "title": "Pentax Asahi K1000 35mm Camera + Case + 80-200mm Lens UNTESTED",
    "dealer": "eBay (Canadian sellers)",
@@ -288,21 +288,6 @@
    "saved_cad": 75,
    "drop_date": "2026-11-29",
    "model_path": "/model/camera-pentax-k1000/"
-  },
-  {
-   "id": "ebay-d0af769baa",
-   "title": "SONY CYBER-SHOT DSC-N2 10.1MP Y2K CCD DIGITAL CAMERA",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/206718080775?hash=item30215b9707%3Ag%3AgcYAAeSwfTlrAdqC&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 170,
-   "new_price": 125,
-   "pct": 0.265,
-   "saved_cad": 45,
-   "drop_date": "2026-11-23",
-   "model_path": null
   },
   {
    "id": "ebay-f9cd01d36c",
@@ -378,6 +363,21 @@
    "saved_cad": 200,
    "drop_date": "2026-11-26",
    "model_path": null
+  },
+  {
+   "id": "ebay-bc38b28cc6",
+   "title": "Nikon D800E 36.3MP Digital SLR DSLR Camera 3700 Shutter Count",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/128199135226?hash=item1dd9438ffa%3Ag%3ASM0AAeSwN0Bq-3vT&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-nikon-d800e",
+   "model_name": "Nikon D800E",
+   "category": "camera",
+   "old_price": 599.99,
+   "new_price": 449.99,
+   "pct": 0.25,
+   "saved_cad": 150,
+   "drop_date": "2026-11-30",
+   "model_path": "/model/camera-nikon-d800e/"
   }
  ]
 }

@@ -1,39 +1,39 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "note": "Data hook for the weekly Kit broadcast; regenerated daily.",
  "fx": {
   "USD": {
-   "date": "2026-11-27",
-   "rate": 1.4247,
-   "chg_7d": -0.0054,
-   "chg_30d": 0.015,
-   "text_30d": "The Canadian dollar weakened 1.5% against the USD over 30 days."
+   "date": "2026-11-30",
+   "rate": 1.4275,
+   "chg_7d": -0.0065,
+   "chg_30d": 0.0226,
+   "text_30d": "The Canadian dollar weakened 2.3% against the USD over 30 days."
   },
   "EUR": {
-   "date": "2026-11-27",
-   "rate": 1.5587,
-   "chg_7d": -0.0089,
-   "chg_30d": -0.0031,
+   "date": "2026-11-30",
+   "rate": 1.5536,
+   "chg_7d": -0.0087,
+   "chg_30d": -0.003,
    "text_30d": "The Canadian dollar strengthened 0.3% against the EUR over 30 days."
   },
   "GBP": {
-   "date": "2026-11-27",
-   "rate": 1.8669,
-   "chg_7d": -0.0053,
-   "chg_30d": -0.0002,
-   "text_30d": "The Canadian dollar is flat against the GBP over 30 days."
+   "date": "2026-11-30",
+   "rate": 1.8607,
+   "chg_7d": -0.0068,
+   "chg_30d": -0.0049,
+   "text_30d": "The Canadian dollar strengthened 0.5% against the GBP over 30 days."
   },
   "JPY": {
-   "date": "2026-11-27",
-   "rate": 0.00893,
-   "chg_7d": -0.0111,
-   "chg_30d": 0.0056,
-   "text_30d": "The Canadian dollar weakened 0.6% against the JPY over 30 days."
+   "date": "2026-11-30",
+   "rate": 0.00894,
+   "chg_7d": -0.01,
+   "chg_30d": 0.0079,
+   "text_30d": "The Canadian dollar weakened 0.8% against the JPY over 30 days."
   }
  },
- "fx_headline": "The Canadian dollar weakened 1.5% against the USD over 30 days.",
+ "fx_headline": "The Canadian dollar weakened 2.3% against the USD over 30 days.",
  "rate_moved": {
-  "status": "CAD moved 1.5% against the USD over 30 days, under the 2.5% threshold, so no price flags today.",
+  "status": "CAD moved 2.3% against the USD over 30 days, under the 2.5% threshold, so no price flags today.",
   "direction": null,
   "items": []
  },
@@ -46,18 +46,18 @@
    "url": "https://www.ebay.com/itm/800387827859?_skw=Leica+Q3&hash=itemba5ad50893:g:P-MAAeSwmaVqYIll",
    "price": 30.51,
    "currency": "USD",
-   "as_of": "2026-11-29T19:38:11+00:00",
-   "rate": 1.4247,
-   "goods_cad": 43.47,
-   "ship_cad": 9.19,
+   "as_of": "2026-12-01T00:31:27+00:00",
+   "rate": 1.4275,
+   "goods_cad": 43.55,
+   "ship_cad": 9.21,
    "brokerage_cad": 25.0,
-   "tax_cad": 2.63,
-   "landed_cad": 80.29,
+   "tax_cad": 2.64,
+   "landed_cad": 80.4,
    "tax_rate": 0.05,
    "ca_price": 10365.0,
    "ca_where": "The Camera Store",
    "ca_url": "https://thecamerastore.com/products/leica-q3",
-   "saving_cad": 10284.71,
+   "saving_cad": 10284.6,
    "saving_pct": 0.992,
    "flagged": true,
    "label": "Estimate: landed cost depends on your province, courier and the seller's shipping."
@@ -70,18 +70,18 @@
    "url": "https://www.ebay.com/itm/800874525846?_skw=Nikon+Z9&hash=itemba77d77496:g:yCoAAeSww~1q6swq",
    "price": 25.19,
    "currency": "USD",
-   "as_of": "2026-11-29T19:38:11+00:00",
-   "rate": 1.4247,
-   "goods_cad": 35.89,
-   "ship_cad": 9.19,
+   "as_of": "2026-12-01T00:31:27+00:00",
+   "rate": 1.4275,
+   "goods_cad": 35.96,
+   "ship_cad": 9.21,
    "brokerage_cad": 25.0,
-   "tax_cad": 2.25,
-   "landed_cad": 72.33,
+   "tax_cad": 2.26,
+   "landed_cad": 72.42,
    "tax_rate": 0.05,
    "ca_price": 6999.0,
    "ca_where": "The Camera Store",
    "ca_url": "https://thecamerastore.com/products/nikon-z9-body",
-   "saving_cad": 6926.67,
+   "saving_cad": 6926.58,
    "saving_pct": 0.99,
    "flagged": true,
    "label": "Estimate: landed cost depends on your province, courier and the seller's shipping."
@@ -94,18 +94,18 @@
    "url": "https://www.ebay.com/itm/366834519639?_skw=Canon+EOS+R5+Mark+II&hash=item55690a8e57:g:JUcAAeSwJDtrBWGa",
    "price": 27.73,
    "currency": "USD",
-   "as_of": "2026-11-29T19:38:11+00:00",
-   "rate": 1.4247,
-   "goods_cad": 39.51,
-   "ship_cad": 9.42,
+   "as_of": "2026-12-01T00:31:27+00:00",
+   "rate": 1.4275,
+   "goods_cad": 39.58,
+   "ship_cad": 9.44,
    "brokerage_cad": 25.0,
    "tax_cad": 2.45,
-   "landed_cad": 76.37,
+   "landed_cad": 76.47,
    "tax_rate": 0.05,
    "ca_price": 4999.0,
    "ca_where": "The Camera Store",
    "ca_url": "https://thecamerastore.com/products/canon-eos-r5-mark-ii",
-   "saving_cad": 4922.63,
+   "saving_cad": 4922.53,
    "saving_pct": 0.985,
    "flagged": true,
    "label": "Estimate: landed cost depends on your province, courier and the seller's shipping."
@@ -118,18 +118,18 @@
    "url": "https://www.ebay.com/itm/387903320595?_skw=Sony+A7S+III&hash=item5a50d6f213:g:U~kAAeSwB9ZqzUGW",
    "price": 11.0,
    "currency": "USD",
-   "as_of": "2026-11-29T19:38:11+00:00",
-   "rate": 1.4247,
-   "goods_cad": 15.67,
+   "as_of": "2026-12-01T00:31:27+00:00",
+   "rate": 1.4275,
+   "goods_cad": 15.7,
    "ship_cad": 0.0,
    "brokerage_cad": 25.0,
-   "tax_cad": 0.78,
-   "landed_cad": 41.46,
+   "tax_cad": 0.79,
+   "landed_cad": 41.49,
    "tax_rate": 0.05,
    "ca_price": 4499.0,
    "ca_where": "The Camera Store",
    "ca_url": "https://thecamerastore.com/products/sony-a7s-iii",
-   "saving_cad": 4457.54,
+   "saving_cad": 4457.51,
    "saving_pct": 0.991,
    "flagged": true,
    "label": "Estimate: landed cost depends on your province, courier and the seller's shipping."
@@ -142,24 +142,36 @@
    "url": "https://www.ebay.com/itm/236170303986?_skw=Sony+A7R+V&hash=item36fcd8d9f2:g:GAEAAOSw2Itk3B4o",
    "price": 38.0,
    "currency": "USD",
-   "as_of": "2026-11-29T19:38:11+00:00",
-   "rate": 1.4247,
-   "goods_cad": 54.14,
-   "ship_cad": 15.14,
+   "as_of": "2026-12-01T00:31:27+00:00",
+   "rate": 1.4275,
+   "goods_cad": 54.24,
+   "ship_cad": 15.17,
    "brokerage_cad": 25.0,
-   "tax_cad": 3.46,
-   "landed_cad": 97.75,
+   "tax_cad": 3.47,
+   "landed_cad": 97.89,
    "tax_rate": 0.05,
    "ca_price": 4499.0,
    "ca_where": "The Camera Store",
    "ca_url": "https://thecamerastore.com/products/sony-a7r-v",
-   "saving_cad": 4401.25,
+   "saving_cad": 4401.11,
    "saving_pct": 0.978,
    "flagged": true,
    "label": "Estimate: landed cost depends on your province, courier and the seller's shipping."
   }
  ],
  "top_scored_deals": [
+  {
+   "title": "Canon AE-1 35MM Film Camera Untested",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/860191559922?hash=itemc8476990f2%3Ag%3Av7YAAeSwy6ZrDf02&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 99.99,
+   "deal_score": 100,
+   "score_why": [
+    "68% below the median of 47 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "model_name": "Canon AE1"
+  },
   {
    "title": "Light Lens Lab 35mm f2 8-Element V.1 Black Paint Leica-M Mount Lens",
    "dealer": "eBay (Canadian sellers)",
@@ -185,6 +197,19 @@
    "model_name": "Pentax SPOTMATIC"
   },
   {
+   "title": "Canon PowerShot ELPH SD1100 / Digital IXUS 80 IS 8.0MP Digital Camera - Silver",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/880160639261?hash=itemcceda9891d%3Ag%3AufEAAeSweIZrC26B&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 135.0,
+   "deal_score": 100,
+   "score_why": [
+    "53% below the median of 72 comparable listings",
+    "26% of the new price ($529); used ones this age typically sell around 75%",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "model_name": "Canon POWERSHOTELPH"
+  },
+  {
    "title": "Pentax K1000 35mm SLR Film Camera With 28mm Lens - Missing Rewind Knob -",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/198762510907?hash=item2e472b3a3b%3Ag%3AmXgAAeSwXYNq5jrD&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
@@ -197,26 +222,13 @@
    "model_name": "Pentax K1000"
   },
   {
-   "title": "Canon PowerShot ELPH SD1100 / Digital IXUS 80 IS 8.0MP Digital Camera - Silver",
+   "title": "Minolta XG-M 35mm SLR Film Camera 80-200mm f/4 Macro Zoom Lens Tested Working",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/880160639261?hash=itemcceda9891d%3Ag%3AufEAAeSweIZrC26B&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 150.0,
+   "url": "https://www.ebay.ca/itm/820337705847?hash=itembefff00377%3Ag%3A82YAAeSwiw9q8Wxn&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 116.99,
    "deal_score": 100,
    "score_why": [
-    "48% below the median of 69 comparable listings",
-    "28% of the new price ($529); used ones this age typically sell around 75%",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "model_name": "Canon POWERSHOTELPH"
-  },
-  {
-   "title": "Minolta XG-M (EX)(New Seals) used",
-   "dealer": "McBain Camera",
-   "url": "https://www.mcbaincamera.com/productdetail.php?mcbain_id=U8907760",
-   "price_cad": 109.99,
-   "deal_score": 100,
-   "score_why": [
-    "63% below the median of 3 comparable listings",
+    "60% below the median of 4 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "model_name": "Minolta XGM"
@@ -246,18 +258,6 @@
    "model_name": "Pentax SPOTMATIC"
   },
   {
-   "title": "Minolta XG-M 35mm SLR Film Camera 80-200mm f/4 Macro Zoom Lens Tested Working",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/820337705847?hash=itembefff00377%3Ag%3A82YAAeSwiw9q8Wxn&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 116.99,
-   "deal_score": 100,
-   "score_why": [
-    "60% below the median of 3 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "model_name": "Minolta XGM"
-  },
-  {
    "title": "Nikon FE 35mm Film SLR Camera Silver w/ AF Nikkor 50mm f/1.8D Lens & Lowepro Bag",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/920139578969?hash=itemd63c97be59%3Ag%3ATi8AAeSwGGFq9y6w&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
@@ -270,16 +270,16 @@
    "model_name": "Nikon FE"
   },
   {
-   "title": "Panasonic Lumix G Vario 45-150mm f/4-5.6",
-   "dealer": "Gosselin Photo",
-   "url": "https://gosselinphoto.ca/products/panasonic-usage-8-panasonic-lumix-g-vario-45-150mm-f-4-56-u108799",
-   "price_cad": 69.0,
+   "title": "Canon Zoom Lens EF-S 55-250mm f/4-5.6 IS Telephoto Zoom Lens w/ Canon ET-60 Hood",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/840139393333?hash=itemc39c35c935%3Ag%3A5r4AAeSw9mFq%7EMnX&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 89.99,
    "deal_score": 100,
    "score_why": [
-    "51% below the median of 3 comparable listings",
+    "46% below the median of 10 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
-   "model_name": "Panasonic 45-150mm f/4-5.6 (Micro Four Thirds)"
+   "model_name": "Canon 55-250mm f/4-5.6 STAB (Canon EF)"
   }
  ]
 }
