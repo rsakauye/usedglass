@@ -1044,5 +1044,31 @@
   "is_new": true,
   "fetched_at": "2026-12-01T00:31:27+00:00",
   "date": "2026-11-30"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-d66ff7b05c",
+  "title": "NIKKOR-H 1:3.5 f=28mm Vintage Nikon Wide Angle Lens",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/366852975946?hash=item556a242d4a%3Ag%3AducAAeSwgZtrD2dU&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 100.0,
+  "comp_median": 185.5,
+  "comps": 4,
+  "model_key": "lens-nikon-nikon-f-28mm-f3_5",
+  "model_name": "Nikon 28mm f/3.5 (Nikon F)",
+  "condition": null,
+  "reasons": [
+   "46% below the median of 4 comparable listings"
+  ],
+  "score": 58.1,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "46% below the median of 4 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-02T09:37:35+00:00",
+  "date": "2026-12-02"
  }
 ]
