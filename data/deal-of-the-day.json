@@ -1070,5 +1070,32 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-02T09:37:35+00:00",
   "date": "2026-12-02"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-d30c27c29a",
+  "title": "Nikon Coolpix P520 Digital Camera, Red, Mint Condition 18.1MP, 42X Optical Zoom",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/960241706846?hash=itemdf92dda75e%3Ag%3ArjIAAeSwk6RrBbRF&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 190.0,
+  "comp_median": 390.08,
+  "comps": 3,
+  "model_key": "camera-nikon-coolpixp520",
+  "model_name": "Nikon COOLPIXP520",
+  "condition": "Like New",
+  "reasons": [
+   "51% below the median of 3 comparable listings",
+   "price dropped 17% (was $230)"
+  ],
+  "score": 64.7,
+  "is_new": false,
+  "deal_score": 100,
+  "score_why": [
+   "51% below the median of 3 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-03T13:59:58+00:00",
+  "date": "2026-12-03"
  }
 ]

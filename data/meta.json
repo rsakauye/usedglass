@@ -1,36 +1,36 @@
 {
- "run_at": "2026-12-02T09:37:35+00:00",
- "date": "2026-12-02",
+ "run_at": "2026-12-03T13:59:58+00:00",
+ "date": "2026-12-03",
  "dealers": {
   "mcbain": {
    "count": 1008,
    "status": "ok",
-   "seconds": 2.3
+   "seconds": 2.0
   },
   "downtowncamera": {
-   "count": 887,
+   "count": 886,
    "status": "ok",
-   "seconds": 1.3
+   "seconds": 0.6
   },
   "gosselin": {
-   "count": 633,
+   "count": 624,
    "status": "ok",
    "seconds": 5.2
   },
   "beauphoto": {
    "count": 367,
    "status": "ok",
-   "seconds": 19.8
+   "seconds": 20.3
   },
   "thecamerastore": {
-   "count": 57,
+   "count": 59,
    "status": "ok",
    "seconds": 0.4
   },
   "camtec": {
-   "count": 123,
+   "count": 128,
    "status": "ok",
-   "seconds": 2.2
+   "seconds": 2.4
   },
   "plotcamera": {
    "count": 0,
@@ -52,20 +52,20 @@
   "cameracanada": {
    "count": 172,
    "status": "ok",
-   "seconds": 30.9
+   "seconds": 31.5
   },
   "ebay": {
    "count": 3000,
    "status": "ok",
-   "seconds": 39.4
+   "seconds": 39.5
   }
  },
  "errors": {},
- "total": 6282,
- "models": 1905,
- "new_today": 228,
- "price_dropped": 88,
- "deals": 256,
+ "total": 6280,
+ "models": 1910,
+ "new_today": 181,
+ "price_dropped": 304,
+ "deals": 278,
  "dealer_info": {
   "thecamerastore": {
    "name": "The Camera Store",
@@ -133,13 +133,13 @@
  },
  "feeds": {
   "newprices": {
-   "count": 892,
+   "count": 894,
    "status": "ok",
-   "seconds": 14.4
+   "seconds": 16.4
   },
   "fx": {
    "status": "ok",
-   "latest": "2026-12-01"
+   "latest": "2026-12-02"
   },
   "ebay_us": {
    "count": 29,
