@@ -1,2013 +1,4117 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "new_today": [
-  "gosselin-d63f96b612",
-  "gosselin-6859b56511",
-  "gosselin-e336e90b0b",
-  "gosselin-32bccb6987",
-  "gosselin-d265a63477",
-  "gosselin-c9beeeee01",
-  "gosselin-335d9d2038",
-  "gosselin-8c6dd61db5",
-  "gosselin-bca44cef16",
-  "gosselin-e2ba290ca7",
-  "gosselin-fccac5b7b3",
-  "gosselin-18b30e1aa4",
-  "gosselin-a2c7b299af",
-  "gosselin-f286dc2aa8",
-  "gosselin-20875cd017",
-  "gosselin-f2e291ca8f",
-  "gosselin-60a6064cc0",
-  "gosselin-f1066c50a1",
-  "gosselin-1be411e5f5",
-  "thecamerastore-ef79299935",
-  "thecamerastore-2b0c6e6404",
-  "camtec-16a0e3c6ed",
-  "camtec-0c9ce18fc6",
-  "camtec-ab09acc856",
-  "camtec-05cf94aacd",
-  "camtec-8f70b93e87",
-  "camtec-d18052e6b1",
-  "camtec-012b150813",
-  "cameracanada-80e153c989",
-  "ebay-c1d8c77069",
-  "ebay-ebe2573c99",
-  "ebay-f86ca22e94",
-  "ebay-da6e045e69",
-  "ebay-887bf5f68f",
-  "ebay-c9d4c98912",
-  "ebay-78efedbe22",
-  "ebay-a2124456de",
-  "ebay-ee1b245e74",
-  "ebay-2ac0c07d59",
-  "ebay-ab3bc5044d",
-  "ebay-04dba14102",
-  "ebay-ae59b96ca1",
-  "ebay-309c5cb107",
-  "ebay-9abd8377f4",
-  "ebay-c9111c2817",
-  "ebay-b925d23d6e",
-  "ebay-075a82596f",
-  "ebay-ef038b84bf",
-  "ebay-9365a6b827",
-  "ebay-dafe690330",
-  "ebay-88850913c3",
-  "ebay-540a53eeb0",
-  "ebay-a60d322165",
-  "ebay-7949a4e228",
-  "ebay-1704c1cd8f",
-  "ebay-cbb6487106",
-  "ebay-a3c7d812bd",
-  "ebay-d3dfd80d0c",
-  "ebay-e0624ddb24",
-  "ebay-d63274e163",
-  "ebay-f6acdf7dbb",
-  "ebay-fc8d410750",
-  "ebay-235153fb62",
-  "ebay-dfdf64b3b3",
-  "ebay-ae390624a1",
-  "ebay-bdb3996689",
-  "ebay-5ee8e7a695",
-  "ebay-70741ac07a",
-  "ebay-85c11cee0f",
-  "ebay-9aa038000f",
-  "ebay-399f98ff11",
-  "ebay-67fac6d329",
-  "ebay-087c08191f",
-  "ebay-b4699f9f80",
-  "ebay-f6b3283aee",
-  "ebay-f892e0b271",
-  "ebay-0cd0f2c292",
-  "ebay-d550190ee9",
-  "ebay-f5e199060f",
-  "ebay-ca38ce3e7e",
-  "ebay-8b082cfcfb",
-  "ebay-2050c1c665",
-  "ebay-2a2bfd96e4",
-  "ebay-89576fb8cb",
-  "ebay-f1199b9e12",
-  "ebay-7edd303b2c",
-  "ebay-1b67c2722f",
-  "ebay-98d50ea125",
-  "ebay-f90e96a47c",
-  "ebay-afa2be114a",
-  "ebay-9548dd65be",
-  "ebay-bce33ac07a",
-  "ebay-b8764edb21",
-  "ebay-d922a345ff",
-  "ebay-9958a7d3c1",
-  "ebay-e5db869e5f",
-  "ebay-f8957d6d09",
-  "ebay-39d29129cc",
-  "ebay-5cafb67bec",
-  "ebay-b52143fdb3",
-  "ebay-1b41f2bc68",
-  "ebay-110ff2fb0c",
-  "ebay-cbc43b1894",
-  "ebay-8711b73b03",
-  "ebay-4a6ddceb08",
-  "ebay-9c76f7f3c7",
-  "ebay-cf78453715",
-  "ebay-ac41bc0821",
-  "ebay-7e86d5f442",
-  "ebay-ba557d4b16",
-  "ebay-e3e5f46433",
-  "ebay-d17edbb221",
-  "ebay-90accfd25d",
-  "ebay-2e8983d944",
-  "ebay-b2d4778b14",
-  "ebay-8b634112ef",
-  "ebay-bb8a43aae8",
-  "ebay-a8b2295f06",
-  "ebay-e8ff08d186",
-  "ebay-ff356aeb95",
-  "ebay-b736b85b18",
-  "ebay-8bb8d4b147",
-  "ebay-3a2d20c551",
-  "ebay-ac1518cea4",
-  "ebay-56cc327d96",
-  "ebay-d56d5dd85b",
-  "ebay-67701fee72",
-  "ebay-2b3dbf648a",
-  "ebay-65f72d6e14",
-  "ebay-e2dda27eda",
-  "ebay-0bd9319309",
-  "ebay-f58f4eaf80",
-  "ebay-4991ffc747",
-  "ebay-f0e777bc7e",
-  "ebay-49492acd9d",
-  "ebay-d68b69790a",
-  "ebay-35009a483f",
-  "ebay-25204b4a19",
-  "ebay-53ab6d62a5",
-  "ebay-810e4aee70",
-  "ebay-c910f55816",
-  "ebay-7ff1aafb61",
-  "ebay-41ed97be1f",
-  "ebay-aa45e591f0",
-  "ebay-219dd98ab9",
-  "ebay-4ce4b6814b",
-  "ebay-be4541ca9e",
-  "ebay-eedaf663e5",
-  "ebay-ec7aefee97",
-  "ebay-2e1379ae2e",
-  "ebay-4708f4937d",
-  "ebay-15ebfa098d",
-  "ebay-88aac207db",
-  "ebay-3f852487df",
-  "ebay-01b5f77ab4",
-  "ebay-577077c4c7",
-  "ebay-0d3f2374fa",
-  "ebay-5ea75edf27",
-  "ebay-e9d7051244",
-  "ebay-da61c6a303",
-  "ebay-21742418c2",
-  "ebay-721afeb69e",
-  "ebay-663b2492f1",
-  "ebay-3da38c36f7",
-  "ebay-22a125fdb4",
-  "ebay-fb91306e11",
-  "ebay-e38ce1d715",
-  "ebay-2cd4133a57",
-  "ebay-9cce38a736",
-  "ebay-29ae1f4002",
-  "ebay-1913caef84",
-  "ebay-a6b6b194d5",
-  "ebay-32d01d9b86",
-  "ebay-7e99d5b55c",
-  "ebay-8c17c88df9",
-  "ebay-60536eadea",
-  "ebay-a9c5ba830f",
-  "ebay-69a8343a61",
-  "ebay-92ba4f6f8e",
-  "ebay-ac8b089cf2",
-  "ebay-3c29ba56e8"
+  "mcbain-66e1a11bef",
+  "mcbain-66b4a64303",
+  "mcbain-c33441dfb5",
+  "mcbain-33a8db0b2c",
+  "mcbain-1e7851517c",
+  "mcbain-5df9f71910",
+  "gosselin-5fd3041e68",
+  "gosselin-9d2f8e7af4",
+  "gosselin-4f30dc7530",
+  "gosselin-55d0f8f2a6",
+  "gosselin-a1481d9c4f",
+  "gosselin-788a26645a",
+  "gosselin-9ed211d636",
+  "gosselin-7a67bc288c",
+  "gosselin-3c705ddf5b",
+  "gosselin-f02343da8b",
+  "gosselin-57855c5293",
+  "gosselin-c49ea58fd3",
+  "beauphoto-08a4fa597c",
+  "beauphoto-d83985a261",
+  "thecamerastore-0bd57c5f5e",
+  "thecamerastore-04953d65f3",
+  "camtec-c737a5105a",
+  "camtec-aeeceddf61",
+  "camtec-4f17ad9230",
+  "cameracanada-74277aabf7",
+  "cameracanada-8713178a9e",
+  "ebay-b0b66442b0",
+  "ebay-b556f627f7",
+  "ebay-e9d8e3c8de",
+  "ebay-aec7b0f0bf",
+  "ebay-3133e2076a",
+  "ebay-f879fd2876",
+  "ebay-bc6ed2fa22",
+  "ebay-0b2b59d4e5",
+  "ebay-bd853a40af",
+  "ebay-3461376cf1",
+  "ebay-ac1297c87c",
+  "ebay-74a04e8765",
+  "ebay-168f17d770",
+  "ebay-40285527fd",
+  "ebay-686b6ad68f",
+  "ebay-64a43b6fb3",
+  "ebay-91134269cb",
+  "ebay-d36bef879a",
+  "ebay-da3f482685",
+  "ebay-02ea91da07",
+  "ebay-8e261aaea5",
+  "ebay-a4a8c54810",
+  "ebay-32747dfc92",
+  "ebay-404640e58c",
+  "ebay-aaf627427b",
+  "ebay-37be14621e",
+  "ebay-83980e77dc",
+  "ebay-65ff5d05a4",
+  "ebay-43afc8d433",
+  "ebay-49565d05fc",
+  "ebay-bb8210a92b",
+  "ebay-3b0098473b",
+  "ebay-1356e0fcf6",
+  "ebay-87f51b97bb",
+  "ebay-4e7d01e701",
+  "ebay-8723ab229a",
+  "ebay-4281d5174d",
+  "ebay-26c75554c9",
+  "ebay-4597811c6c",
+  "ebay-b083977576",
+  "ebay-ef73725d13",
+  "ebay-efb650b091",
+  "ebay-2d5745abdb",
+  "ebay-33a277f409",
+  "ebay-0734a79409",
+  "ebay-698fac8641",
+  "ebay-1e800c7876",
+  "ebay-4ee1d5a20a",
+  "ebay-da51885de5",
+  "ebay-27d67ec3af",
+  "ebay-f62885b049",
+  "ebay-4a76d7b660",
+  "ebay-0097f0159d",
+  "ebay-e7dffbc9ba",
+  "ebay-9821669e04",
+  "ebay-3df0f33ac9",
+  "ebay-6b6fd5ad43",
+  "ebay-7173d517dc",
+  "ebay-700760a46f",
+  "ebay-4e618cad21",
+  "ebay-4926d4968b",
+  "ebay-711802d1e7",
+  "ebay-d9bc496a1c",
+  "ebay-091ed3e932",
+  "ebay-a7e651807b",
+  "ebay-bb7865cc5c",
+  "ebay-283bdedb35",
+  "ebay-b21c94ad5a",
+  "ebay-71b6bd5ee3",
+  "ebay-16f8fb9dab",
+  "ebay-a9824f8726",
+  "ebay-3c87eb545f",
+  "ebay-8eab36bf90",
+  "ebay-edfd9b108d",
+  "ebay-caa8edc3a3",
+  "ebay-81edfb7a35",
+  "ebay-59f3edfa8e",
+  "ebay-a954996668",
+  "ebay-60961afb4e",
+  "ebay-d3cd9a1684",
+  "ebay-e34a52a6ab",
+  "ebay-343dfc1cde",
+  "ebay-087960f030",
+  "ebay-d19e52d5e3",
+  "ebay-cdb0a7b88a",
+  "ebay-3625cfd424",
+  "ebay-c1525012b1",
+  "ebay-8c0f9c382e",
+  "ebay-9b56cf8401",
+  "ebay-3b1ced245d",
+  "ebay-b1764e4f66",
+  "ebay-85f6595fd0",
+  "ebay-466f9b237f",
+  "ebay-52f0a327c4",
+  "ebay-3a443a815b",
+  "ebay-0e36c1c96e",
+  "ebay-5cbae64560",
+  "ebay-786d37af11",
+  "ebay-175d357d77",
+  "ebay-74949aefab",
+  "ebay-353f76b456",
+  "ebay-e67b618b5c",
+  "ebay-995ac35cd1",
+  "ebay-ae779a6722",
+  "ebay-c6405c384f",
+  "ebay-01b7419676",
+  "ebay-5be7fc3d34",
+  "ebay-2f483052b4",
+  "ebay-2c38273f62",
+  "ebay-bb68b5c467",
+  "ebay-1e3efc097d",
+  "ebay-aef57952c8",
+  "ebay-ab9de189cd",
+  "ebay-975af6327a",
+  "ebay-422900eeda",
+  "ebay-4b03fdef41",
+  "ebay-5407e9a84e",
+  "ebay-8a51821fd9",
+  "ebay-3ef0008141",
+  "ebay-694a7a2593",
+  "ebay-397853e070",
+  "ebay-1c223257a3",
+  "ebay-c333ff56dc",
+  "ebay-26f5412697",
+  "ebay-9ce274525e",
+  "ebay-fe18e066e4",
+  "ebay-52969547b0",
+  "ebay-3ad419f80b",
+  "ebay-4fdfc0bf18",
+  "ebay-64b67fed7a",
+  "ebay-d15a9871af",
+  "ebay-9b0c39f554",
+  "ebay-a7e8b62fcb",
+  "ebay-87f4c9708c",
+  "ebay-f874aa3680",
+  "ebay-f197c70506",
+  "ebay-afd4f1d702",
+  "ebay-3cc4609f9b",
+  "ebay-d8eea33c7e",
+  "ebay-0065c270ca",
+  "ebay-568e13f447",
+  "ebay-bf7bc4f478",
+  "ebay-c762bcfe26",
+  "ebay-ca89a6413a",
+  "ebay-2a7a311b2c",
+  "ebay-21e1ba49ba",
+  "ebay-088aad483e",
+  "ebay-b620e1b4e6",
+  "ebay-b25ca08af2",
+  "ebay-139a075111",
+  "ebay-8c9d4eed4f",
+  "ebay-cbb7368162",
+  "ebay-2e3e373e43",
+  "ebay-e12db4b084",
+  "ebay-fff171025f",
+  "ebay-f8b68fa611",
+  "ebay-2084d32d10",
+  "ebay-6bbbd7f0d0",
+  "ebay-237086f788",
+  "ebay-3678e3694e",
+  "ebay-5ee549ce22",
+  "ebay-50a4158e36",
+  "ebay-f4e19ca984",
+  "ebay-b9f4132979",
+  "ebay-a904d53daa",
+  "ebay-d71127a2ae",
+  "ebay-656c10ad44",
+  "ebay-5b0dd1033b",
+  "ebay-299ff41ce5",
+  "ebay-3835dd5aab",
+  "ebay-d2af10f1dc",
+  "ebay-f64c51238a",
+  "ebay-31763ca7dc",
+  "ebay-fbb1f51a78",
+  "ebay-43535a8009",
+  "ebay-bdc77cc569",
+  "ebay-f64ccc9f59",
+  "ebay-ada72f4d5e",
+  "ebay-50f415fbd5",
+  "ebay-fcf1bb1ae2",
+  "ebay-b7ad486b43",
+  "ebay-f4fe7acd39",
+  "ebay-a6f238590f",
+  "ebay-e017bfafc9",
+  "ebay-59c44210a8",
+  "ebay-1cc004fcb1",
+  "ebay-7b3246e4ba",
+  "ebay-db86536b4f",
+  "ebay-c8872fc78d",
+  "ebay-647b483716",
+  "ebay-5883ad5cac",
+  "ebay-6a78fb1f6a",
+  "ebay-5326d38ee8",
+  "ebay-a5848cdefd",
+  "ebay-884b8f7500",
+  "ebay-c3fea02ad4",
+  "ebay-cc014b2d33",
+  "ebay-9fa88fb69a",
+  "ebay-7fc8c63411",
+  "ebay-3c6b573e10",
+  "ebay-528bf2eee5",
+  "ebay-183d5d5610",
+  "ebay-4c1a069109",
+  "ebay-09dd277254",
+  "ebay-100402e73f",
+  "ebay-6edd33f00c",
+  "ebay-e3ef8ec5fd",
+  "ebay-175bebf052",
+  "ebay-28903c5175",
+  "ebay-23a9f5b304",
+  "ebay-b3600639d4",
+  "ebay-62b45d280a",
+  "ebay-b7744aec4f",
+  "ebay-59875009ee",
+  "ebay-9ba90a8a41",
+  "ebay-0f1a9a1aeb",
+  "ebay-ea55df0d6c",
+  "ebay-a65b187945",
+  "ebay-5048d48496",
+  "ebay-1a2053866c",
+  "ebay-82b11eac01",
+  "ebay-63ad6d9c77",
+  "ebay-a3fdfb2608",
+  "ebay-91e8b44852",
+  "ebay-1827b217c2",
+  "ebay-48a7633b9b",
+  "ebay-84eed54857",
+  "ebay-69ef66e9c2",
+  "ebay-19287456aa",
+  "ebay-2670eaa262",
+  "ebay-ceb48ad82b",
+  "ebay-bf45040936",
+  "ebay-716bfa472d",
+  "ebay-fafa2f64b1",
+  "ebay-71f325a237",
+  "ebay-1dd8a39c7b",
+  "ebay-ac4e07794a",
+  "ebay-09bdbdebe8",
+  "ebay-7f2558cf59",
+  "ebay-27d745cb7e",
+  "ebay-9ba0de6954",
+  "ebay-af47697355",
+  "ebay-c7565e0254",
+  "ebay-6a55a56990",
+  "ebay-31ff335fab",
+  "ebay-71abc97063",
+  "ebay-6a5d3c39b2",
+  "ebay-2479dd6479",
+  "ebay-93770047bb",
+  "ebay-bf021e5792",
+  "ebay-50d5688a9e",
+  "ebay-99870b70ae",
+  "ebay-80f6d06d49",
+  "ebay-2313e5d2dc",
+  "ebay-c01bb344a0",
+  "ebay-f8983f2f9d",
+  "ebay-4141980e00",
+  "ebay-c2282c5987",
+  "ebay-910a75a8fe",
+  "ebay-e8c3c2304c",
+  "ebay-4e9f5479ba",
+  "ebay-0b936b0480",
+  "ebay-ad79407d3b",
+  "ebay-2f903caca8",
+  "ebay-2b4fb2397a",
+  "ebay-fa924f436a",
+  "ebay-4746d66170",
+  "ebay-51aae0168a",
+  "ebay-6e24fcdf17",
+  "ebay-757e48de7e",
+  "ebay-d5859f2c0f",
+  "ebay-b623f2d532",
+  "ebay-a77edc6a19",
+  "ebay-7742bcc5fa",
+  "ebay-9d02ec22a9",
+  "ebay-e6c0820a63",
+  "ebay-20fa5d40fb",
+  "ebay-fe85b8d7bf"
  ],
  "price_dropped": [
   {
-   "id": "mcbain-f4fde604f6",
-   "old": 2399.99,
-   "new": 1999.99,
-   "pct": 0.167
+   "id": "gosselin-ba5a3a354d",
+   "old": 549.0,
+   "new": 466.65,
+   "pct": 0.15
   },
   {
-   "id": "camtec-1d7e9bc7cc",
-   "old": 3349.99,
-   "new": 3249.99,
-   "pct": 0.03
+   "id": "gosselin-6d1edd2143",
+   "old": 450.0,
+   "new": 382.5,
+   "pct": 0.15
   },
   {
-   "id": "camtec-2cfbbb34c6",
-   "old": 2539.95,
-   "new": 2499.95,
-   "pct": 0.016
+   "id": "gosselin-986d5082f9",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
   },
   {
-   "id": "camtec-5a5f69673a",
-   "old": 2545.0,
-   "new": 2445.0,
-   "pct": 0.039
-  },
-  {
-   "id": "ebay-68644fbe28",
-   "old": 1570.14,
-   "new": 1565.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-585bb8f6c7",
-   "old": 2069.73,
-   "new": 2063.93,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-9ab130fb7b",
-   "old": 150.0,
-   "new": 138.85,
-   "pct": 0.074
-  },
-  {
-   "id": "ebay-623837f80a",
-   "old": 1712.88,
-   "new": 1708.08,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5ab195154c",
-   "old": 228.38,
-   "new": 227.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-3182f03cf1",
-   "old": 199.84,
-   "new": 199.28,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-3ab4e5cadd",
-   "old": 314.03,
-   "new": 313.15,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-a8ee34d6fa",
-   "old": 157.93,
-   "new": 157.44,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-9534d8c41d",
-   "old": 790.0,
-   "new": 740.0,
-   "pct": 0.063
-  },
-  {
-   "id": "ebay-37ef0ae8f4",
+   "id": "gosselin-06ab04ae86",
    "old": 649.0,
-   "new": 619.0,
-   "pct": 0.046
+   "new": 551.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-0bfdf61d49",
-   "old": 71.34,
-   "new": 71.14,
-   "pct": 0.003
+   "id": "gosselin-33d4b22643",
+   "old": 400.0,
+   "new": 340.0,
+   "pct": 0.15
   },
   {
-   "id": "ebay-aba676feaa",
-   "old": 99.9,
-   "new": 99.62,
-   "pct": 0.003
+   "id": "gosselin-56e052f0b0",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-82ec3e6b90",
-   "old": 499.99,
-   "new": 479.99,
-   "pct": 0.04
+   "id": "gosselin-7b8bb45633",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-9c9b3e6223",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
+   "id": "gosselin-e68268a2c4",
+   "old": 1699.0,
+   "new": 1444.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-6bc9e455be",
-   "old": 142.73,
-   "new": 142.33,
-   "pct": 0.003
+   "id": "gosselin-1936400de5",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-dc58b28b69",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
+   "id": "gosselin-c182b9323f",
+   "old": 639.0,
+   "new": 543.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-00d2a66d59",
-   "old": 940.0,
-   "new": 880.0,
-   "pct": 0.064
+   "id": "gosselin-5e5ef4555b",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-16263e531f",
-   "old": 325.0,
-   "new": 300.0,
-   "pct": 0.077
+   "id": "gosselin-c27c5357b5",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-c4e01fe3dd",
-   "old": 142.73,
-   "new": 142.33,
-   "pct": 0.003
+   "id": "gosselin-44929e51ff",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-1e426820a8",
-   "old": 107.04,
-   "new": 106.74,
-   "pct": 0.003
+   "id": "gosselin-b625041fa1",
+   "old": 139.0,
+   "new": 118.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-6b2b553cbb",
-   "old": 92.77,
-   "new": 92.51,
-   "pct": 0.003
+   "id": "gosselin-dc7f1ad09c",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-d28bbb2e58",
-   "old": 550.0,
-   "new": 500.0,
-   "pct": 0.091
+   "id": "gosselin-d2f6ee40b9",
+   "old": 689.0,
+   "new": 585.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-e7e6d4f956",
-   "old": 425.0,
-   "new": 400.0,
-   "pct": 0.059
+   "id": "gosselin-dfbfacbed6",
+   "old": 79.0,
+   "new": 67.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-6e8edbe164",
-   "old": 458.94,
-   "new": 457.51,
-   "pct": 0.003
+   "id": "gosselin-14a98509b2",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-e92c7e4102",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
+   "id": "gosselin-6859b56511",
+   "old": 75.99,
+   "new": 64.59,
+   "pct": 0.15
   },
   {
-   "id": "ebay-261660d47e",
-   "old": 2847.66,
-   "new": 2839.68,
-   "pct": 0.003
+   "id": "gosselin-e336e90b0b",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-fdf506ca80",
-   "old": 89.99,
+   "id": "gosselin-d265a63477",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c9beeeee01",
+   "old": 125.0,
+   "new": 106.25,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-335d9d2038",
+   "old": 459.0,
+   "new": 390.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8c6dd61db5",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e2ba290ca7",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-fccac5b7b3",
+   "old": 89.0,
+   "new": 75.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-18b30e1aa4",
+   "old": 375.0,
+   "new": 318.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a2c7b299af",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-20875cd017",
+   "old": 65.0,
+   "new": 55.25,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f2e291ca8f",
+   "old": 89.0,
+   "new": 75.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-60a6064cc0",
+   "old": 250.0,
+   "new": 212.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f1066c50a1",
+   "old": 79.0,
+   "new": 67.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1be411e5f5",
+   "old": 250.0,
+   "new": 212.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a8c88facc5",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-70bbbd08a1",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c975605a70",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-41fe1e0c04",
+   "old": 99.99,
    "new": 84.99,
-   "pct": 0.056
+   "pct": 0.15
   },
   {
-   "id": "ebay-e2b9b9c73f",
-   "old": 102.99,
-   "new": 92.69,
-   "pct": 0.1
+   "id": "gosselin-d17aba6954",
+   "old": 1250.0,
+   "new": 1062.5,
+   "pct": 0.15
   },
   {
-   "id": "ebay-1e42f752b0",
-   "old": 482.99,
-   "new": 434.69,
-   "pct": 0.1
+   "id": "gosselin-ca9e736319",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-ba1cf4964b",
-   "old": 144.99,
-   "new": 130.49,
-   "pct": 0.1
+   "id": "gosselin-7b0b93f5a5",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
   },
   {
-   "id": "ebay-5b55d3b2c0",
-   "old": 570.95,
-   "new": 569.35,
-   "pct": 0.003
+   "id": "gosselin-9045b59c0d",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
   },
   {
-   "id": "ebay-e08a284004",
-   "old": 84.99,
-   "new": 74.99,
-   "pct": 0.118
+   "id": "gosselin-b809a790a1",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
   },
   {
-   "id": "ebay-d2c086ec29",
-   "old": 109.99,
-   "new": 89.99,
-   "pct": 0.182
+   "id": "gosselin-0a2b2ea91b",
+   "old": 1749.0,
+   "new": 1486.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-3ed67de44d",
-   "old": 91.5,
-   "new": 82.99,
-   "pct": 0.093
+   "id": "gosselin-20c96e30cb",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-4cf71ee106",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
+   "id": "gosselin-923049014a",
+   "old": 325.0,
+   "new": 276.25,
+   "pct": 0.15
   },
   {
-   "id": "ebay-8004337b27",
-   "old": 97.05,
-   "new": 96.78,
-   "pct": 0.003
+   "id": "gosselin-ddca2edfa2",
+   "old": 229.0,
+   "new": 194.65,
+   "pct": 0.15
   },
   {
-   "id": "ebay-beef28dffc",
+   "id": "gosselin-48a3ca7f51",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ee1d18166c",
+   "old": 369.0,
+   "new": 313.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4efb58638e",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a429fb3c54",
+   "old": 529.0,
+   "new": 449.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-84e3c6cf88",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b1e19d54ee",
+   "old": 525.0,
+   "new": 446.25,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8a891c7c5c",
+   "old": 509.0,
+   "new": 432.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7d79f73c34",
+   "old": 2499.0,
+   "new": 2124.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1bb05af149",
+   "old": 1939.0,
+   "new": 1648.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-73250aa4c3",
+   "old": 1599.0,
+   "new": 1359.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ff41dd6393",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b39134f21a",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-232fcfbb35",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-be365576ad",
+   "old": 75.0,
+   "new": 63.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-921e8fe15c",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3f5b6060b6",
+   "old": 115.0,
+   "new": 97.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0d75a7ef12",
+   "old": 139.0,
+   "new": 118.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0a5d41f1c7",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0233660f00",
+   "old": 350.0,
+   "new": 297.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-04937f1ba7",
+   "old": 75.0,
+   "new": 63.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9d58f76e33",
+   "old": 150.0,
+   "new": 127.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4e7e54a2a8",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1cfa963b21",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6f50fc0069",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1b1ae01ea2",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-927b11e453",
+   "old": 1299.0,
+   "new": 1104.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-956fa3495b",
+   "old": 115.0,
+   "new": 97.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0baa1af014",
+   "old": 169.0,
+   "new": 143.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-514219d905",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ed5dcc31dc",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a751a54d76",
+   "old": 1299.0,
+   "new": 1104.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-935b06e0f5",
+   "old": 3399.0,
+   "new": 2889.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-07f4e220f8",
+   "old": 509.0,
+   "new": 432.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a860164762",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-471842c9e6",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0e98879b37",
+   "old": 89.99,
+   "new": 76.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-12d6304e20",
+   "old": 1899.0,
+   "new": 1614.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-75c5acafb0",
+   "old": 29.0,
+   "new": 24.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ae88468f43",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-35f2872a16",
+   "old": 169.0,
+   "new": 143.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c02b723911",
+   "old": 3099.0,
+   "new": 2634.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-eda37a5b0f",
+   "old": 3399.0,
+   "new": 2889.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6e7976017f",
+   "old": 29.99,
+   "new": 25.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3a1d5f9ada",
+   "old": 1349.0,
+   "new": 1146.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9a1e43139e",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7c3a8dbae8",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c82a546bd5",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-41040d0baf",
+   "old": 2399.0,
+   "new": 2039.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a58f9f2832",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-66e9ecea00",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-029ee1e486",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-79caeac827",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7e09d6ae26",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-abf60088e2",
+   "old": 159.0,
+   "new": 135.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-97c19d2193",
+   "old": 579.0,
+   "new": 492.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-229a92b8af",
+   "old": 939.0,
+   "new": 798.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c81d31b51b",
+   "old": 69.0,
+   "new": 58.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c975a3caf9",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-933a701c40",
+   "old": 1499.0,
+   "new": 1274.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f0ba899b0a",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f4d5540d93",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e6b8506141",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-366266a803",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a539d4caa9",
+   "old": 439.0,
+   "new": 373.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f14d62d18e",
+   "old": 39.0,
+   "new": 33.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-73e40f14b0",
+   "old": 2099.0,
+   "new": 1784.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a48600a149",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e05c06a798",
+   "old": 1099.0,
+   "new": 934.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7feff69dc3",
+   "old": 59.99,
+   "new": 50.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5dc2e30980",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-03a1b22314",
+   "old": 1649.0,
+   "new": 1401.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7427da21b7",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e0b2153e13",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9487cf6a26",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-dfdf2315d6",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-21dd0cf3c6",
+   "old": 449.0,
+   "new": 381.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-cac4c29933",
+   "old": 34.99,
+   "new": 29.74,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f749a36668",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4b65875a08",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-377e2e5e5e",
+   "old": 1649.0,
+   "new": 1401.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f12f583b36",
+   "old": 709.99,
+   "new": 603.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d76fe50ae8",
+   "old": 39.0,
+   "new": 33.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5b09e22c80",
+   "old": 209.0,
+   "new": 177.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1ef9f73643",
+   "old": 1299.0,
+   "new": 1104.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-071fcd78c5",
+   "old": 69.0,
+   "new": 58.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8f03445fb6",
+   "old": 39.0,
+   "new": 33.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-825cfdf6a7",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-fc0bfcc758",
+   "old": 59.99,
+   "new": 50.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7ef2e300c7",
+   "old": 269.0,
+   "new": 228.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d6b018608b",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-dccfa92985",
+   "old": 1399.0,
+   "new": 1189.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-371527f20f",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-02fc1f68f1",
+   "old": 1399.0,
+   "new": 849.15,
+   "pct": 0.393
+  },
+  {
+   "id": "gosselin-1ad6cdc617",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-62b130346f",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bf26cf1b44",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ae16a7c374",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0467d94162",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-dae5b48089",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d9ea5a1c03",
+   "old": 439.0,
+   "new": 373.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0085e771b4",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0395dabd74",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-92e4a7fd70",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0a65697659",
+   "old": 529.0,
+   "new": 449.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7cdd77c6cc",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-048bc5ecc2",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-04c1b3af33",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1db1e709c1",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f00c1250c2",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1e7fc5f634",
+   "old": 1200.0,
+   "new": 1020.0,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-43bd3d6334",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-121f3ba4d5",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f9814ba6eb",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3e292da284",
+   "old": 89.99,
+   "new": 76.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c8123e9805",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-945299a666",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-64f7ea580a",
+   "old": 169.99,
+   "new": 144.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2a687dffcb",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-aecca95fad",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4c31a73a20",
+   "old": 419.0,
+   "new": 356.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3342c31464",
+   "old": 29.0,
+   "new": 24.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0c37ee09f7",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a41eb9f08c",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8979bfe03a",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1f43e9f37e",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ffc3b6c22f",
+   "old": 525.0,
+   "new": 446.25,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-03ef2370f0",
+   "old": 479.0,
+   "new": 407.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-13ee65115a",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-603f8193b4",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e43b91f30d",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e7ac3da0d0",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-743bda5cb8",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1de28f48a7",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5f09c41a02",
+   "old": 1399.0,
+   "new": 1189.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-22a9797975",
+   "old": 1399.0,
+   "new": 1189.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-cacbc81d17",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0bca36df97",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bc41043324",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-cf5b6dbbfc",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e8eab6ce8a",
+   "old": 329.0,
+   "new": 279.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bf1d947677",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-64f8b94dc0",
+   "old": 639.0,
+   "new": 543.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f687d1b43d",
+   "old": 449.0,
+   "new": 381.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bbc889bf0e",
+   "old": 1799.0,
+   "new": 1529.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4f5b36dc8d",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-dacbc9c4cf",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8936f52f6d",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2ffc4b7d53",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-34582336bc",
+   "old": 689.0,
+   "new": 585.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-91a7c6118c",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b733a91ddc",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-51d7e9ec1d",
+   "old": 89.0,
+   "new": 75.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-25fbfef95d",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bc6353373d",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2485483637",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f392330f23",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-673ae82f08",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-185148545e",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ac989f5021",
+   "old": 39.0,
+   "new": 33.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f0b2490fcf",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-842caf3207",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-60635f8f65",
+   "old": 79.99,
+   "new": 67.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-adc44294d3",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-72c9b44be1",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-044519f5f4",
+   "old": 3699.0,
+   "new": 3144.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ef1e28cddc",
+   "old": 89.99,
+   "new": 76.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-91e1e7affb",
+   "old": 1149.0,
+   "new": 976.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c47216fe43",
+   "old": 189.0,
+   "new": 160.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2d4da7f623",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-38832cce19",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b1eb535269",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-16cf7a353b",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-85c3de1ba1",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-fd30b4655f",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-18b10d9d50",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5b68b0adda",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a27320055c",
+   "old": 79.0,
+   "new": 67.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3faac677c5",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d0c5afd548",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-901071e091",
+   "old": 569.0,
+   "new": 483.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b3b3a81b89",
+   "old": 499.0,
+   "new": 492.15,
+   "pct": 0.014
+  },
+  {
+   "id": "gosselin-7c6a6c83a6",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7ae34981cb",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bb72cff9a2",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0c427e5360",
    "old": 600.0,
-   "new": 575.0,
+   "new": 510.0,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-99d6e91a2c",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2a00aa210b",
+   "old": 669.0,
+   "new": 568.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a817304ff2",
+   "old": 89.0,
+   "new": 75.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-691cd05266",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4f4388cfd0",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6ba3a7689b",
+   "old": 139.0,
+   "new": 118.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-adf6f87c34",
+   "old": 59.0,
+   "new": 50.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-113798d9e2",
+   "old": 139.0,
+   "new": 118.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-480d2cccfd",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4fae5529b4",
+   "old": 16.99,
+   "new": 14.44,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7a0e897439",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0c82ffb64b",
+   "old": 1499.0,
+   "new": 1274.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-706d7cff85",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6e8311cdf5",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f2309f9778",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e4e695f38f",
+   "old": 109.0,
+   "new": 92.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-34e0cbbdad",
+   "old": 229.0,
+   "new": 194.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c427c19d34",
+   "old": 729.0,
+   "new": 619.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6efea861da",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1504deced6",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0589a895ac",
+   "old": 69.99,
+   "new": 59.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-dbc9d64099",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-fb9fea4264",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c80025e5a3",
+   "old": 59.0,
+   "new": 50.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-43dec70623",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0829787e5c",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-cd03907ef4",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e192c6961e",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c9b7579fed",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b75a232354",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-69e66b2862",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-68d118c089",
+   "old": 79.0,
+   "new": 67.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a7cafd964c",
+   "old": 240.0,
+   "new": 204.0,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-92a2f7260a",
+   "old": 279.0,
+   "new": 237.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c1708a8195",
+   "old": 120.0,
+   "new": 102.0,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2df2b61d8d",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-efac956ac2",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d63da5bcb5",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-904d85a086",
+   "old": 189.0,
+   "new": 160.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-87c3a03f5f",
+   "old": 24.99,
+   "new": 21.24,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-763bad3ed4",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8b979ee2fb",
+   "old": 220.0,
+   "new": 187.0,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-456245fc80",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e175366dec",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-193fdc29f0",
+   "old": 229.0,
+   "new": 194.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8f52ce9784",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-654fa329a5",
+   "old": 1149.0,
+   "new": 976.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-28c0ff4478",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-cd98c9ae69",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-47d95ad116",
+   "old": 1899.0,
+   "new": 1614.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-126f35c8ec",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6a6c623119",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e3346027f5",
+   "old": 39.99,
+   "new": 33.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b844c1a6fc",
+   "old": 189.0,
+   "new": 160.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e9b4c7f143",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3d7f73f704",
+   "old": 49.99,
+   "new": 42.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-68ce8132bf",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-290ffe6c36",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6b96f86e59",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-80f9b7c0cb",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b61989f4a9",
+   "old": 449.0,
+   "new": 381.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9fe33068e2",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0869ba1cc7",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8c1c6de169",
+   "old": 1099.0,
+   "new": 934.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e7324b55b3",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-41ede14c62",
+   "old": 839.0,
+   "new": 713.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f14a545fcf",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-974ce82fb0",
+   "old": 839.0,
+   "new": 713.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-43d78e6138",
+   "old": 189.99,
+   "new": 161.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2b23132f13",
+   "old": 799.0,
+   "new": 764.15,
+   "pct": 0.044
+  },
+  {
+   "id": "gosselin-03c01644d3",
+   "old": 799.0,
+   "new": 764.15,
+   "pct": 0.044
+  },
+  {
+   "id": "gosselin-2c7a6278cd",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-48228d19eb",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ae1b2834a7",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bd827bb85e",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4ca8524254",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4afc4a81f7",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1a73fb5240",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8596d0ec6a",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-69585c9cce",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e0f5d6d811",
+   "old": 849.0,
+   "new": 721.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e77ec09183",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b6924b591b",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-48238d8ca7",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-db2a105628",
+   "old": 1299.0,
+   "new": 1104.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-27313f7362",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1cd611360b",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ecfc6a9af8",
+   "old": 60.0,
+   "new": 51.0,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a14546b0c7",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2efe4c2961",
+   "old": 1299.0,
+   "new": 1104.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e8cefe1df3",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b26d2618e8",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0d7e959e89",
+   "old": 139.0,
+   "new": 118.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-64834db8b0",
+   "old": 1299.0,
+   "new": 1104.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b31508b01f",
+   "old": 949.0,
+   "new": 806.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0de63bf82f",
+   "old": 219.0,
+   "new": 186.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-79b26dc5bb",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e0485a4cf2",
+   "old": 329.0,
+   "new": 279.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-904a271fe2",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-763e4ee89e",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bdcf0f65e2",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-036e8acb5a",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-abf847013f",
+   "old": 109.0,
+   "new": 92.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b41439c7d1",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b4d356b79f",
+   "old": 919.0,
+   "new": 781.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-16439fa0f7",
+   "old": 169.0,
+   "new": 143.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4ac1c56627",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3de43eb74a",
+   "old": 849.0,
+   "new": 721.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a3e356e0cf",
+   "old": 75.0,
+   "new": 63.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5d5f91f63b",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-43bc612d11",
+   "old": 39.0,
+   "new": 33.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-70399d22ad",
+   "old": 1139.0,
+   "new": 968.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-51cfcb4faa",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-28ca648da4",
+   "old": 229.0,
+   "new": 194.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bd02c7a844",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f3d543e32a",
+   "old": 419.0,
+   "new": 356.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6c56eff0c8",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7170fe6057",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-03dbc9c763",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b89ba016ce",
+   "old": 1649.0,
+   "new": 1401.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-69e8752d70",
+   "old": 3859.0,
+   "new": 3280.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-de61417e69",
+   "old": 779.0,
+   "new": 662.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-fc1e2797d8",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-94f59f7a32",
+   "old": 755.0,
+   "new": 641.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a0e2939464",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4008b538c1",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d3a00ba299",
+   "old": 175.0,
+   "new": 148.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-10aa1f18be",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-61a116df59",
+   "old": 179.0,
+   "new": 152.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b0bf49db31",
+   "old": 2499.0,
+   "new": 2124.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-edaf2ead8a",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-085cb5752b",
+   "old": 325.0,
+   "new": 276.25,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-864ed309bf",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-61ee3c6ed6",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-17813f730a",
+   "old": 1199.0,
+   "new": 1019.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e171ae9c7c",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e800f53852",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d5db99200c",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1ec1cfe031",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e89cd3f004",
+   "old": 1399.0,
+   "new": 1189.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c53d09e388",
+   "old": 439.0,
+   "new": 373.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-16ae72ddcd",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-183f866eef",
+   "old": 79.0,
+   "new": 67.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2b2ad85533",
+   "old": 359.0,
+   "new": 305.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-338435480a",
+   "old": 539.0,
+   "new": 458.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6085d8f8b1",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3bf3c775ec",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6a8b873d3e",
+   "old": 430.0,
+   "new": 365.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-60d1ffae1c",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2b78e779f6",
+   "old": 1899.0,
+   "new": 1614.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b27bff1a94",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7bebf10df2",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-fd8eec77d0",
+   "old": 1899.0,
+   "new": 1614.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3200dc0e95",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0402e45c27",
+   "old": 799.0,
+   "new": 679.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ae64295d86",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-65bec08525",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7a9e191064",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-358fb589ed",
+   "old": 29.0,
+   "new": 24.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-971fd17462",
+   "old": 455.0,
+   "new": 386.75,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-646478991a",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0f98c90abf",
+   "old": 659.0,
+   "new": 560.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3c978f38f3",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-877cb9c53a",
+   "old": 1899.0,
+   "new": 1614.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6a031c8b8c",
+   "old": 89.0,
+   "new": 75.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5f467f0bca",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6cde2b1497",
+   "old": 1799.0,
+   "new": 1529.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-41149b3e91",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-85203dbb26",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f08cf74699",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c4cc420e43",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b81f79aca4",
+   "old": 2499.0,
+   "new": 2124.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-21be986890",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b43e3cae9a",
+   "old": 69.0,
+   "new": 58.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3c6fa10a47",
+   "old": 1179.0,
+   "new": 1002.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4a57e61d71",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-588baab9f4",
+   "old": 1499.0,
+   "new": 1274.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c541beec6c",
+   "old": 669.0,
+   "new": 568.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7febe374b2",
+   "old": 459.0,
+   "new": 390.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-71dd7cd5ea",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ca28456181",
+   "old": 34.99,
+   "new": 29.74,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e43aef4acf",
+   "old": 759.0,
+   "new": 645.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3bb7410a79",
+   "old": 2999.0,
+   "new": 2549.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0a2d64528d",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c2c983ef44",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f501bbbdb7",
+   "old": 239.0,
+   "new": 203.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-eb02610a77",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f28548d68c",
+   "old": 350.0,
+   "new": 297.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-88d7140f51",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0472776dbb",
+   "old": 589.0,
+   "new": 500.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b6134ff23a",
+   "old": 319.0,
+   "new": 271.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5c106e9488",
+   "old": 69.99,
+   "new": 59.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4267797328",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-15da09ee1c",
+   "old": 2299.0,
+   "new": 1954.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bdcc6573e0",
+   "old": 19.0,
+   "new": 16.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-16347466a6",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9158181e68",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-84762bbfd8",
+   "old": 549.0,
+   "new": 466.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-012b242424",
+   "old": 29.0,
+   "new": 24.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3c4ebc26ed",
+   "old": 629.0,
+   "new": 534.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1e044c84d8",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-555c1a75f6",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b99264eead",
+   "old": 130.0,
+   "new": 110.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-eaf9e035ba",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-86d7927bc4",
+   "old": 49.99,
+   "new": 42.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ec9fd859b1",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-249d518d5c",
+   "old": 79.99,
+   "new": 67.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-de994ee6e2",
+   "old": 549.0,
+   "new": 466.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-f39e0e1c7b",
+   "old": 219.99,
+   "new": 186.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8c0f34a022",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-494ede15ed",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1aeb0f00dc",
+   "old": 109.0,
+   "new": 92.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-25fbe576da",
+   "old": 169.0,
+   "new": 143.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-34867a2bd9",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1b95c5b102",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8d5a78371f",
+   "old": 19.0,
+   "new": 16.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b3cf832c31",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-09092e2c0a",
+   "old": 1249.0,
+   "new": 1061.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-74f9762194",
+   "old": 449.0,
+   "new": 381.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-74ed50e96c",
+   "old": 3799.0,
+   "new": 3229.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-29833b4f2a",
+   "old": 149.99,
+   "new": 127.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6e329e44e2",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-746a77a849",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d14fa25c3d",
+   "old": 59.0,
+   "new": 50.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8bde78a600",
+   "old": 549.0,
+   "new": 466.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6a6a67ab73",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ddaf29b8fc",
+   "old": 19.0,
+   "new": 16.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-95bd540cfa",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4bf4667376",
+   "old": 949.0,
+   "new": 806.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a0abecca93",
+   "old": 79.0,
+   "new": 67.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-de980beeb8",
+   "old": 1799.0,
+   "new": 1529.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-de8024aead",
+   "old": 459.0,
+   "new": 390.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bc41b77b52",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ff465ce501",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8fd5421ec1",
+   "old": 999.0,
+   "new": 849.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-daf354bec5",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1524b6a8e8",
+   "old": 2999.0,
+   "new": 2549.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6ffdd41790",
+   "old": 1099.0,
+   "new": 934.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-26a8b97a72",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4ae9598433",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-13156e95e6",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e0cde0d73a",
+   "old": 149.0,
+   "new": 126.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7f3f474306",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-09b0ede5b2",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b790b0fd23",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9328dbfe62",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4dbae097bd",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ccfbfb56cf",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6b2f8264bc",
+   "old": 1499.0,
+   "new": 1274.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3970d29ea4",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7317c9bfe3",
+   "old": 169.0,
+   "new": 84.15,
+   "pct": 0.502
+  },
+  {
+   "id": "gosselin-f53b6e1500",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-cce935a825",
+   "old": 1479.0,
+   "new": 1257.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-29d98b5d53",
+   "old": 219.0,
+   "new": 186.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a5bdd5fc6b",
+   "old": 270.0,
+   "new": 229.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-254a8d0876",
+   "old": 49.99,
+   "new": 42.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-fb34289578",
+   "old": 39.0,
+   "new": 33.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-77006645b8",
+   "old": 549.0,
+   "new": 466.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-33f39eb825",
+   "old": 99.99,
+   "new": 84.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1f24fc69b2",
+   "old": 1399.0,
+   "new": 1189.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b789be3e3a",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-dbb53657a0",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-41cca3fc00",
+   "old": 749.0,
+   "new": 636.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-28d872142c",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5cbbe5daa6",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-64e4e1f928",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d461643cc5",
+   "old": 789.0,
+   "new": 670.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8ebc75d294",
+   "old": 379.0,
+   "new": 322.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9032db5c61",
+   "old": 89.99,
+   "new": 76.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e7f3de353d",
+   "old": 250.0,
+   "new": 212.5,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3040531926",
+   "old": 449.0,
+   "new": 381.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b11e70c06c",
+   "old": 169.0,
+   "new": 143.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0b88c30435",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3fd285a209",
+   "old": 1999.0,
+   "new": 1699.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-49846146de",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-12bb9b5d18",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ddcee3946b",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1d15373d99",
+   "old": 199.0,
+   "new": 169.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d2f1f40b6f",
+   "old": 129.0,
+   "new": 109.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-592804f83f",
+   "old": 209.0,
+   "new": 177.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8f236169d2",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-02afa41578",
+   "old": 299.0,
+   "new": 254.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-69d64fcc34",
+   "old": 24.99,
+   "new": 21.24,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4f43bc2d20",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0403f3b1ed",
+   "old": 299.0,
+   "new": 296.65,
+   "pct": 0.008
+  },
+  {
+   "id": "gosselin-8e91d7ea55",
+   "old": 279.0,
+   "new": 237.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-6f2d2834dc",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-155438a999",
+   "old": 269.0,
+   "new": 228.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-66448d2516",
+   "old": 159.0,
+   "new": 135.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8e5e972fc7",
+   "old": 89.0,
+   "new": 75.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7d6366a523",
+   "old": 1099.0,
+   "new": 934.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1fdc61bd91",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1fed177347",
+   "old": 99.0,
+   "new": 84.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5a4b50aa8c",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-b909aa2f2e",
+   "old": 229.0,
+   "new": 194.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-0e13c9f042",
+   "old": 24.99,
+   "new": 21.24,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-8a56247e0c",
+   "old": 5999.0,
+   "new": 5949.15,
+   "pct": 0.008
+  },
+  {
+   "id": "gosselin-6eed7d2983",
+   "old": 399.0,
+   "new": 339.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-7bf479cc1c",
+   "old": 14.99,
+   "new": 12.74,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-3410cfd54e",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-98f116bf01",
+   "old": 649.0,
+   "new": 551.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-c3d733fc9e",
+   "old": 349.0,
+   "new": 296.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-4440eaccd8",
+   "old": 979.0,
+   "new": 832.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d0d64cd995",
+   "old": 1299.0,
+   "new": 1104.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-ebb2b7c4a2",
+   "old": 459.0,
+   "new": 390.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-a53ca5e299",
+   "old": 1599.0,
+   "new": 1359.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5a5669192d",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-be267af1ab",
+   "old": 899.0,
+   "new": 764.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d0897122df",
+   "old": 699.0,
+   "new": 594.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-d936b3a60d",
+   "old": 49.0,
+   "new": 41.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-2d81bc8970",
+   "old": 29.99,
+   "new": 25.49,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-26eec61072",
+   "old": 59.0,
+   "new": 50.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5360f8334e",
+   "old": 249.0,
+   "new": 211.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9aaa91b750",
+   "old": 599.0,
+   "new": 509.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-9dce908c33",
+   "old": 229.0,
+   "new": 194.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bd15891286",
+   "old": 499.0,
+   "new": 424.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-e5ec0b3115",
+   "old": 649.0,
+   "new": 636.65,
+   "pct": 0.019
+  },
+  {
+   "id": "gosselin-492620d5d2",
+   "old": 3899.0,
+   "new": 3314.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-64fa1604e9",
+   "old": 39.99,
+   "new": 33.99,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-bb9e8db750",
+   "old": 159.0,
+   "new": 135.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-1da8e98ebc",
+   "old": 109.0,
+   "new": 92.65,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-260df0fe5b",
+   "old": 279.0,
+   "new": 237.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-71f8289a73",
+   "old": 119.0,
+   "new": 101.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-488c0fe27e",
+   "old": 549.0,
+   "new": 466.65,
+   "pct": 0.15
+  },
+  {
+   "id": "camtec-5834d5e8d5",
+   "old": 2285.0,
+   "new": 1985.0,
+   "pct": 0.131
+  },
+  {
+   "id": "camtec-1cd937f57f",
+   "old": 1200.0,
+   "new": 985.0,
+   "pct": 0.179
+  },
+  {
+   "id": "camtec-c79c9ba6e3",
+   "old": 5999.95,
+   "new": 5499.95,
+   "pct": 0.083
+  },
+  {
+   "id": "cameracanada-98348f4aef",
+   "old": 1199.0,
+   "new": 1149.0,
    "pct": 0.042
   },
   {
-   "id": "ebay-f0f60aef39",
-   "old": 99.9,
-   "new": 99.62,
-   "pct": 0.003
+   "id": "ebay-c1d8c77069",
+   "old": 1300.0,
+   "new": 1100.0,
+   "pct": 0.154
   },
   {
-   "id": "ebay-25c22f8203",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
+   "id": "ebay-887bf5f68f",
+   "old": 129.0,
+   "new": 119.0,
+   "pct": 0.078
   },
   {
-   "id": "ebay-622b30560b",
-   "old": 5559.72,
-   "new": 5544.14,
-   "pct": 0.003
+   "id": "ebay-075a82596f",
+   "old": 300.0,
+   "new": 175.0,
+   "pct": 0.417
   },
   {
-   "id": "ebay-5f49b2978c",
+   "id": "ebay-eee1ee0331",
+   "old": 1190.0,
+   "new": 1090.0,
+   "pct": 0.084
+  },
+  {
+   "id": "ebay-0b6515ab95",
+   "old": 1800.0,
+   "new": 1500.0,
+   "pct": 0.167
+  },
+  {
+   "id": "ebay-f72ebc8ac5",
+   "old": 5700.0,
+   "new": 4900.0,
+   "pct": 0.14
+  },
+  {
+   "id": "ebay-91d36c9f4c",
+   "old": 3950.0,
+   "new": 3500.0,
+   "pct": 0.114
+  },
+  {
+   "id": "ebay-172000901a",
+   "old": 849.99,
+   "new": 799.99,
+   "pct": 0.059
+  },
+  {
+   "id": "ebay-ebb6a0eac8",
+   "old": 164.99,
+   "new": 154.99,
+   "pct": 0.061
+  },
+  {
+   "id": "ebay-168ab90e98",
    "old": 275.0,
-   "new": 250.0,
-   "pct": 0.091
+   "new": 195.0,
+   "pct": 0.291
   },
   {
-   "id": "ebay-2a132472a2",
-   "old": 212.99,
-   "new": 191.69,
+   "id": "ebay-cd4145ec81",
+   "old": 550.0,
+   "new": 450.0,
+   "pct": 0.182
+  },
+  {
+   "id": "ebay-655833a5d5",
+   "old": 7320.0,
+   "new": 7250.0,
+   "pct": 0.01
+  },
+  {
+   "id": "ebay-cf4d770810",
+   "old": 69.99,
+   "new": 62.99,
    "pct": 0.1
   },
   {
-   "id": "ebay-8794faa3a5",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
+   "id": "ebay-76f3c234c7",
+   "old": 1044.89,
+   "new": 911.9,
+   "pct": 0.127
   },
   {
-   "id": "ebay-0a5366b1ae",
-   "old": 260.11,
-   "new": 259.3,
-   "pct": 0.003
+   "id": "ebay-477b8032a6",
+   "old": 824.99,
+   "new": 799.99,
+   "pct": 0.03
   },
   {
-   "id": "ebay-b41115ac5f",
-   "old": 3561.36,
-   "new": 3551.38,
-   "pct": 0.003
+   "id": "ebay-9f8bc6b74b",
+   "old": 92.0,
+   "new": 86.7,
+   "pct": 0.058
   },
   {
-   "id": "ebay-79e5eb31bd",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
+   "id": "ebay-fdf506ca80",
+   "old": 84.99,
+   "new": 79.99,
+   "pct": 0.059
   },
   {
-   "id": "ebay-14ff8dc614",
-   "old": 96349.5,
-   "new": 96079.5,
-   "pct": 0.003
+   "id": "ebay-e6a02d8091",
+   "old": 500.52,
+   "new": 490.0,
+   "pct": 0.021
   },
   {
-   "id": "ebay-778fbba501",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
+   "id": "ebay-4dca0cc1ad",
+   "old": 150.0,
+   "new": 125.0,
+   "pct": 0.167
   },
   {
-   "id": "ebay-2509c42509",
-   "old": 121.33,
-   "new": 120.99,
-   "pct": 0.003
+   "id": "ebay-9bce12e9fb",
+   "old": 94.99,
+   "new": 84.99,
+   "pct": 0.105
   },
   {
-   "id": "ebay-09fa34a26f",
-   "old": 214.11,
-   "new": 213.51,
-   "pct": 0.003
+   "id": "ebay-ce2c492ad8",
+   "old": 99.99,
+   "new": 64.99,
+   "pct": 0.35
   },
   {
-   "id": "ebay-7965861e3e",
-   "old": 128.47,
-   "new": 128.11,
-   "pct": 0.003
+   "id": "ebay-066d2d450f",
+   "old": 199.99,
+   "new": 174.99,
+   "pct": 0.125
   },
   {
-   "id": "ebay-e8c16bc9f6",
-   "old": 114.19,
-   "new": 113.87,
-   "pct": 0.003
+   "id": "ebay-440f7361e7",
+   "old": 129.99,
+   "new": 109.99,
+   "pct": 0.154
   },
   {
-   "id": "ebay-5a7dc8d71d",
-   "old": 114.19,
-   "new": 113.87,
-   "pct": 0.003
+   "id": "ebay-4c766f2fef",
+   "old": 229.99,
+   "new": 174.99,
+   "pct": 0.239
   },
   {
-   "id": "ebay-84608569cd",
-   "old": 171.29,
-   "new": 170.81,
-   "pct": 0.003
+   "id": "ebay-3ed67de44d",
+   "old": 82.99,
+   "new": 79.99,
+   "pct": 0.036
   },
   {
-   "id": "ebay-cbcefcd5ec",
-   "old": 157.01,
-   "new": 156.57,
-   "pct": 0.003
+   "id": "ebay-3ad07c5385",
+   "old": 143.99,
+   "new": 135.99,
+   "pct": 0.056
   },
   {
-   "id": "ebay-7e3707e21e",
-   "old": 128.47,
-   "new": 128.11,
-   "pct": 0.003
+   "id": "ebay-8aa3f233e2",
+   "old": 71.99,
+   "new": 67.99,
+   "pct": 0.056
   },
   {
-   "id": "ebay-b7b260bfef",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
+   "id": "ebay-6cce2e3779",
+   "old": 79.95,
+   "new": 63.16,
+   "pct": 0.21
   },
   {
-   "id": "ebay-75817893b3",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
+   "id": "ebay-66d8c0e6ad",
+   "old": 159.99,
+   "new": 139.0,
+   "pct": 0.131
   },
   {
-   "id": "ebay-26e7097dbe",
-   "old": 128.45,
-   "new": 128.09,
-   "pct": 0.003
+   "id": "ebay-3ab98cb658",
+   "old": 129.0,
+   "new": 99.0,
+   "pct": 0.233
   },
   {
-   "id": "ebay-d2e19f3a5a",
-   "old": 556.69,
-   "new": 555.13,
-   "pct": 0.003
+   "id": "ebay-8d255902fb",
+   "old": 103.99,
+   "new": 97.99,
+   "pct": 0.058
   },
   {
-   "id": "ebay-8168cac7f1",
-   "old": 128.45,
-   "new": 128.09,
-   "pct": 0.003
+   "id": "ebay-27b7183cf0",
+   "old": 219.99,
+   "new": 199.99,
+   "pct": 0.091
   },
   {
-   "id": "ebay-9d992a5672",
-   "old": 107.04,
-   "new": 106.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-dd203d52a0",
-   "old": 99.9,
-   "new": 99.62,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7285dcb012",
-   "old": 2704.92,
-   "new": 2697.34,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-3f9d9388f7",
-   "old": 856.44,
-   "new": 854.04,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e6de66c08a",
-   "old": 426.79,
-   "new": 425.6,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e3bec446e7",
-   "old": 121.33,
-   "new": 120.99,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-8a7714442c",
-   "old": 78.48,
-   "new": 78.26,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-4bca705247",
-   "old": 4988.76,
-   "new": 4974.78,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-cb56290722",
-   "old": 171.22,
-   "new": 170.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-ef03a330d8",
-   "old": 635.19,
-   "new": 633.41,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7b0cd40ba0",
-   "old": 107.06,
-   "new": 106.76,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-0a9d4aba37",
-   "old": 182.71,
-   "new": 182.2,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-66990bc6a4",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-738c874d0d",
-   "old": 114.19,
-   "new": 113.87,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-03f7dd2560",
-   "old": 77.08,
-   "new": 76.86,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-a3b85fa041",
-   "old": 1277.52,
-   "new": 1273.94,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-19a806cbf7",
-   "old": 1277.52,
-   "new": 1273.94,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-29d661ab0a",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e2c7eb0fc6",
-   "old": 566.68,
-   "new": 565.09,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-440de1bd84",
-   "old": 856.44,
-   "new": 854.04,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-efc65424ce",
-   "old": 492.45,
-   "new": 491.07,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-b3e8809e70",
-   "old": 8557.26,
-   "new": 8533.28,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-95895188f6",
-   "old": 4275.06,
-   "new": 4263.08,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-a67bfedb45",
-   "old": 19262.76,
-   "new": 19208.78,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-fb43ba169e",
-   "old": 4275.06,
-   "new": 4263.08,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-2befedd065",
-   "old": 349.71,
-   "new": 348.73,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-f55ad69e06",
-   "old": 11412.06,
-   "new": 11380.08,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-ad14e43a09",
-   "old": 563.82,
-   "new": 562.24,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-21a15bac8e",
-   "old": 285.48,
-   "new": 284.68,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-45ddea6699",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-bba6939f80",
-   "old": 102.77,
-   "new": 102.48,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-68f21eef6b",
-   "old": 27834.3,
-   "new": 27756.3,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c66369eeff",
+   "id": "ebay-54c5fb58d6",
    "old": 249.99,
    "new": 224.99,
    "pct": 0.1
   },
   {
-   "id": "ebay-36b380b38e",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
+   "id": "ebay-40332e50f2",
+   "old": 124.99,
+   "new": 99.99,
+   "pct": 0.2
   },
   {
-   "id": "ebay-99c6b584fc",
-   "old": 84.63,
-   "new": 62.63,
-   "pct": 0.26
+   "id": "ebay-007277b512",
+   "old": 99.99,
+   "new": 94.99,
+   "pct": 0.05
   },
   {
-   "id": "ebay-d585001974",
-   "old": 79.99,
+   "id": "ebay-ca38ce3e7e",
+   "old": 125.0,
+   "new": 112.5,
+   "pct": 0.1
+  },
+  {
+   "id": "ebay-5cafb67bec",
+   "old": 400.0,
+   "new": 350.0,
+   "pct": 0.125
+  },
+  {
+   "id": "ebay-b52143fdb3",
+   "old": 949.0,
+   "new": 899.0,
+   "pct": 0.053
+  },
+  {
+   "id": "ebay-90accfd25d",
+   "old": 229.95,
+   "new": 205.0,
+   "pct": 0.109
+  },
+  {
+   "id": "ebay-113036a80d",
+   "old": 1899.99,
+   "new": 1799.99,
+   "pct": 0.053
+  },
+  {
+   "id": "ebay-0ed9fb0ea3",
+   "old": 649.0,
+   "new": 559.0,
+   "pct": 0.139
+  },
+  {
+   "id": "ebay-dbb877e8c1",
+   "old": 115.0,
+   "new": 100.76,
+   "pct": 0.124
+  },
+  {
+   "id": "ebay-6857cec7c3",
+   "old": 519.99,
+   "new": 499.99,
+   "pct": 0.038
+  },
+  {
+   "id": "ebay-9a2eed80e0",
+   "old": 449.99,
+   "new": 429.99,
+   "pct": 0.044
+  },
+  {
+   "id": "ebay-c26eff3e29",
+   "old": 60000.0,
+   "new": 49999.0,
+   "pct": 0.167
+  },
+  {
+   "id": "ebay-d44c9c8c2f",
+   "old": 69.99,
    "new": 59.99,
-   "pct": 0.25
+   "pct": 0.143
   },
   {
-   "id": "ebay-cc796ec8d6",
-   "old": 1926.98,
-   "new": 1921.58,
-   "pct": 0.003
+   "id": "ebay-11a3df075a",
+   "old": 220.0,
+   "new": 180.0,
+   "pct": 0.182
   },
   {
-   "id": "ebay-3c4c5c5127",
-   "old": 78.48,
-   "new": 78.26,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e394b596ee",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-fd5b12f373",
-   "old": 99.85,
-   "new": 99.57,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c9fef2bf09",
-   "old": 285.48,
-   "new": 284.68,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-69b269933e",
-   "old": 499.59,
-   "new": 498.19,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-0c7b05b0d3",
-   "old": 71.3,
-   "new": 71.1,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-11344cee96",
-   "old": 285.41,
-   "new": 284.61,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-f512465701",
-   "old": 85.62,
-   "new": 85.38,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-9bebc92505",
-   "old": 278.31,
-   "new": 277.53,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7326249911",
-   "old": 606.65,
-   "new": 604.95,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-68b602a08b",
+   "id": "ebay-c8b3a1e655",
    "old": 199.99,
    "new": 189.99,
    "pct": 0.05
   },
   {
-   "id": "ebay-0617d1c9b5",
-   "old": 613.77,
-   "new": 612.05,
-   "pct": 0.003
+   "id": "ebay-f03ef11a59",
+   "old": 524.99,
+   "new": 509.99,
+   "pct": 0.029
   },
   {
-   "id": "ebay-828ba2c24f",
-   "old": 300.0,
-   "new": 250.0,
-   "pct": 0.167
+   "id": "ebay-94fc8eefea",
+   "old": 549.89,
+   "new": 471.9,
+   "pct": 0.142
   },
   {
-   "id": "ebay-8affb4f098",
-   "old": 99.89,
-   "new": 99.61,
-   "pct": 0.003
+   "id": "ebay-a92a34d361",
+   "old": 109.99,
+   "new": 98.99,
+   "pct": 0.1
   },
   {
-   "id": "ebay-d2167fd007",
-   "old": 285.45,
-   "new": 284.65,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-bd2f2d6925",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-18bf6b5215",
-   "old": 195.0,
-   "new": 185.0,
+   "id": "ebay-810b6d7c6f",
+   "old": 395.0,
+   "new": 375.0,
    "pct": 0.051
   },
   {
-   "id": "ebay-2573bc44fc",
-   "old": 149.86,
-   "new": 149.44,
-   "pct": 0.003
+   "id": "ebay-0cd47a7f56",
+   "old": 1124.99,
+   "new": 1099.99,
+   "pct": 0.022
   },
   {
-   "id": "ebay-a3ea1e3273",
-   "old": 79.99,
-   "new": 74.99,
+   "id": "ebay-130127bd1b",
+   "old": 110.0,
+   "new": 99.0,
+   "pct": 0.1
+  },
+  {
+   "id": "ebay-3ee31f42ec",
+   "old": 65.0,
+   "new": 60.0,
+   "pct": 0.077
+  },
+  {
+   "id": "ebay-317670014b",
+   "old": 89.99,
+   "new": 84.99,
+   "pct": 0.056
+  },
+  {
+   "id": "ebay-537b213669",
+   "old": 159.99,
+   "new": 149.99,
    "pct": 0.063
   },
   {
-   "id": "ebay-2e410dc564",
-   "old": 189.99,
-   "new": 170.99,
+   "id": "ebay-da4ded7836",
+   "old": 206.99,
+   "new": 195.99,
+   "pct": 0.053
+  },
+  {
+   "id": "ebay-01eefc24e2",
+   "old": 360.99,
+   "new": 341.99,
+   "pct": 0.053
+  },
+  {
+   "id": "ebay-a38fd73edb",
+   "old": 2450.0,
+   "new": 2380.0,
+   "pct": 0.029
+  },
+  {
+   "id": "ebay-0302e3a4ef",
+   "old": 159.99,
+   "new": 143.99,
    "pct": 0.1
   },
   {
-   "id": "ebay-d30c27c29a",
-   "old": 230.0,
-   "new": 190.0,
-   "pct": 0.174
+   "id": "ebay-9e285eef53",
+   "old": 350.0,
+   "new": 297.5,
+   "pct": 0.15
   },
   {
-   "id": "ebay-1ee2fce50f",
-   "old": 171.27,
-   "new": 170.79,
-   "pct": 0.003
+   "id": "ebay-daf645aff5",
+   "old": 262.99,
+   "new": 248.99,
+   "pct": 0.053
   },
   {
-   "id": "ebay-03a01079cc",
-   "old": 228.31,
-   "new": 227.67,
-   "pct": 0.003
+   "id": "ebay-5ee532c828",
+   "old": 140.99,
+   "new": 132.99,
+   "pct": 0.057
   },
   {
-   "id": "ebay-b5cfecb841",
-   "old": 249.99,
-   "new": 229.99,
-   "pct": 0.08
+   "id": "ebay-9f286a09af",
+   "old": 265.0,
+   "new": 240.0,
+   "pct": 0.094
   },
   {
-   "id": "ebay-a415c90e58",
-   "old": 206.94,
-   "new": 206.36,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-0fd5df95a5",
-   "old": 112.49,
-   "new": 99.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-ba55217108",
-   "old": 395.0,
-   "new": 295.0,
-   "pct": 0.253
-  },
-  {
-   "id": "ebay-53b24aacba",
-   "old": 135.0,
-   "new": 99.0,
-   "pct": 0.267
-  },
-  {
-   "id": "ebay-a5d099dec0",
-   "old": 585.99,
-   "new": 527.39,
-   "pct": 0.1
-  },
-  {
-   "id": "ebay-c2305d5b5e",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-046e0ca64a",
-   "old": 239.0,
-   "new": 237.0,
-   "pct": 0.008
-  },
-  {
-   "id": "ebay-eb4f9eb0f9",
-   "old": 64.22,
-   "new": 64.04,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c4ab04f0f0",
-   "old": 375.0,
-   "new": 280.0,
-   "pct": 0.253
-  },
-  {
-   "id": "ebay-3f34fa558e",
-   "old": 114.16,
-   "new": 113.84,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5d1b557a5f",
-   "old": 625.0,
-   "new": 475.0,
-   "pct": 0.24
-  },
-  {
-   "id": "ebay-916f439e0b",
-   "old": 220.0,
-   "new": 195.0,
-   "pct": 0.114
-  },
-  {
-   "id": "ebay-aecc80f4db",
+   "id": "ebay-62f811ea12",
    "old": 119.99,
    "new": 107.99,
    "pct": 0.1
   },
   {
-   "id": "ebay-8ed6551cff",
-   "old": 148.49,
-   "new": 131.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-671934f1eb",
-   "old": 123.99,
-   "new": 119.99,
-   "pct": 0.032
-  },
-  {
-   "id": "ebay-ffee411115",
-   "old": 2232.45,
-   "new": 2226.2,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c34bb1f984",
-   "old": 506.73,
-   "new": 505.31,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-441ce1872e",
-   "old": 157.0,
-   "new": 156.56,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-851f6cd082",
-   "old": 506.73,
-   "new": 505.31,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e582811d1a",
-   "old": 279.99,
-   "new": 259.99,
-   "pct": 0.071
-  },
-  {
-   "id": "ebay-094b4101ca",
-   "old": 359.99,
-   "new": 339.99,
-   "pct": 0.056
-  },
-  {
-   "id": "ebay-6f48d01ec0",
-   "old": 211.49,
-   "new": 187.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-cdd882c6ff",
-   "old": 130.49,
-   "new": 115.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-b68e4d4f59",
-   "old": 67.49,
-   "new": 59.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-d043dcc619",
-   "old": 555.99,
-   "new": 500.39,
+   "id": "ebay-0d0a721626",
+   "old": 99.99,
+   "new": 89.99,
    "pct": 0.1
   },
   {
-   "id": "ebay-b5ef6c9688",
-   "old": 221.99,
-   "new": 199.79,
+   "id": "ebay-f73f65b50e",
+   "old": 129.99,
+   "new": 116.99,
    "pct": 0.1
   },
   {
-   "id": "ebay-4e3fabda73",
-   "old": 706.56,
-   "new": 704.58,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-d8daec5dc3",
-   "old": 89.99,
-   "new": 69.99,
-   "pct": 0.222
-  },
-  {
-   "id": "ebay-67436167c8",
-   "old": 161.99,
-   "new": 145.79,
-   "pct": 0.1
-  },
-  {
-   "id": "ebay-4bce7e4c0e",
-   "old": 3950.0,
-   "new": 3850.0,
-   "pct": 0.025
-  },
-  {
-   "id": "ebay-d02f37dbc9",
-   "old": 385.38,
-   "new": 384.3,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-f1fbf9af9a",
-   "old": 179.99,
-   "new": 161.99,
-   "pct": 0.1
-  },
-  {
-   "id": "ebay-d1010ca944",
-   "old": 135.53,
-   "new": 135.15,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-65c7a18ecf",
-   "old": 99.85,
-   "new": 99.57,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-1b5b5ab4b5",
-   "old": 385.38,
-   "new": 384.3,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7150d1d73d",
-   "old": 214.1,
-   "new": 213.5,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-b2e108eb0e",
-   "old": 142.73,
-   "new": 142.33,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c93ae37240",
-   "old": 142.67,
-   "new": 142.27,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-24a75641cf",
-   "old": 413.87,
-   "new": 412.71,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-f5956da230",
-   "old": 142.73,
-   "new": 142.33,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-bbc3017d6b",
-   "old": 128.39,
-   "new": 128.03,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5970501085",
-   "old": 85.57,
-   "new": 85.33,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-48066a8d47",
-   "old": 85.63,
-   "new": 85.39,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-f03dd74ba3",
-   "old": 171.22,
-   "new": 170.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-1aea49cb2d",
-   "old": 185.49,
-   "new": 184.97,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-fb9d58c73b",
-   "old": 428.21,
-   "new": 427.01,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-6229390e00",
-   "old": 271.19,
-   "new": 270.43,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e49919503a",
-   "old": 485.3,
-   "new": 483.94,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-f0dc123313",
-   "old": 199.82,
-   "new": 199.26,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-fc03fcd2cd",
-   "old": 64.23,
-   "new": 64.05,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-0800f7ada0",
-   "old": 642.33,
-   "new": 640.53,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-63ac809897",
-   "old": 699.0,
-   "new": 670.0,
-   "pct": 0.041
-  },
-  {
-   "id": "ebay-923cdfe5d7",
-   "old": 89.99,
-   "new": 79.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-beb2d98990",
-   "old": 125.72,
-   "new": 80.0,
-   "pct": 0.364
-  },
-  {
-   "id": "ebay-0336bff9bd",
-   "old": 374.99,
-   "new": 364.99,
-   "pct": 0.027
-  },
-  {
-   "id": "ebay-b237333074",
-   "old": 142.74,
-   "new": 142.34,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-109521884a",
-   "old": 135.59,
-   "new": 135.21,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5243ef670f",
-   "old": 178.28,
-   "new": 177.78,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e800700462",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-1bd5f6d359",
-   "old": 713.7,
-   "new": 711.7,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7920e66e85",
-   "old": 128.45,
-   "new": 128.09,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-299641d4ae",
-   "old": 185.49,
-   "new": 184.97,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-169b6cb43e",
-   "old": 235.52,
-   "new": 234.86,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-0003c2bd69",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e16de90a0a",
-   "old": 85.63,
-   "new": 85.39,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-a9c824ebfe",
-   "old": 64.22,
-   "new": 64.04,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-47f30ee723",
-   "old": 85.64,
-   "new": 85.4,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e10a9b1ef5",
-   "old": 174.99,
-   "new": 131.24,
-   "pct": 0.25
-  },
-  {
-   "id": "ebay-4125aac8c3",
-   "old": 342.58,
-   "new": 341.62,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-406f4331ca",
-   "old": 70.19,
-   "new": 69.99,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-33a66177e0",
-   "old": 107.04,
-   "new": 106.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-86871a85cb",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-a4bd7d4599",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-6a82913361",
-   "old": 99.0,
-   "new": 92.0,
-   "pct": 0.071
-  },
-  {
-   "id": "ebay-bc43bb8a7f",
-   "old": 199.84,
-   "new": 199.28,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7c03d45a2b",
-   "old": 927.81,
-   "new": 925.21,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-cea787cc9c",
-   "old": 121.33,
-   "new": 120.99,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-23cbdd8c23",
-   "old": 284.05,
-   "new": 283.26,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c15dc48261",
-   "old": 14266.86,
-   "new": 14226.88,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-ed4333551b",
-   "old": 55668.6,
-   "new": 55512.6,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-91e4b2b8cd",
-   "old": 139.99,
-   "new": 119.99,
-   "pct": 0.143
-  },
-  {
-   "id": "ebay-bdbcdcc468",
-   "old": 64.16,
-   "new": 63.98,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-98ee61711d",
-   "old": 269.99,
-   "new": 239.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-169076c2c2",
-   "old": 206.96,
-   "new": 206.38,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-fe9e300dd5",
+   "id": "ebay-ebf91de66a",
    "old": 119.99,
-   "new": 113.99,
-   "pct": 0.05
+   "new": 107.99,
+   "pct": 0.1
   },
   {
-   "id": "ebay-d91ab573c7",
-   "old": 78.44,
-   "new": 78.22,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-0b139e31e8",
-   "old": 106.98,
-   "new": 106.68,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-64f2ca960c",
-   "old": 326.87,
-   "new": 325.96,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c399e3c2ed",
-   "old": 265.48,
-   "new": 264.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c5234e4b1a",
-   "old": 127.02,
-   "new": 126.67,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-f3fa2daf1a",
-   "old": 185.55,
-   "new": 185.03,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-6e48f8d745",
-   "old": 356.78,
-   "new": 355.78,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-6df206045f",
-   "old": 214.04,
-   "new": 213.44,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-16a48a4611",
-   "old": 328.23,
-   "new": 327.31,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-fd2862aff1",
-   "old": 61.38,
-   "new": 61.21,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-a149cbe964",
-   "old": 171.22,
-   "new": 170.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-36c65dba28",
-   "old": 78.51,
-   "new": 78.29,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5446780b8c",
-   "old": 328.23,
-   "new": 327.31,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e7add5b03a",
-   "old": 85.63,
-   "new": 85.39,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-ef80a93d10",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-a5228e9ca0",
-   "old": 328.23,
-   "new": 327.31,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-8226545bb4",
-   "old": 179.84,
-   "new": 179.33,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-39a5bcaa2e",
-   "old": 71.36,
-   "new": 71.16,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-454ed45b43",
-   "old": 128.45,
-   "new": 128.09,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7d763e1e3f",
-   "old": 214.04,
-   "new": 213.44,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-698ec2cbe7",
-   "old": 284.04,
-   "new": 283.24,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-81122a838b",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e5b5f13e16",
-   "old": 171.27,
-   "new": 170.79,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-644914256c",
-   "old": 85.63,
-   "new": 85.39,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5c0c8356e7",
-   "old": 142.73,
-   "new": 142.33,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-bd2483a6bf",
-   "old": 199.82,
-   "new": 199.26,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-2a70dc8834",
-   "old": 171.27,
-   "new": 170.79,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-ee02d0beda",
-   "old": 71.3,
-   "new": 71.1,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-150ea594aa",
-   "old": 142.73,
-   "new": 142.33,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-fd8f7bca8b",
-   "old": 299.74,
-   "new": 298.9,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5e54ddb77f",
-   "old": 142.73,
-   "new": 142.33,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-009f9286a6",
-   "old": 78.49,
-   "new": 78.27,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-2817fabf05",
-   "old": 389.99,
-   "new": 331.49,
-   "pct": 0.15
-  },
-  {
-   "id": "ebay-37e8f3d669",
-   "old": 121.33,
-   "new": 120.99,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7ab9f06660",
-   "old": 134.99,
-   "new": 119.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-04b42012a1",
-   "old": 92.78,
-   "new": 92.52,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-97c5fa38f7",
-   "old": 157.0,
-   "new": 156.56,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-b4789ef627",
-   "old": 107.04,
-   "new": 106.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5253e9e290",
-   "old": 128.44,
-   "new": 128.08,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-284acb458f",
-   "old": 142.73,
-   "new": 142.33,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-33036a8c65",
-   "old": 4132.32,
-   "new": 4120.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-dd474f716a",
-   "old": 114.19,
-   "new": 113.87,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-41246cb93b",
-   "old": 125.71,
-   "new": 125.36,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-339135ad1f",
-   "old": 24972.36,
-   "new": 24902.38,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-48d0d7245a",
-   "old": 112.76,
-   "new": 112.45,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-53035bf57a",
-   "old": 114.99,
-   "new": 86.24,
+   "id": "ebay-f880f17400",
+   "old": 99.99,
+   "new": 74.99,
    "pct": 0.25
   },
   {
-   "id": "ebay-3a97e82438",
-   "old": 194.83,
-   "new": 194.28,
-   "pct": 0.003
+   "id": "ebay-c124b98526",
+   "old": 650.0,
+   "new": 550.0,
+   "pct": 0.154
   },
   {
-   "id": "ebay-970ced2f3c",
-   "old": 64.22,
-   "new": 64.04,
-   "pct": 0.003
+   "id": "ebay-1045f531bc",
+   "old": 119.99,
+   "new": 99.0,
+   "pct": 0.175
   },
   {
-   "id": "ebay-e4695f9fc6",
-   "old": 157.49,
-   "new": 139.99,
-   "pct": 0.111
+   "id": "ebay-b4936c4b76",
+   "old": 3330.0,
+   "new": 3280.0,
+   "pct": 0.015
   },
   {
-   "id": "ebay-4262397625",
-   "old": 128.45,
-   "new": 128.09,
-   "pct": 0.003
+   "id": "ebay-1445cb637d",
+   "old": 165.0,
+   "new": 155.0,
+   "pct": 0.061
   },
   {
-   "id": "ebay-20b8d63ab7",
-   "old": 114.19,
-   "new": 113.87,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-23ab0bbef3",
-   "old": 160.0,
-   "new": 130.0,
-   "pct": 0.188
-  },
-  {
-   "id": "ebay-553daee841",
-   "old": 300.0,
-   "new": 250.0,
-   "pct": 0.167
-  },
-  {
-   "id": "ebay-1aacb99c51",
-   "old": 4275.06,
-   "new": 4263.08,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-5f73442b25",
-   "old": 4560.54,
-   "new": 4547.76,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c47ef870bb",
-   "old": 14266.86,
-   "new": 14226.88,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-382aadfd8e",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c68a09b198",
-   "old": 85.63,
-   "new": 85.39,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-acd6b8b9cd",
-   "old": 68.5,
-   "new": 68.31,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-baa679e9da",
-   "old": 114.18,
-   "new": 113.86,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-3d653c92e0",
-   "old": 193.49,
-   "new": 171.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-fb051f5818",
-   "old": 85.49,
-   "new": 75.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-949426aafa",
-   "old": 449.99,
-   "new": 399.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-a7bf1135bc",
-   "old": 269.99,
-   "new": 239.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-0662c13eea",
-   "old": 94.49,
-   "new": 83.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-9dfd5ec8e7",
-   "old": 89.99,
-   "new": 79.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-66d229788a",
-   "old": 224.99,
-   "new": 199.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-d18827e4f3",
-   "old": 215.99,
-   "new": 191.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-8bd4f7a176",
-   "old": 421.08,
-   "new": 419.9,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-c815c22479",
-   "old": 89.99,
-   "new": 79.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-587a213df8",
-   "old": 21403.86,
-   "new": 21343.88,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-8258bec334",
-   "old": 3133.14,
-   "new": 3124.36,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-045877cf25",
-   "old": 228.38,
-   "new": 227.74,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-36ef66c339",
-   "old": 3275.88,
-   "new": 3266.7,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-daafa61862",
-   "old": 19262.76,
-   "new": 19208.78,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-acac0f0c16",
-   "old": 2133.96,
-   "new": 2127.98,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-0ce214c3b7",
-   "old": 170.99,
-   "new": 151.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-1531ecb2e3",
-   "old": 182.38,
-   "new": 181.87,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-02db9ae9b3",
-   "old": 182.38,
-   "new": 181.87,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-90e14f3749",
-   "old": 1991.22,
-   "new": 1985.64,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-7fba482e6a",
-   "old": 5702.46,
-   "new": 5686.48,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-584a809ef2",
-   "old": 45669.66,
-   "new": 45541.68,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-bffd2501c0",
-   "old": 6066.44,
-   "new": 6049.44,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-b6c78378a8",
-   "old": 128458.86,
-   "new": 128098.88,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-e7736b1a5d",
-   "old": 103.49,
-   "new": 91.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-e389a1c7c2",
-   "old": 121.33,
-   "new": 120.99,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-3c9067bc9a",
-   "old": 380.0,
-   "new": 281.2,
-   "pct": 0.26
-  },
-  {
-   "id": "ebay-c43da1b890",
-   "old": 4275.06,
-   "new": 4263.08,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-0a02ca1d9e",
-   "old": 4275.06,
-   "new": 4263.08,
-   "pct": 0.003
-  },
-  {
-   "id": "ebay-30133fbf4f",
-   "old": 125.99,
-   "new": 111.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-341538bebc",
-   "old": 67.49,
-   "new": 59.99,
-   "pct": 0.111
-  },
-  {
-   "id": "ebay-72a96a0cf3",
-   "old": 1100.0,
-   "new": 1000.0,
-   "pct": 0.091
-  },
-  {
-   "id": "ebay-977cb473c0",
-   "old": 179.99,
-   "new": 159.99,
-   "pct": 0.111
+   "id": "ebay-0b00e44af8",
+   "old": 67.99,
+   "new": 63.99,
+   "pct": 0.059
   }
  ],
- "removed": 220
+ "removed": 321
 }

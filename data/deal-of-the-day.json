@@ -1097,5 +1097,32 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-03T13:59:58+00:00",
   "date": "2026-12-03"
+ },
+ {
+  "type": "listing",
+  "id": "gosselin-254a8d0876",
+  "title": "Pentax 135mm F3.5 SMC",
+  "dealer": "Gosselin Photo",
+  "url": "https://gosselinphoto.ca/products/pentax-ricoh-usage-8-pentax-135mm-f35-smc-u106734",
+  "price_cad": 42.49,
+  "comp_median": 99.0,
+  "comps": 4,
+  "model_key": "lens-pentax-pentax-k-135mm-f3_5",
+  "model_name": "Pentax 135mm f/3.5 (Pentax K)",
+  "condition": "Good",
+  "reasons": [
+   "57% below the median of 4 comparable listings",
+   "price dropped 15% (was $50)"
+  ],
+  "score": 70.1,
+  "is_new": false,
+  "deal_score": 100,
+  "score_why": [
+   "57% below the median of 4 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-04T19:58:57+00:00",
+  "date": "2026-12-04"
  }
 ]
