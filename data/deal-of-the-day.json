@@ -1124,5 +1124,32 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-04T19:58:57+00:00",
   "date": "2026-12-04"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-fdf506ca80",
+  "title": "Canon Zoom Lens EF-S 55-250mm f/4-5.6 IS Telephoto Zoom Lens w/ Canon ET-60 Hood",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/840139393333?hash=itemc39c35c935%3Ag%3A5r4AAeSw9mFq%7EMnX&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 69.99,
+  "comp_median": 157.5,
+  "comps": 10,
+  "model_key": "lens-canon-canon-ef-55-250mm-f4-5_6-stab",
+  "model_name": "Canon 55-250mm f/4-5.6 STAB (Canon EF)",
+  "condition": null,
+  "reasons": [
+   "56% below the median of 10 comparable listings",
+   "price dropped 12% (was $80)"
+  ],
+  "score": 73.1,
+  "is_new": false,
+  "deal_score": 100,
+  "score_why": [
+   "56% below the median of 10 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-05T19:37:44+00:00",
+  "date": "2026-12-05"
  }
 ]
