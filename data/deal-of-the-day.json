@@ -1151,5 +1151,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-05T19:37:44+00:00",
   "date": "2026-12-05"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-b0dd9a687a",
+  "title": "Nikon D3200 24.2MP Digital SLR DSLR Camera",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/860207176309?hash=itemc84857da75%3Ag%3A2g4AAeSwnfBrFHOt&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 189.99,
+  "comp_median": 274.75,
+  "comps": 15,
+  "model_key": "camera-nikon-d3200",
+  "model_name": "Nikon D3200",
+  "condition": null,
+  "reasons": [
+   "31% below the median of 15 comparable listings"
+  ],
+  "score": 48.8,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "31% below the median of 15 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-06T19:35:25+00:00",
+  "date": "2026-12-06"
  }
 ]
