@@ -1204,5 +1204,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-08T00:53:46+00:00",
   "date": "2026-12-07"
+ },
+ {
+  "type": "listing",
+  "id": "gosselin-fb9d3526ed",
+  "title": "Nikon D7000",
+  "dealer": "Gosselin Photo",
+  "url": "https://gosselinphoto.ca/products/nikon-usage-8-nikon-d7000-u108986",
+  "price_cad": 143.65,
+  "comp_median": 299.5,
+  "comps": 10,
+  "model_key": "camera-nikon-d7000",
+  "model_name": "Nikon D7000",
+  "condition": "Good",
+  "reasons": [
+   "52% below the median of 10 comparable listings"
+  ],
+  "score": 70.0,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "52% below the median of 10 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-08T22:42:38+00:00",
+  "date": "2026-12-08"
  }
 ]
