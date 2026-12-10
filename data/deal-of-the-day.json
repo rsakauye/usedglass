@@ -1230,5 +1230,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-08T22:42:38+00:00",
   "date": "2026-12-08"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-3dc4ddf9f0",
+  "title": "Canon AE-1 35mm SLR Film Camera w/ Canon FD 50mm f/1.8 Lens - Tested",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/880190910407?hash=itemccef776fc7%3Ag%3AoucAAeSwIEFrGKST&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 149.95,
+  "comp_median": 290.6,
+  "comps": 52,
+  "model_key": "camera-canon-ae1",
+  "model_name": "Canon AE1",
+  "condition": null,
+  "reasons": [
+   "48% below the median of 52 comparable listings"
+  ],
+  "score": 66.4,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "48% below the median of 52 comparable listings",
+   "looks like a kit or a different version, so it is only compared with similar listings"
+  ],
+  "score_basis": "history only (bundle or version mismatch)",
+  "fetched_at": "2026-12-10T01:51:49+00:00",
+  "date": "2026-12-09"
  }
 ]

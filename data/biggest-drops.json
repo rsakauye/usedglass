@@ -1,24 +1,9 @@
 {
- "week_start": "2026-12-01",
- "week_end": "2026-12-08",
- "generated_at": "2026-12-08T22:42:38+00:00",
+ "week_start": "2026-12-02",
+ "week_end": "2026-12-09",
+ "generated_at": "2026-12-10T01:51:49+00:00",
  "count": 25,
  "items": [
-  {
-   "id": "ebay-d875deb244",
-   "title": "MINT Nikon N2000 35mm Film Camera - WORKS",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/128221160271?hash=item1dda93a34f%3Ag%3AgQAAAeSwj9drD7rA&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 220,
-   "new_price": 99,
-   "pct": 0.55,
-   "saved_cad": 121,
-   "drop_date": "2026-12-02",
-   "model_path": null
-  },
   {
    "id": "ebay-beb2d98990",
    "title": "Photoflex twin-lens reflex (TLR) medium-format camera",
@@ -65,21 +50,6 @@
    "model_path": null
   },
   {
-   "id": "downtowncamera-222ed55962",
-   "title": "MINOLTA 7000 W/50F1.7 DATE",
-   "dealer": "Downtown Camera",
-   "url": "https://downtowncamera.com/used-equipment",
-   "model_key": "camera-minolta-7000",
-   "model_name": "Minolta 7000",
-   "category": "camera",
-   "old_price": 350,
-   "new_price": 195,
-   "pct": 0.443,
-   "saved_cad": 155,
-   "drop_date": "2026-12-02",
-   "model_path": "/model/camera-minolta-7000/"
-  },
-  {
    "id": "ebay-075a82596f",
    "title": "Mamiya-Sekor C 150mm f/3.5 2x Mounted to a Vivitar Automatic Tele Converter ~645",
    "dealer": "eBay (Canadian sellers)",
@@ -93,6 +63,21 @@
    "saved_cad": 125,
    "drop_date": "2026-12-04",
    "model_path": "/model/lens-vivitar-mamiya-645-150mm-f3_5/"
+  },
+  {
+   "id": "ebay-bcb851fa69",
+   "title": "Pentax Asahi K1000 35mm SLR Camera w/ 50mm f/1.2 Lens Made in Japan -VG",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/307212532059?hash=item47874b395b%3Ag%3A%7EFMAAeSwV7hqwDGG&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-pentax-k1000",
+   "model_name": "Pentax K1000",
+   "category": "camera",
+   "old_price": 499.95,
+   "new_price": 324.97,
+   "pct": 0.35,
+   "saved_cad": 174.98,
+   "drop_date": "2026-12-07",
+   "model_path": "/model/camera-pentax-k1000/"
   },
   {
    "id": "ebay-ce2c492ad8",
@@ -125,6 +110,21 @@
    "model_path": null
   },
   {
+   "id": "ebay-4dca0cc1ad",
+   "title": "Tamron AF 17-50mm f2.8 Aspherical ED XR Di II SP A16 Nikon F-mount DSLR lens",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/267845782063?hash=item3e5cda4a2f%3Ag%3A9VYAAeSwWgNq--5N&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-tamron-nikon-f-17-50mm-f2_8-ii",
+   "model_name": "Tamron 17-50mm f/2.8 II (Nikon F)",
+   "category": "lens",
+   "old_price": 150,
+   "new_price": 100,
+   "pct": 0.333,
+   "saved_cad": 50,
+   "drop_date": "2026-12-09",
+   "model_path": "/model/lens-tamron-nikon-f-17-50mm-f2_8-ii/"
+  },
+  {
    "id": "ebay-fe8fac0821",
    "title": "Minolta Tele Rokkor QF 200mm f/3.5 Lens for MD Mount - Excellent",
    "dealer": "eBay (Canadian sellers)",
@@ -138,21 +138,6 @@
    "saved_cad": 30,
    "drop_date": "2026-12-05",
    "model_path": "/model/lens-minolta-minolta-md-200mm-f3_5/"
-  },
-  {
-   "id": "ebay-1ff2bb2797",
-   "title": "Mamiya C220 Professional F 120mm TLR Medium Format Film Camera w 135mm F/4.5",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/407255233790?hash=item5ed24db4fe%3Ag%3ACOUAAeSwghZqu%7EJ0&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 749,
-   "new_price": 500,
-   "pct": 0.332,
-   "saved_cad": 249,
-   "drop_date": "2026-12-02",
-   "model_path": null
   },
   {
    "id": "ebay-4aef5c04d2",
@@ -215,6 +200,21 @@
    "model_path": "/model/camera-nikon-coolpixa10/"
   },
   {
+   "id": "ebay-25df4c658b",
+   "title": "CANON EOS 650 SLR Film Camera 35-80mm Lens, Starblitz 3800 DFC Flash.",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/407395244447?hash=item5edaa6199f%3Ag%3AiWgAAeSwf85rCdsK&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "flash/lighting",
+   "old_price": 95,
+   "new_price": 66.5,
+   "pct": 0.3,
+   "saved_cad": 28.5,
+   "drop_date": "2026-12-09",
+   "model_path": null
+  },
+  {
    "id": "ebay-3d8999c8ed",
    "title": "Voigtlander Inos II camera",
    "dealer": "eBay (Canadian sellers)",
@@ -245,21 +245,6 @@
    "model_path": "/model/lens-canon-canon-rf-18-45mm-f4_5-6_3-stab_stm/"
   },
   {
-   "id": "ebay-b1764e4f66",
-   "title": "Canon New FD 35-105mm f/3.5 Macro Zoom Lens NFD Manual 72mm EXC w/ Caps Japan",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/206744949383?hash=item3022f59287%3Ag%3A1EcAAeSwtF1rEf1d&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 149.99,
-   "new_price": 109.99,
-   "pct": 0.267,
-   "saved_cad": 40,
-   "drop_date": "2026-12-07",
-   "model_path": null
-  },
-  {
    "id": "ebay-53b24aacba",
    "title": "Canon EOS 20D 8.2MP DSLR + 18-55mm Kit Lens 1 Battery Charger CF Card Working",
    "dealer": "eBay (Canadian sellers)",
@@ -273,21 +258,6 @@
    "saved_cad": 36,
    "drop_date": "2026-12-03",
    "model_path": null
-  },
-  {
-   "id": "ebay-4572fbba33",
-   "title": "Nikon NIKKOR AF-S 50mm F/1.8G Lens - Black (2199)",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/287758018868?hash=item42ffb6e934%3Ag%3Ah7gAAeSwLf5rBvXr&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-nikon-nikon-f-50mm-f1_8-afs",
-   "model_name": "Nikon 50mm f/1.8 AFS (Nikon F)",
-   "category": "lens",
-   "old_price": 150,
-   "new_price": 110.08,
-   "pct": 0.266,
-   "saved_cad": 39.92,
-   "drop_date": "2026-12-02",
-   "model_path": "/model/lens-nikon-nikon-f-50mm-f1_8-afs/"
   },
   {
    "id": "ebay-99c6b584fc",
@@ -320,21 +290,6 @@
    "model_path": null
   },
   {
-   "id": "ebay-221174e73c",
-   "title": "Canon EF 1.4x II Extender for Canon EF Lens",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/800908907364?hash=itemba79e41364%3Ag%3A7ZcAAeSwr-Bq9f7w&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "lens",
-   "old_price": 200,
-   "new_price": 150,
-   "pct": 0.25,
-   "saved_cad": 50,
-   "drop_date": "2026-12-02",
-   "model_path": null
-  },
-  {
    "id": "ebay-23dadcfb8f",
    "title": "Panasonic Lumix DMC-TZ3 DMC-TZ3PC-A 7.2MP L-Mount Digital Camera",
    "dealer": "eBay (Canadian sellers)",
@@ -347,6 +302,21 @@
    "pct": 0.25,
    "saved_cad": 42.5,
    "drop_date": "2026-12-08",
+   "model_path": null
+  },
+  {
+   "id": "ebay-abea6ef224",
+   "title": "Casio EXILIM ZOOM EX-Z50 Silver 5.0 MP Digital Camera - Works",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/366868805170?hash=item556b15b632%3Ag%3AaxYAAeSwbshrGGjT&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 120,
+   "new_price": 90,
+   "pct": 0.25,
+   "saved_cad": 30,
+   "drop_date": "2026-12-09",
    "model_path": null
   },
   {
@@ -377,6 +347,36 @@
    "pct": 0.25,
    "saved_cad": 20,
    "drop_date": "2026-12-05",
+   "model_path": null
+  },
+  {
+   "id": "ebay-8b082cfcfb",
+   "title": "Canon PowerShot SD 1100 IS",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/377698316145?hash=item57f092ef71%3Ag%3ANzkAAeSwJ1VrFzK5&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-canon-powershotsd",
+   "model_name": "Canon POWERSHOTSD",
+   "category": "camera",
+   "old_price": 263.51,
+   "new_price": 200,
+   "pct": 0.241,
+   "saved_cad": 63.51,
+   "drop_date": "2026-12-08",
+   "model_path": "/model/camera-canon-powershotsd/"
+  },
+  {
+   "id": "ebay-5d1b557a5f",
+   "title": "Panasonic Lumix DMC-LC1 Leica Vario-Summicron f/2 Lens Digilux 2 Twin with hood",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/960217498266?hash=itemdf916c429a%3Ag%3AfsYAAeSwFJpq%7EzdV&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 625,
+   "new_price": 475,
+   "pct": 0.24,
+   "saved_cad": 150,
+   "drop_date": "2026-12-03",
    "model_path": null
   }
  ]
