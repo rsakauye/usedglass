@@ -1,785 +1,802 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "new_today": [
-  "mcbain-a73f31f419",
-  "mcbain-cd3bd69305",
-  "mcbain-ff93c56bc6",
-  "mcbain-df170b4975",
-  "mcbain-53d5e615a2",
-  "mcbain-f3c63d2950",
-  "gosselin-94268ec442",
-  "gosselin-241366abcf",
-  "gosselin-87401af875",
-  "gosselin-2db2679bc5",
-  "gosselin-0c5f70e5f1",
-  "gosselin-7fa48a5220",
-  "gosselin-275db555f0",
-  "gosselin-23040525fa",
-  "gosselin-e740c33866",
-  "gosselin-e0e760a332",
-  "gosselin-a6fa3a311c",
-  "gosselin-784b671af8",
-  "gosselin-78db388277",
-  "gosselin-b8bf4c00d9",
-  "gosselin-e76988babd",
-  "gosselin-da4fab5d41",
-  "gosselin-1fc325b8f2",
-  "gosselin-a5cae673e4",
-  "gosselin-c35e87caf6",
-  "gosselin-dd9950aae9",
-  "gosselin-a9bf12f58b",
-  "camtec-9e9d5c5c66",
-  "camtec-6795aee23c",
-  "camtec-e8151e34c8",
-  "camtec-3eccb0e2a7",
-  "cameracanada-c1ed52d312",
-  "cameracanada-a17c37a3c4",
-  "cameracanada-a67e7e39ff",
-  "ebay-03aeb20472",
-  "ebay-982f10f1df",
-  "ebay-0ba5517b32",
-  "ebay-4693b3eb1d",
-  "ebay-352749f0b5",
-  "ebay-fcdb8811fb",
-  "ebay-6d9c8705b5",
-  "ebay-8217ef3ec9",
-  "ebay-6b9fbd847c",
-  "ebay-09ad6a73e4",
-  "ebay-798fa0c7da",
-  "ebay-69cdd742f0",
-  "ebay-78ca1443a1",
-  "ebay-25858087e8",
-  "ebay-d75f79c025",
-  "ebay-69fd9881a4",
-  "ebay-9e4a0337c2",
-  "ebay-f45c75e3b3",
-  "ebay-f652155de9",
-  "ebay-de4973fe5e",
-  "ebay-855d853116",
-  "ebay-0f6aaeb097",
-  "ebay-f2689f6649",
-  "ebay-9037a66a2c",
-  "ebay-9bb0320b51",
-  "ebay-ae4720f5d7",
-  "ebay-389717b530",
-  "ebay-21f8866e59",
-  "ebay-7a6e5b52e0",
-  "ebay-122543e625",
-  "ebay-9f345e5d79",
-  "ebay-3b245531ca",
-  "ebay-658bb96be6",
-  "ebay-7e26c60614",
-  "ebay-b52f0f4c4c",
-  "ebay-7373839616",
-  "ebay-934774886f",
-  "ebay-0550efe415",
-  "ebay-837c89e274",
-  "ebay-a9757a1186",
-  "ebay-0e26c316d8",
-  "ebay-f04fba8e3c",
-  "ebay-4429212351",
-  "ebay-996c34cd4b",
-  "ebay-3ee935b114",
-  "ebay-605aaa26d1",
-  "ebay-fc04bc4db9",
-  "ebay-a6bfa3cab6",
-  "ebay-a9f2d6b61f",
-  "ebay-134419f959",
-  "ebay-5de8a371d1",
-  "ebay-b221660484",
-  "ebay-1b02738432",
-  "ebay-6e1f124447",
-  "ebay-190772ac6d",
-  "ebay-7de4a46b31",
-  "ebay-e1867fafa5",
-  "ebay-02aa5d79ec",
-  "ebay-953cd28d22",
-  "ebay-d0464ae803",
-  "ebay-7d9be43365",
-  "ebay-d503d95253",
-  "ebay-814edb0159",
-  "ebay-3ba697355a",
-  "ebay-f91e38d2bb",
-  "ebay-4fa0c6f053",
-  "ebay-5569e5b800",
-  "ebay-cde1783b79",
-  "ebay-cd11495cbc",
-  "ebay-2fc3102468",
-  "ebay-2b1beae358",
-  "ebay-99e2329de5",
-  "ebay-af0dc5ec05",
-  "ebay-2a3b003c0c",
-  "ebay-00528878ae",
-  "ebay-428fe3f97e",
-  "ebay-effeed0dbc",
-  "ebay-6bc4f35151",
-  "ebay-e73b12829b",
-  "ebay-8b130c8031",
-  "ebay-49391080bd",
-  "ebay-0163b0573b",
-  "ebay-6561e97a8f",
-  "ebay-d37024d844",
-  "ebay-f42ef2b401",
-  "ebay-bfd9c32478",
-  "ebay-d570b9a73d",
-  "ebay-5d6e4ec529",
-  "ebay-b13c7052b3",
-  "ebay-0f45fb92fb",
-  "ebay-a950c6e589",
-  "ebay-467b85a1b6",
-  "ebay-3bf672d7a8",
-  "ebay-c923c0962b",
-  "ebay-b21812f3b9",
-  "ebay-38ecd6bcb9",
-  "ebay-f8bc55f160",
-  "ebay-6cb31ed5a2",
-  "ebay-35bc2f1717",
-  "ebay-c5a18433ce",
-  "ebay-c0dd5495b5",
-  "ebay-e8a3ad9335",
-  "ebay-7ad83f48e5",
-  "ebay-b34bcb9eb8",
-  "ebay-62c82de260",
-  "ebay-3acdbfafe1",
-  "ebay-63e842e525",
-  "ebay-5393993d10",
-  "ebay-b7726eb8bc",
-  "ebay-de37e5c208",
-  "ebay-14a92df6fc",
-  "ebay-5bf9a3ddb4",
-  "ebay-bbe632b707",
-  "ebay-a045fa2a39",
-  "ebay-8bbdb22199",
-  "ebay-dfacecac6a",
-  "ebay-47758d06da",
-  "ebay-ae6a94b7cd",
-  "ebay-4227958152",
-  "ebay-91f18a5b8c",
-  "ebay-1986e24237",
-  "ebay-3a49455a48",
-  "ebay-b65d9dea9f",
-  "ebay-4689a928fd",
-  "ebay-4701fcbf99",
-  "ebay-397a7f2c8c",
-  "ebay-411208e337",
-  "ebay-6e14882788",
-  "ebay-365923eeca",
-  "ebay-8949c59471",
-  "ebay-9b697dfe17",
-  "ebay-7704fe951e",
-  "ebay-4b77d29549",
-  "ebay-d70821ac95",
-  "ebay-529fc2f592",
-  "ebay-6bd0e02389",
-  "ebay-ab552070e0",
-  "ebay-a8161bd99e",
-  "ebay-68386a055d",
-  "ebay-4fdabb9287",
-  "ebay-a984d9173e",
-  "ebay-78e658710e",
-  "ebay-865dc4d8c0",
-  "ebay-29ff4aa9ea",
-  "ebay-0f526a7c11",
-  "ebay-b94b1a0ba6",
-  "ebay-01e585cd06",
-  "ebay-585078dfcf",
-  "ebay-f03f8b189b",
-  "ebay-685e799fee",
-  "ebay-4b1583893d",
-  "ebay-258be4355f",
-  "ebay-cec9575093",
-  "ebay-47d0299565",
-  "ebay-faca0aa1eb",
-  "ebay-202e9ec714",
-  "ebay-7cf152ae17",
-  "ebay-f97cb9083a",
-  "ebay-e03fa20a8a",
-  "ebay-796157f24a",
-  "ebay-d7b9b4fe99",
-  "ebay-584b64f959",
-  "ebay-8bc1f65d91",
-  "ebay-0d9cda948f",
-  "ebay-822f34b0f2",
-  "ebay-b748ea3e50",
-  "ebay-81e70e52de",
-  "ebay-5cb8f92ea4",
-  "ebay-fb4663aaae",
-  "ebay-d6a171a9ed",
-  "ebay-e27ad3f8aa",
-  "ebay-f1acf0704f",
-  "ebay-0da0b6f5d2",
-  "ebay-cd1f2b738c",
-  "ebay-31629ea429",
-  "ebay-fcc63e3035",
-  "ebay-48a0ad3ee0",
-  "ebay-20d6c844cb",
-  "ebay-d378e480ef",
-  "ebay-68fd8744f3",
-  "ebay-680c7b83de",
-  "ebay-15ae93eb58",
-  "ebay-437b19e28c",
-  "ebay-e0c67bfee9",
-  "ebay-a7ceae9ead",
-  "ebay-7b092d8651",
-  "ebay-33fcf85d67",
-  "ebay-8702037ad7",
-  "ebay-48b05efa25",
-  "ebay-3dc4ddf9f0",
-  "ebay-3ef45c1340",
-  "ebay-857e5dc9f9",
-  "ebay-255f047bb1",
-  "ebay-f694ca518f",
-  "ebay-1c384b1be1",
-  "ebay-a36999d752",
-  "ebay-fb5d7beec7"
+  "mcbain-0e762f5ebe",
+  "mcbain-a970054cdd",
+  "mcbain-4ac7ada892",
+  "mcbain-947d590a31",
+  "mcbain-69baaa48f4",
+  "mcbain-0ae10c09d3",
+  "gosselin-ac5024e7ad",
+  "gosselin-ccb44cd445",
+  "gosselin-e414d7b100",
+  "gosselin-055a817313",
+  "gosselin-4d21aa8ebf",
+  "gosselin-b46f7e067d",
+  "gosselin-6822323795",
+  "gosselin-68b25c89f3",
+  "gosselin-68208b5ef7",
+  "gosselin-96a8d1c2e8",
+  "gosselin-45541eb06b",
+  "gosselin-a011d9d7bf",
+  "gosselin-d41692317c",
+  "gosselin-967eb282c7",
+  "gosselin-6d33a1b0e3",
+  "gosselin-686a2b6194",
+  "gosselin-f5e0e3e581",
+  "gosselin-488e8ef3da",
+  "gosselin-931aa0660f",
+  "gosselin-c6d9533be5",
+  "gosselin-dc0a7f8526",
+  "gosselin-24f86b7990",
+  "gosselin-f2ce54edb7",
+  "gosselin-d23438c222",
+  "gosselin-86a224ff51",
+  "gosselin-a257e8c649",
+  "gosselin-f543b578a1",
+  "gosselin-37ef65bc9f",
+  "gosselin-1f4905d9f1",
+  "gosselin-293923b869",
+  "gosselin-89d9b551b5",
+  "cameracanada-e2495beb7a",
+  "cameracanada-d186cc67be",
+  "cameracanada-5193e76ae8",
+  "ebay-4c23e82980",
+  "ebay-e7b5f96e67",
+  "ebay-fa8da4f3fe",
+  "ebay-ec53cc43c1",
+  "ebay-a2fd7d91e1",
+  "ebay-8a9aeadb56",
+  "ebay-577bed038f",
+  "ebay-a4569a639f",
+  "ebay-0adcd39932",
+  "ebay-9e38d27d01",
+  "ebay-341de7bbfe",
+  "ebay-d12728b19f",
+  "ebay-1c3a8bfa05",
+  "ebay-509040b6f1",
+  "ebay-bbc96ae04d",
+  "ebay-f6a4033535",
+  "ebay-4640eec9ba",
+  "ebay-a718f0633c",
+  "ebay-680dcd59c7",
+  "ebay-7374a54967",
+  "ebay-1e65fd47b8",
+  "ebay-eead0460c5",
+  "ebay-3cbd83007c",
+  "ebay-bd47b9b0af",
+  "ebay-5c0b857bc9",
+  "ebay-1dfdbdb37b",
+  "ebay-d6909d3c67",
+  "ebay-f76e3f185d",
+  "ebay-f639797a4a",
+  "ebay-f90cefcbdd",
+  "ebay-cf8bdf8f19",
+  "ebay-b49381fe1b",
+  "ebay-3ce917e91a",
+  "ebay-43e4f71b8f",
+  "ebay-0c1b172f03",
+  "ebay-dba4f1dc5f",
+  "ebay-ae425a5f22",
+  "ebay-7459862272",
+  "ebay-b4b877b7ec",
+  "ebay-9ce1e5aa67",
+  "ebay-07f6b80c66",
+  "ebay-b897564024",
+  "ebay-f837239911",
+  "ebay-73bb491eca",
+  "ebay-486aa7b48e",
+  "ebay-6d69149e1b",
+  "ebay-945c965b17",
+  "ebay-d21ea30051",
+  "ebay-2ea222d7ca",
+  "ebay-52765a9bd0",
+  "ebay-816342322a",
+  "ebay-d557665d04",
+  "ebay-888e5dec74",
+  "ebay-fe0ba2c948",
+  "ebay-1e83019c55",
+  "ebay-091b205613",
+  "ebay-3ba69909b4",
+  "ebay-8894835c15",
+  "ebay-6d20d00736",
+  "ebay-973ca0aeaf",
+  "ebay-494fbee6e4",
+  "ebay-50e6b9e09f",
+  "ebay-8eed290831",
+  "ebay-a3ab418e36",
+  "ebay-62e0ff90e1",
+  "ebay-a29ef49248",
+  "ebay-7b58e62b99",
+  "ebay-6359c6f42f",
+  "ebay-1bd76535e6",
+  "ebay-0a8861ef44",
+  "ebay-151544dc15",
+  "ebay-ea38593409",
+  "ebay-061497233f",
+  "ebay-d5ab19b7ff",
+  "ebay-b650928bcf",
+  "ebay-fcb286341d",
+  "ebay-bd0b185ce1",
+  "ebay-c4fdaca366",
+  "ebay-8972783e32",
+  "ebay-1ff5a456bf",
+  "ebay-6eb80a73d0",
+  "ebay-ff33ba6466",
+  "ebay-f39121c7ab",
+  "ebay-c7aa8d9c33",
+  "ebay-a08b8b6e64",
+  "ebay-999dbd42bf",
+  "ebay-e130a5ab7b",
+  "ebay-2326fa8a2b",
+  "ebay-8cb3510ace",
+  "ebay-1b995f3e04",
+  "ebay-8c5bf80825",
+  "ebay-e4fb5ee6ae",
+  "ebay-01426d0081",
+  "ebay-328f4ad017",
+  "ebay-65fa5499a5",
+  "ebay-f107eea1f0",
+  "ebay-5da1b099b7",
+  "ebay-a18d9f4336",
+  "ebay-eae3cba002",
+  "ebay-b6ac627049",
+  "ebay-bf5fb8f608",
+  "ebay-48de6e9df9",
+  "ebay-c63ec57cfe",
+  "ebay-ea4faedc66",
+  "ebay-3d827ab1ca",
+  "ebay-1acea2f0e9",
+  "ebay-1d6480bfdc",
+  "ebay-307f2c3644",
+  "ebay-1f2f3c68b6",
+  "ebay-ceceadfd26",
+  "ebay-0e7b6132b5",
+  "ebay-9bade26601",
+  "ebay-c4266948e5",
+  "ebay-684ca1bac4",
+  "ebay-122e27b187",
+  "ebay-4b05fe5f28",
+  "ebay-b9d11bdbf8",
+  "ebay-3abc4edede",
+  "ebay-7de9277bde",
+  "ebay-ffa812400d",
+  "ebay-1d950ea6cd",
+  "ebay-186dc71787",
+  "ebay-a2cc3546ac",
+  "ebay-a49ab59582",
+  "ebay-eb3554ebcb",
+  "ebay-ae6cfaac28",
+  "ebay-efb94f6238",
+  "ebay-c713ff9685",
+  "ebay-a19c873487",
+  "ebay-153288ac7c",
+  "ebay-33d8104be6",
+  "ebay-4b867ac5d0",
+  "ebay-0dd15b4795",
+  "ebay-e11a317d0c",
+  "ebay-4c6b5cd91d",
+  "ebay-7c28075314",
+  "ebay-863d729bb3",
+  "ebay-c036ed3748",
+  "ebay-1d94da0c8a",
+  "ebay-ccb6ee90bc",
+  "ebay-3171c85dcb",
+  "ebay-bf6754c13a",
+  "ebay-be6ab6584c",
+  "ebay-0bb008e959",
+  "ebay-10348b6e5d",
+  "ebay-9c5ca558b0",
+  "ebay-041aa48bc1",
+  "ebay-0cea3f200a",
+  "ebay-081d590da6",
+  "ebay-65c3bce5f4",
+  "ebay-94228c7307",
+  "ebay-e307d4725b",
+  "ebay-91c7787b68",
+  "ebay-747590b5a2",
+  "ebay-42e08027a0",
+  "ebay-0d4f97cb8b",
+  "ebay-455235f3ee",
+  "ebay-e458f873c1",
+  "ebay-d46453143e",
+  "ebay-60b3cb9783",
+  "ebay-988e773b3a",
+  "ebay-56577bf44d",
+  "ebay-4c948bb906",
+  "ebay-18181ec73f",
+  "ebay-efce02e1e5",
+  "ebay-01aa8dd27c",
+  "ebay-f1df6fdea5",
+  "ebay-9f230f783b",
+  "ebay-36c7b89ab8",
+  "ebay-384fc9a27a",
+  "ebay-cb1c46c598",
+  "ebay-3957e3d0e4",
+  "ebay-25ae049a7b",
+  "ebay-b088fadf33",
+  "ebay-b5c25e91c7",
+  "ebay-1712824a8e",
+  "ebay-4290fa13b5",
+  "ebay-ad4393bb89",
+  "ebay-a0012286f8",
+  "ebay-269d298ac3",
+  "ebay-928cf40b5c",
+  "ebay-fad9e23f18",
+  "ebay-1e194d4e90",
+  "ebay-d0f9e051b4",
+  "ebay-51374a735c",
+  "ebay-eb736eee40",
+  "ebay-f695b1afa9",
+  "ebay-71ec356d6a",
+  "ebay-97a8360052",
+  "ebay-33de27e7ad",
+  "ebay-3a7277c5de",
+  "ebay-2e8fc168dc",
+  "ebay-91730f4918",
+  "ebay-33c53be693",
+  "ebay-bd6bb9c8eb",
+  "ebay-e1106058ba",
+  "ebay-4749ccb6b2",
+  "ebay-af8c4913b9",
+  "ebay-ab639f29c3",
+  "ebay-39db33c8a3",
+  "ebay-fb1bb74b8f",
+  "ebay-ad4b6a2a67",
+  "ebay-9f2410ea01",
+  "ebay-d87a167f78",
+  "ebay-70ad1495de",
+  "ebay-c244609ef6",
+  "ebay-97f064268e",
+  "ebay-db0cc3655b",
+  "ebay-036355f496",
+  "ebay-9035f59cc2",
+  "ebay-d205ea195b",
+  "ebay-b4d7c71253",
+  "ebay-13efceb5c3",
+  "ebay-bfe18f939e",
+  "ebay-fefb39867c",
+  "ebay-f73fcc3a5f",
+  "ebay-350f8eb192",
+  "ebay-df8107416c",
+  "ebay-5e849f6f2b",
+  "ebay-fcdac10a3f"
  ],
  "price_dropped": [
   {
-   "id": "gosselin-511d771ea0",
-   "old": 2599.0,
-   "new": 2209.15,
+   "id": "gosselin-873fcc9c7e",
+   "old": 1599.0,
+   "new": 1359.15,
    "pct": 0.15
   },
   {
-   "id": "gosselin-5118d2b4cb",
+   "id": "gosselin-22df9cd040",
+   "old": 39.0,
+   "new": 33.15,
+   "pct": 0.15
+  },
+  {
+   "id": "gosselin-5ca0c4cb32",
    "old": 999.0,
    "new": 849.15,
    "pct": 0.15
   },
   {
-   "id": "gosselin-ef08fc4208",
-   "old": 1799.0,
-   "new": 1529.15,
-   "pct": 0.15
+   "id": "cameracanada-53eaec983a",
+   "old": 3699.0,
+   "new": 3599.0,
+   "pct": 0.027
   },
   {
-   "id": "gosselin-aee1c39e1e",
-   "old": 79.99,
-   "new": 67.99,
-   "pct": 0.15
-  },
-  {
-   "id": "gosselin-438fc00514",
-   "old": 1499.0,
-   "new": 1274.15,
-   "pct": 0.15
-  },
-  {
-   "id": "ebay-501b645ba8",
-   "old": 7053.26,
-   "new": 6348.82,
-   "pct": 0.1
-  },
-  {
-   "id": "ebay-a782edcaf7",
-   "old": 7053.26,
-   "new": 6348.82,
-   "pct": 0.1
-  },
-  {
-   "id": "ebay-fad192279a",
-   "old": 119.98,
-   "new": 98.76,
-   "pct": 0.177
-  },
-  {
-   "id": "ebay-96eb45cbb2",
-   "old": 388.43,
-   "new": 350.0,
-   "pct": 0.099
-  },
-  {
-   "id": "ebay-e16dee9620",
-   "old": 199.99,
-   "new": 189.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-96b6e9962d",
-   "old": 79.99,
-   "new": 75.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-69bb211b40",
-   "old": 179.99,
-   "new": 170.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-b920c644f7",
-   "old": 249.99,
-   "new": 236.99,
-   "pct": 0.052
-  },
-  {
-   "id": "ebay-0c33640021",
-   "old": 550.0,
-   "new": 475.0,
-   "pct": 0.136
-  },
-  {
-   "id": "ebay-138dd33ed4",
-   "old": 99.99,
-   "new": 94.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-fde451bc04",
-   "old": 174.99,
-   "new": 165.99,
-   "pct": 0.051
-  },
-  {
-   "id": "ebay-5f2e7a7f1c",
-   "old": 129.99,
-   "new": 122.99,
-   "pct": 0.054
-  },
-  {
-   "id": "ebay-48933255e7",
-   "old": 199.99,
-   "new": 189.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-45e607810d",
-   "old": 129.99,
-   "new": 122.99,
-   "pct": 0.054
-  },
-  {
-   "id": "ebay-3a443a815b",
-   "old": 339.99,
-   "new": 322.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-786d37af11",
-   "old": 499.99,
-   "new": 459.99,
-   "pct": 0.08
-  },
-  {
-   "id": "ebay-d66ff7b05c",
-   "old": 100.0,
-   "new": 90.0,
-   "pct": 0.1
-  },
-  {
-   "id": "ebay-fc8d410750",
-   "old": 275.0,
-   "new": 225.0,
-   "pct": 0.182
-  },
-  {
-   "id": "ebay-89ca8f8261",
-   "old": 199.99,
-   "new": 189.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-fb3b44529a",
-   "old": 724.99,
-   "new": 687.99,
-   "pct": 0.051
-  },
-  {
-   "id": "ebay-53803af864",
-   "old": 89.49,
-   "new": 62.64,
-   "pct": 0.3
-  },
-  {
-   "id": "ebay-ebb6a0eac8",
-   "old": 154.99,
-   "new": 146.99,
-   "pct": 0.052
-  },
-  {
-   "id": "ebay-6ebaa293d4",
-   "old": 424.99,
-   "new": 402.99,
-   "pct": 0.052
-  },
-  {
-   "id": "ebay-fc47ba9876",
-   "old": 250.0,
-   "new": 200.0,
+   "id": "ebay-0ba5517b32",
+   "old": 289.99,
+   "new": 231.99,
    "pct": 0.2
   },
   {
-   "id": "ebay-eb32618625",
-   "old": 274.99,
-   "new": 260.99,
-   "pct": 0.051
+   "id": "ebay-855d853116",
+   "old": 99.89,
+   "new": 82.39,
+   "pct": 0.175
   },
   {
-   "id": "ebay-7df4ddcc90",
-   "old": 399.99,
-   "new": 369.99,
-   "pct": 0.075
+   "id": "ebay-658bb96be6",
+   "old": 475.0,
+   "new": 425.0,
+   "pct": 0.105
   },
   {
-   "id": "ebay-bdb3996689",
-   "old": 225.0,
-   "new": 200.0,
-   "pct": 0.111
+   "id": "ebay-caa8edc3a3",
+   "old": 680.0,
+   "new": 665.0,
+   "pct": 0.022
   },
   {
-   "id": "ebay-c0ec0106ec",
-   "old": 2799.99,
-   "new": 2659.99,
-   "pct": 0.05
+   "id": "ebay-a954996668",
+   "old": 324.99,
+   "new": 314.99,
+   "pct": 0.031
   },
   {
-   "id": "ebay-2ff3196e52",
-   "old": 549.99,
-   "new": 522.49,
-   "pct": 0.05
+   "id": "ebay-3e9bf7fb27",
+   "old": 277.77,
+   "new": 233.33,
+   "pct": 0.16
   },
   {
-   "id": "ebay-4dca0cc1ad",
-   "old": 125.0,
-   "new": 100.0,
-   "pct": 0.2
+   "id": "ebay-74949aefab",
+   "old": 159.99,
+   "new": 154.99,
+   "pct": 0.031
   },
   {
-   "id": "ebay-b8404460ac",
-   "old": 250.0,
-   "new": 225.0,
-   "pct": 0.1
+   "id": "ebay-1704c1cd8f",
+   "old": 899.99,
+   "new": 829.34,
+   "pct": 0.079
   },
   {
-   "id": "ebay-9b00265e87",
-   "old": 869.98,
-   "new": 849.98,
-   "pct": 0.023
-  },
-  {
-   "id": "ebay-92e1053558",
-   "old": 425.0,
-   "new": 400.0,
-   "pct": 0.059
-  },
-  {
-   "id": "ebay-33832c1e27",
-   "old": 849.99,
-   "new": 781.99,
-   "pct": 0.08
-  },
-  {
-   "id": "ebay-1f16683f96",
-   "old": 449.99,
-   "new": 413.99,
-   "pct": 0.08
-  },
-  {
-   "id": "ebay-1030377eda",
-   "old": 450.0,
-   "new": 435.0,
-   "pct": 0.033
-  },
-  {
-   "id": "ebay-b56f29622d",
-   "old": 325.0,
-   "new": 299.0,
-   "pct": 0.08
-  },
-  {
-   "id": "ebay-abea6ef224",
-   "old": 120.0,
-   "new": 90.0,
-   "pct": 0.25
-  },
-  {
-   "id": "ebay-bc8744a644",
-   "old": 1349.98,
-   "new": 1298.76,
-   "pct": 0.038
-  },
-  {
-   "id": "ebay-a33f387be1",
-   "old": 2349.76,
-   "new": 2249.98,
-   "pct": 0.042
-  },
-  {
-   "id": "ebay-b2c23c7c02",
-   "old": 629.98,
-   "new": 599.98,
-   "pct": 0.048
-  },
-  {
-   "id": "ebay-f12e0a2530",
-   "old": 99.33,
-   "new": 91.33,
-   "pct": 0.081
-  },
-  {
-   "id": "ebay-4d3ac94332",
-   "old": 395.0,
-   "new": 375.0,
-   "pct": 0.051
-  },
-  {
-   "id": "ebay-84e1d3ed78",
-   "old": 2000.0,
-   "new": 1900.0,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-e099de84a0",
-   "old": 549.99,
-   "new": 521.99,
-   "pct": 0.051
-  },
-  {
-   "id": "ebay-b3d3952d37",
-   "old": 1050.0,
-   "new": 975.0,
-   "pct": 0.071
-  },
-  {
-   "id": "ebay-ee255f6eed",
-   "old": 269.99,
-   "new": 255.99,
-   "pct": 0.052
-  },
-  {
-   "id": "ebay-572f492118",
+   "id": "ebay-d3dfd80d0c",
    "old": 499.99,
    "new": 474.99,
    "pct": 0.05
   },
   {
-   "id": "ebay-59c44210a8",
-   "old": 399.99,
-   "new": 379.99,
-   "pct": 0.05
+   "id": "ebay-c842b58b1f",
+   "old": 84.99,
+   "new": 79.99,
+   "pct": 0.059
   },
   {
-   "id": "ebay-7b3246e4ba",
-   "old": 274.99,
-   "new": 260.99,
-   "pct": 0.051
+   "id": "ebay-c2f5a89445",
+   "old": 410.0,
+   "new": 395.0,
+   "pct": 0.037
   },
   {
-   "id": "ebay-d075ccfdd9",
-   "old": 2099.99,
-   "new": 1994.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-eb43212df8",
-   "old": 79.49,
-   "new": 67.57,
-   "pct": 0.15
-  },
-  {
-   "id": "ebay-d30c27c29a",
-   "old": 190.0,
-   "new": 180.0,
-   "pct": 0.053
-  },
-  {
-   "id": "ebay-8ebfe299ca",
-   "old": 169.0,
-   "new": 149.5,
-   "pct": 0.115
-  },
-  {
-   "id": "ebay-96eeb7140f",
-   "old": 449.99,
-   "new": 426.99,
-   "pct": 0.051
-  },
-  {
-   "id": "ebay-810b6d7c6f",
-   "old": 375.0,
-   "new": 325.0,
-   "pct": 0.133
-  },
-  {
-   "id": "ebay-135533935f",
-   "old": 1434.21,
-   "new": 1398.76,
-   "pct": 0.025
-  },
-  {
-   "id": "ebay-1888eef8f8",
-   "old": 149.1,
-   "new": 135.0,
-   "pct": 0.095
-  },
-  {
-   "id": "ebay-2b54756c0f",
-   "old": 260.0,
-   "new": 250.0,
-   "pct": 0.038
-  },
-  {
-   "id": "ebay-e71498f39e",
-   "old": 399.76,
-   "new": 379.98,
-   "pct": 0.049
-  },
-  {
-   "id": "ebay-4a8e6abbb0",
-   "old": 89.99,
-   "new": 69.0,
-   "pct": 0.233
-  },
-  {
-   "id": "ebay-b16b3a9d75",
-   "old": 95.0,
-   "new": 75.0,
-   "pct": 0.211
-  },
-  {
-   "id": "ebay-147549d380",
-   "old": 89.9,
-   "new": 68.75,
-   "pct": 0.235
-  },
-  {
-   "id": "ebay-20f8d661ec",
-   "old": 144.89,
-   "new": 123.16,
-   "pct": 0.15
-  },
-  {
-   "id": "ebay-9b059a02cc",
-   "old": 89.49,
-   "new": 76.07,
-   "pct": 0.15
-  },
-  {
-   "id": "ebay-b212fbfa8f",
-   "old": 144.89,
-   "new": 123.16,
-   "pct": 0.15
-  },
-  {
-   "id": "ebay-cec58e2717",
-   "old": 164.89,
-   "new": 140.16,
-   "pct": 0.15
-  },
-  {
-   "id": "ebay-25df4c658b",
-   "old": 95.0,
-   "new": 66.5,
-   "pct": 0.3
-  },
-  {
-   "id": "ebay-0683c4c962",
-   "old": 64.99,
-   "new": 60.99,
-   "pct": 0.062
-  },
-  {
-   "id": "ebay-e845c6e92b",
-   "old": 129.99,
-   "new": 103.99,
-   "pct": 0.2
-  },
-  {
-   "id": "ebay-7c1a3b3c45",
-   "old": 99.99,
-   "new": 94.99,
-   "pct": 0.05
-  },
-  {
-   "id": "ebay-d351bd218a",
-   "old": 94.79,
-   "new": 85.31,
+   "id": "ebay-73e643e5bd",
+   "old": 100.0,
+   "new": 90.0,
    "pct": 0.1
   },
   {
-   "id": "ebay-0d0a721626",
+   "id": "ebay-10b898866b",
    "old": 99.99,
-   "new": 93.99,
-   "pct": 0.06
+   "new": 96.99,
+   "pct": 0.03
   },
   {
-   "id": "ebay-4b5db3264b",
-   "old": 299.99,
-   "new": 284.99,
-   "pct": 0.05
+   "id": "ebay-82ec3e6b90",
+   "old": 464.99,
+   "new": 440.99,
+   "pct": 0.052
   },
   {
-   "id": "ebay-85d4b674ae",
-   "old": 110.0,
-   "new": 90.2,
-   "pct": 0.18
+   "id": "ebay-fdf506ca80",
+   "old": 69.99,
+   "new": 64.99,
+   "pct": 0.071
   },
   {
-   "id": "ebay-21ebb280f7",
-   "old": 99.99,
-   "new": 79.99,
+   "id": "ebay-3ad07c5385",
+   "old": 135.99,
+   "new": 130.99,
+   "pct": 0.037
+  },
+  {
+   "id": "ebay-0085f11916",
+   "old": 214.49,
+   "new": 169.45,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-194d45f192",
+   "old": 114.39,
+   "new": 90.37,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-d2e19f3a5a",
+   "old": 555.79,
+   "new": 486.0,
+   "pct": 0.126
+  },
+  {
+   "id": "ebay-04986b424c",
+   "old": 143.0,
+   "new": 112.97,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-0f8978b97b",
+   "old": 214.49,
+   "new": 158.72,
+   "pct": 0.26
+  },
+  {
+   "id": "ebay-1e611415a5",
+   "old": 249.0,
+   "new": 184.26,
+   "pct": 0.26
+  },
+  {
+   "id": "ebay-03724da1d2",
+   "old": 529.09,
+   "new": 391.53,
+   "pct": 0.26
+  },
+  {
+   "id": "ebay-7da03789dd",
+   "old": 439.0,
+   "new": 346.81,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-2a3b003c0c",
+   "old": 225.0,
+   "new": 215.0,
+   "pct": 0.044
+  },
+  {
+   "id": "ebay-428fe3f97e",
+   "old": 150.0,
+   "new": 97.5,
+   "pct": 0.35
+  },
+  {
+   "id": "ebay-e73b12829b",
+   "old": 634.99,
+   "new": 507.99,
    "pct": 0.2
   },
   {
-   "id": "ebay-97c5fa38f7",
-   "old": 156.72,
-   "new": 125.39,
-   "pct": 0.2
-  },
-  {
-   "id": "ebay-b4789ef627",
-   "old": 106.85,
-   "new": 85.49,
-   "pct": 0.2
-  },
-  {
-   "id": "ebay-4da78a4ec0",
-   "old": 90.0,
-   "new": 80.0,
+   "id": "ebay-4689a928fd",
+   "old": 112.49,
+   "new": 99.99,
    "pct": 0.111
   },
   {
-   "id": "ebay-aaa1a6b1ff",
-   "old": 80.0,
-   "new": 70.0,
-   "pct": 0.125
+   "id": "ebay-676a33f009",
+   "old": 179.99,
+   "new": 159.99,
+   "pct": 0.111
   },
   {
-   "id": "ebay-5542d29e23",
-   "old": 3450.0,
-   "new": 3200.0,
-   "pct": 0.072
+   "id": "ebay-4d3ac94332",
+   "old": 375.0,
+   "new": 275.0,
+   "pct": 0.267
   },
   {
-   "id": "ebay-a3c08fa0c2",
+   "id": "ebay-69df754cc7",
+   "old": 250.0,
+   "new": 181.11,
+   "pct": 0.276
+  },
+  {
+   "id": "ebay-5a95fef316",
+   "old": 414.97,
+   "new": 380.0,
+   "pct": 0.084
+  },
+  {
+   "id": "ebay-1696d81fa6",
+   "old": 111.11,
+   "new": 72.22,
+   "pct": 0.35
+  },
+  {
+   "id": "ebay-e9d4b41e8d",
+   "old": 283.49,
+   "new": 251.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-68386a055d",
+   "old": 825.0,
+   "new": 725.0,
+   "pct": 0.121
+  },
+  {
+   "id": "ebay-dbed92d785",
+   "old": 499.99,
+   "new": 474.99,
+   "pct": 0.05
+  },
+  {
+   "id": "ebay-5b36d7a59f",
+   "old": 169.99,
+   "new": 159.99,
+   "pct": 0.059
+  },
+  {
+   "id": "ebay-18376ea714",
+   "old": 164.99,
+   "new": 154.99,
+   "pct": 0.061
+  },
+  {
+   "id": "ebay-61e1bddfc8",
+   "old": 1149.0,
+   "new": 1049.0,
+   "pct": 0.087
+  },
+  {
+   "id": "ebay-397853e070",
+   "old": 479.99,
+   "new": 464.99,
+   "pct": 0.031
+  },
+  {
+   "id": "ebay-1c223257a3",
+   "old": 409.99,
+   "new": 396.99,
+   "pct": 0.032
+  },
+  {
+   "id": "ebay-26f5412697",
+   "old": 149.99,
+   "new": 144.99,
+   "pct": 0.033
+  },
+  {
+   "id": "ebay-5326d38ee8",
+   "old": 299.99,
+   "new": 290.99,
+   "pct": 0.03
+  },
+  {
+   "id": "ebay-884b8f7500",
+   "old": 139.0,
+   "new": 99.99,
+   "pct": 0.281
+  },
+  {
+   "id": "ebay-f8957d6d09",
+   "old": 584.99,
+   "new": 519.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-2c2fcbf8ef",
+   "old": 299.99,
+   "new": 290.99,
+   "pct": 0.03
+  },
+  {
+   "id": "ebay-40837aedda",
+   "old": 275.0,
+   "new": 269.0,
+   "pct": 0.022
+  },
+  {
+   "id": "ebay-3e26d96ae1",
+   "old": 124.99,
+   "new": 120.99,
+   "pct": 0.032
+  },
+  {
+   "id": "ebay-d097d8e2f9",
+   "old": 190.0,
+   "new": 184.0,
+   "pct": 0.032
+  },
+  {
+   "id": "ebay-0fd5df95a5",
+   "old": 112.49,
+   "new": 99.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-8ed6551cff",
+   "old": 148.49,
+   "new": 131.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-cdd882c6ff",
+   "old": 130.49,
+   "new": 115.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-680c7b83de",
+   "old": 94.49,
+   "new": 83.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-7b092d8651",
+   "old": 269.0,
+   "new": 220.0,
+   "pct": 0.182
+  },
+  {
+   "id": "ebay-9b18559b24",
    "old": 750.0,
-   "new": 695.0,
-   "pct": 0.073
+   "new": 650.0,
+   "pct": 0.133
   },
   {
-   "id": "ebay-959ad45f4e",
+   "id": "ebay-da61c6a303",
+   "old": 89.99,
+   "new": 79.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-21742418c2",
+   "old": 157.49,
+   "new": 139.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-408c65081a",
+   "old": 350.0,
+   "new": 300.0,
+   "pct": 0.143
+  },
+  {
+   "id": "ebay-17ee10a66d",
+   "old": 85.0,
+   "new": 79.5,
+   "pct": 0.065
+  },
+  {
+   "id": "ebay-7ab9f06660",
+   "old": 134.99,
+   "new": 119.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-8eddbfbc4d",
+   "old": 218.72,
+   "new": 172.79,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-da2fb9fd11",
+   "old": 85.0,
+   "new": 80.75,
+   "pct": 0.05
+  },
+  {
+   "id": "ebay-b7933afe13",
+   "old": 150.0,
+   "new": 142.5,
+   "pct": 0.05
+  },
+  {
+   "id": "ebay-d1d05d1856",
+   "old": 85.0,
+   "new": 80.75,
+   "pct": 0.05
+  },
+  {
+   "id": "ebay-aaac3a5519",
+   "old": 145.0,
+   "new": 137.75,
+   "pct": 0.05
+  },
+  {
+   "id": "ebay-f4ea9f4270",
+   "old": 160.0,
+   "new": 152.0,
+   "pct": 0.05
+  },
+  {
+   "id": "ebay-5c1acd85ec",
+   "old": 80.0,
+   "new": 76.0,
+   "pct": 0.05
+  },
+  {
+   "id": "ebay-a6b6338962",
    "old": 100.0,
    "new": 95.0,
    "pct": 0.05
   },
   {
-   "id": "ebay-b4936c4b76",
-   "old": 3280.0,
-   "new": 3190.0,
-   "pct": 0.027
+   "id": "ebay-b97c327393",
+   "old": 94.5,
+   "new": 69.93,
+   "pct": 0.26
   },
   {
-   "id": "ebay-e126e5638d",
-   "old": 149.99,
+   "id": "ebay-8d32e7dede",
+   "old": 157.3,
+   "new": 116.4,
+   "pct": 0.26
+  },
+  {
+   "id": "ebay-4ccedbd052",
+   "old": 139.97,
+   "new": 110.58,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-f7d58ae16a",
+   "old": 222.31,
+   "new": 175.62,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-0ea2a6f2d7",
+   "old": 241.67,
+   "new": 190.92,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-5d00f06dde",
+   "old": 284.57,
+   "new": 224.81,
+   "pct": 0.21
+  },
+  {
+   "id": "ebay-e4695f9fc6",
+   "old": 157.49,
    "new": 139.99,
-   "pct": 0.067
+   "pct": 0.111
   },
   {
-   "id": "ebay-f4bc5c71e2",
-   "old": 850.0,
-   "new": 750.0,
-   "pct": 0.118
+   "id": "ebay-74d026a5ab",
+   "old": 92.99,
+   "new": 89.99,
+   "pct": 0.032
+  },
+  {
+   "id": "ebay-0b00e44af8",
+   "old": 63.99,
+   "new": 61.99,
+   "pct": 0.031
+  },
+  {
+   "id": "ebay-fb051f5818",
+   "old": 85.49,
+   "new": 75.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-a7bf1135bc",
+   "old": 269.99,
+   "new": 239.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-0662c13eea",
+   "old": 94.49,
+   "new": 83.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-9dfd5ec8e7",
+   "old": 89.99,
+   "new": 79.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-66d229788a",
+   "old": 224.99,
+   "new": 199.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-d18827e4f3",
+   "old": 215.99,
+   "new": 191.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-c815c22479",
+   "old": 89.99,
+   "new": 79.99,
+   "pct": 0.111
+  },
+  {
+   "id": "ebay-0ce214c3b7",
+   "old": 170.99,
+   "new": 151.99,
+   "pct": 0.111
   }
  ],
- "removed": 307
+ "removed": 267
 }

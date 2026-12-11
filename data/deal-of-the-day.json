@@ -1256,5 +1256,31 @@
   "score_basis": "history only (bundle or version mismatch)",
   "fetched_at": "2026-12-10T01:51:49+00:00",
   "date": "2026-12-09"
+ },
+ {
+  "type": "listing",
+  "id": "gosselin-931aa0660f",
+  "title": "Canon EF 100mm f/2.8L Macro IS USM",
+  "dealer": "Gosselin Photo",
+  "url": "https://gosselinphoto.ca/products/canon-usage-8-canon-ef-100mm-f-28l-macro-is-usm-u109071",
+  "price_cad": 339.15,
+  "comp_median": 789.0,
+  "comps": 11,
+  "model_key": "lens-canon-canon-ef-100mm-f2_8-l_macro_stab",
+  "model_name": "Canon 100mm f/2.8 L MACRO STAB (Canon EF)",
+  "condition": "Good",
+  "reasons": [
+   "57% below the median of 11 comparable listings"
+  ],
+  "score": 75.0,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "57% below the median of 11 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-11T04:54:46+00:00",
+  "date": "2026-12-10"
  }
 ]
