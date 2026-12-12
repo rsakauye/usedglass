@@ -1282,5 +1282,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-11T04:54:46+00:00",
   "date": "2026-12-10"
+ },
+ {
+  "type": "listing",
+  "id": "gosselin-9f7d10dd5a",
+  "title": "Panasonic Lumix DC-G9",
+  "dealer": "Gosselin Photo",
+  "url": "https://gosselinphoto.ca/products/panasonic-usage-8-panasonic-lumix-dc-g9-u109122",
+  "price_cad": 297.5,
+  "comp_median": 895.0,
+  "comps": 3,
+  "model_key": "camera-panasonic-g9",
+  "model_name": "Panasonic G9",
+  "condition": "Good",
+  "reasons": [
+   "67% below the median of 3 comparable listings"
+  ],
+  "score": 77.8,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "67% below the median of 3 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-12T04:40:56+00:00",
+  "date": "2026-12-11"
  }
 ]
