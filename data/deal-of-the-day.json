@@ -1308,5 +1308,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-12T04:40:56+00:00",
   "date": "2026-12-11"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-18181ec73f",
+  "title": "Canon AE-1 35mm SLR Film Camera Osawa MC 28-80mm F3.5-4.5 Macro Lens Parts Repai",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/287791698882?hash=item4301b8d3c2%3Ag%3A8sAAAeSwyIlrGkSo&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 129.42,
+  "comp_median": 281.2,
+  "comps": 57,
+  "model_key": "camera-canon-ae1",
+  "model_name": "Canon AE1",
+  "condition": null,
+  "reasons": [
+   "54% below the median of 57 comparable listings"
+  ],
+  "score": 64.0,
+  "is_new": false,
+  "deal_score": 100,
+  "score_why": [
+   "54% below the median of 57 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-13T03:25:54+00:00",
+  "date": "2026-12-12"
  }
 ]
