@@ -1334,5 +1334,32 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-13T03:25:54+00:00",
   "date": "2026-12-12"
+ },
+ {
+  "type": "listing",
+  "id": "gosselin-66449dca66",
+  "title": "Nikon AF-S 24-70mm f/2.8G ED",
+  "dealer": "Gosselin Photo",
+  "url": "https://gosselinphoto.ca/products/nikon-usage-8-nikon-af-s-24-70mm-f-28g-ed-u109126",
+  "price_cad": 488.75,
+  "comp_median": 797.0,
+  "comps": 18,
+  "model_key": "lens-nikon-nikon-f-24-70mm-f2_8-afs",
+  "model_name": "Nikon 24-70mm f/2.8 AFS (Nikon F)",
+  "condition": "Good",
+  "reasons": [
+   "39% below the median of 18 comparable listings",
+   "price dropped 15% (was $575)"
+  ],
+  "score": 57.7,
+  "is_new": false,
+  "deal_score": 100,
+  "score_why": [
+   "39% below the median of 18 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-14T02:46:56+00:00",
+  "date": "2026-12-13"
  }
 ]

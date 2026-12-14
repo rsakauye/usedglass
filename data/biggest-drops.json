@@ -1,7 +1,7 @@
 {
- "week_start": "2026-12-05",
- "week_end": "2026-12-12",
- "generated_at": "2026-12-13T03:25:54+00:00",
+ "week_start": "2026-12-06",
+ "week_end": "2026-12-13",
+ "generated_at": "2026-12-14T02:46:56+00:00",
  "count": 25,
  "items": [
   {
@@ -33,6 +33,21 @@
    "saved_cad": 52.5,
    "drop_date": "2026-12-10",
    "model_path": null
+  },
+  {
+   "id": "ebay-d30c27c29a",
+   "title": "Nikon Coolpix P520 Digital Camera, Red, Near Mint Condition 18.1MP, 42X Zoom",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/960241706846?hash=itemdf92dda75e%3Ag%3ArjIAAeSwk6RrBbRF&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-nikon-coolpixp520",
+   "model_name": "Nikon COOLPIXP520",
+   "category": "camera",
+   "old_price": 190,
+   "new_price": 130,
+   "pct": 0.316,
+   "saved_cad": 60,
+   "drop_date": "2026-12-13",
+   "model_path": "/model/camera-nikon-coolpixp520/"
   },
   {
    "id": "ebay-a29ef49248",
@@ -155,19 +170,19 @@
    "model_path": "/model/camera-nikon-d3000/"
   },
   {
-   "id": "ebay-7ccd52c11d",
-   "title": "Pentax Z-1P 35mm SLR Film Camera With 3 Pentax FA Lenses 28mm 50mm and 35-135mm",
+   "id": "ebay-585bb8f6c7",
+   "title": "Zeiss Biogon 75mm f/4.5, Linhof select",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/801015710026?hash=itemba8041c14a%3Ag%3Ag8UAAeSwdyVrFu7f&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 375,
-   "new_price": 275,
-   "pct": 0.267,
-   "saved_cad": 100,
-   "drop_date": "2026-12-11",
-   "model_path": null
+   "url": "https://www.ebay.ca/itm/198839451835?hash=item2e4bc140bb%3Ag%3AdAsAAeSwIIJrDyRK&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-zeiss-75mm-f4_5",
+   "model_name": "Zeiss 75mm f/4.5",
+   "category": "lens",
+   "old_price": 2063.64,
+   "new_price": 1510.11,
+   "pct": 0.268,
+   "saved_cad": 553.53,
+   "drop_date": "2026-12-13",
+   "model_path": "/model/lens-zeiss-75mm-f4_5/"
   },
   {
    "id": "ebay-b97c327393",
@@ -215,6 +230,51 @@
    "model_path": null
   },
   {
+   "id": "ebay-a4a8c54810",
+   "title": "Tamron SP 60-300mm f/3.8-5.4 BBAR MC 23A Adaptall-2 Macro Zoom Lens w/ Hard Case",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/900145903151?hash=itemd194e0762f%3Ag%3AizsAAeSwyDxrEvJo&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-tamron-60-300mm-f3_8-5_4-macro",
+   "model_name": "Tamron 60-300mm f/3.8-5.4 MACRO",
+   "category": "lens",
+   "old_price": 120,
+   "new_price": 90,
+   "pct": 0.25,
+   "saved_cad": 30,
+   "drop_date": "2026-12-13",
+   "model_path": "/model/lens-tamron-60-300mm-f3_8-5_4-macro/"
+  },
+  {
+   "id": "ebay-e2387536a5",
+   "title": "Vintage Yashica FX-7 35mm SLR Film Camera ML 50mm f/2 Lens Flash Bag Japan",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/206737609079?hash=item3022859177%3Ag%3AgdAAAeSwh1RrDdR7&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "flash/lighting",
+   "old_price": 119.99,
+   "new_price": 89.99,
+   "pct": 0.25,
+   "saved_cad": 30,
+   "drop_date": "2026-12-13",
+   "model_path": null
+  },
+  {
+   "id": "ebay-68386a055d",
+   "title": "Mint 18MP CANON EOS Rebel T3i / 600D + 17-40mm USM LENS LOW SHUTTER COUNT",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/840206445280?hash=itemc3a034eae0%3Ag%3ApDsAAeSwy-JrGZoR&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-canon-rebelt3i",
+   "model_name": "Canon REBELT3I",
+   "category": "camera",
+   "old_price": 825,
+   "new_price": 625,
+   "pct": 0.242,
+   "saved_cad": 200,
+   "drop_date": "2026-12-13",
+   "model_path": "/model/camera-canon-rebelt3i/"
+  },
+  {
    "id": "ebay-8b082cfcfb",
    "title": "Canon PowerShot SD 1100 IS",
    "dealer": "eBay (Canadian sellers)",
@@ -245,18 +305,18 @@
    "model_path": null
   },
   {
-   "id": "ebay-4cd331d305",
-   "title": "Canon AF35ML Point & Shoot 35mm Film Camera f/1.9 40mm Lens Excellent",
+   "id": "ebay-8ebfe299ca",
+   "title": "Sony Cyber-shot DSC-H300 20.1MP Digital Camera 35x Optical Zoom Box,unused strap",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/147708566389?hash=item22641ddb75%3Ag%3APygAAeSwS8NrD43g&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "url": "https://www.ebay.ca/itm/257869017800?hash=item3c0a30f2c8%3Ag%3AGnUAAeSwY3xqPF7Y&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
    "model_key": null,
    "model_name": null,
-   "category": "camera",
-   "old_price": 129,
-   "new_price": 99,
+   "category": "accessory",
+   "old_price": 169,
+   "new_price": 129.64,
    "pct": 0.233,
-   "saved_cad": 30,
-   "drop_date": "2026-12-11",
+   "saved_cad": 39.36,
+   "drop_date": "2026-12-13",
    "model_path": null
   },
   {
@@ -272,21 +332,6 @@
    "pct": 0.233,
    "saved_cad": 30,
    "drop_date": "2026-12-11",
-   "model_path": null
-  },
-  {
-   "id": "ebay-6464927938",
-   "title": "Canon EOS Rebel T3 DSLR Camera w EF-S 18-55mm IS Lens, Hoya UV Filter, Strap Bag",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/227638540273?hash=item35005077f1%3Ag%3ArG4AAeSwKkFrDIY1&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 195,
-   "new_price": 150.1,
-   "pct": 0.23,
-   "saved_cad": 44.9,
-   "drop_date": "2026-12-06",
    "model_path": null
   },
   {
@@ -320,36 +365,6 @@
    "model_path": "/model/lens-canon-canon-ef-100mm-f2_8-macro/"
   },
   {
-   "id": "ebay-d30c27c29a",
-   "title": "Nikon Coolpix P520 Digital Camera, Red, Near Mint Condition 18.1MP, 42X Zoom",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/960241706846?hash=itemdf92dda75e%3Ag%3ArjIAAeSwk6RrBbRF&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "camera-nikon-coolpixp520",
-   "model_name": "Nikon COOLPIXP520",
-   "category": "camera",
-   "old_price": 190,
-   "new_price": 150,
-   "pct": 0.211,
-   "saved_cad": 40,
-   "drop_date": "2026-12-11",
-   "model_path": "/model/camera-nikon-coolpixp520/"
-  },
-  {
-   "id": "ebay-7da03789dd",
-   "title": "SIGMA 180mm F28 APO MACRO EX DG OS HSM for Nikon FMount STABILIZED VERSI G2U",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/366785079909?hash=item5566182a65%3Ag%3ASzkAAeSw3pNq60ii&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-sigma-nikon-f-180mm-f28-macro_stab",
-   "model_name": "Sigma 180mm f/28 MACRO STAB (Nikon F)",
-   "category": "lens",
-   "old_price": 439,
-   "new_price": 346.81,
-   "pct": 0.21,
-   "saved_cad": 92.19,
-   "drop_date": "2026-12-10",
-   "model_path": "/model/lens-sigma-nikon-f-180mm-f28-macro_stab/"
-  },
-  {
    "id": "ebay-4ccedbd052",
    "title": "Vtg Canon TX 35mm Camera w 50mm 18 Lens Montreal 1976 Olympics Cap Solig G1N",
    "dealer": "eBay (Canadian sellers)",
@@ -362,21 +377,6 @@
    "pct": 0.21,
    "saved_cad": 29.39,
    "drop_date": "2026-12-10",
-   "model_path": null
-  },
-  {
-   "id": "ebay-1fd154c4cc",
-   "title": "Minolta X-7A 35mm SLR Film Camera w/ 2 Lenses + Flash. See Description.",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/147707484048?hash=item22640d5790%3Ag%3ACv4AAeSwSb1qs74B&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "flash/lighting",
-   "old_price": 99,
-   "new_price": 79,
-   "pct": 0.202,
-   "saved_cad": 20,
-   "drop_date": "2026-12-11",
    "model_path": null
   }
  ]
