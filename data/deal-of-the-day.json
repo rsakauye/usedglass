@@ -1361,5 +1361,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-14T02:46:56+00:00",
   "date": "2026-12-13"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-65ee385f65",
+  "title": "Canon PowerShot A520 4.0MP Digital Camera Silver (PC1106) - Tested",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/138008436046?hash=item2021f19d4e%3Ag%3AKesAAeSw%7ESRrIE9c&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 84.79,
+  "comp_median": 142.31,
+  "comps": 11,
+  "model_key": "camera-canon-powershota520",
+  "model_name": "Canon POWERSHOTA520",
+  "condition": null,
+  "reasons": [
+   "40% below the median of 11 comparable listings"
+  ],
+  "score": 58.4,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "40% below the median of 11 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-15T02:29:16+00:00",
+  "date": "2026-12-14"
  }
 ]
