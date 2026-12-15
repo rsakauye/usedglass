@@ -1,7 +1,7 @@
 {
- "week_start": "2026-12-07",
- "week_end": "2026-12-14",
- "generated_at": "2026-12-15T02:29:16+00:00",
+ "week_start": "2026-12-08",
+ "week_end": "2026-12-15",
+ "generated_at": "2026-12-15T09:00:47+00:00",
  "count": 25,
  "items": [
   {
@@ -65,6 +65,21 @@
    "model_path": "/model/lens-fujifilm-fujifilm-x-105mm-f1_4/"
   },
   {
+   "id": "ebay-2aaa986370",
+   "title": "Sony Cybershot u Camera",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/940154908822?hash=itemdae5997096%3Ag%3ALKkAAeSwxr9rGH9x&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 150,
+   "new_price": 100,
+   "pct": 0.333,
+   "saved_cad": 50,
+   "drop_date": "2026-12-15",
+   "model_path": null
+  },
+  {
    "id": "ebay-d30c27c29a",
    "title": "Nikon Coolpix P520 Digital Camera, Red, Near Mint Condition 18.1MP, 42X Zoom",
    "dealer": "eBay (Canadian sellers)",
@@ -93,51 +108,6 @@
    "saved_cad": 66,
    "drop_date": "2026-12-11",
    "model_path": null
-  },
-  {
-   "id": "ebay-4aef5c04d2",
-   "title": "Panasonic DMW-LW55 Wide Conversion Lens Camera Accessory",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/137943069530?hash=item201e0c335a%3Ag%3A29gAAeSwBuFq%7Eh0Q&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "lens",
-   "old_price": 199.97,
-   "new_price": 139.98,
-   "pct": 0.3,
-   "saved_cad": 59.99,
-   "drop_date": "2026-12-08",
-   "model_path": null
-  },
-  {
-   "id": "ebay-23dadcfb8f",
-   "title": "Panasonic Lumix DMC-TZ3 DMC-TZ3PC-A 7.2MP L-Mount Digital Camera",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/366866850064?hash=item556af7e110%3Ag%3AgvEAAeSwCz9rF0b5&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 170,
-   "new_price": 119,
-   "pct": 0.3,
-   "saved_cad": 51,
-   "drop_date": "2026-12-11",
-   "model_path": null
-  },
-  {
-   "id": "ebay-1eb9274ea4",
-   "title": "Tamron 28mm f/2.5 BBAR MC Wide Angle Prime Lens Adaptall 2 Olympus OM",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/137943063602?hash=item201e0c1c32%3Ag%3A2KMAAeSwIplq%7Ehyd&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-tamron-olympus-om-28mm-f2_5",
-   "model_name": "Tamron 28mm f/2.5 (Olympus OM)",
-   "category": "lens",
-   "old_price": 164.97,
-   "new_price": 115.48,
-   "pct": 0.3,
-   "saved_cad": 49.49,
-   "drop_date": "2026-12-08",
-   "model_path": "/model/lens-tamron-olympus-om-28mm-f2_5/"
   },
   {
    "id": "ebay-e845c6e92b",
@@ -207,12 +177,42 @@
    "model_key": "lens-zeiss-75mm-f4_5",
    "model_name": "Zeiss 75mm f/4.5",
    "category": "lens",
-   "old_price": 2063.64,
-   "new_price": 1510.11,
-   "pct": 0.268,
-   "saved_cad": 553.53,
-   "drop_date": "2026-12-13",
+   "old_price": 2066.11,
+   "new_price": 1514.73,
+   "pct": 0.267,
+   "saved_cad": 551.38,
+   "drop_date": "2026-12-15",
    "model_path": "/model/lens-zeiss-75mm-f4_5/"
+  },
+  {
+   "id": "ebay-8d32e7dede",
+   "title": "Pentax ME Body Only SERVICED G2U",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/366747866913?hash=item5563e05721%3Ag%3ADrAAAeSwvypqUEzD&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 157.3,
+   "new_price": 116.4,
+   "pct": 0.26,
+   "saved_cad": 40.9,
+   "drop_date": "2026-12-10",
+   "model_path": null
+  },
+  {
+   "id": "ebay-b97c327393",
+   "title": "READ Fujifilm Instax Square Film White MultiPack 5 pk 100 Shots Total G1N",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/366762218339?hash=item5564bb5363%3Ag%3AF5AAAeSw6wpqUHgt&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 94.5,
+   "new_price": 69.93,
+   "pct": 0.26,
+   "saved_cad": 24.57,
+   "drop_date": "2026-12-10",
+   "model_path": null
   },
   {
    "id": "gosselin-126f35c8ec",
@@ -335,6 +335,21 @@
    "model_path": null
   },
   {
+   "id": "ebay-2f0ef694f0",
+   "title": "Fujifilm Instax Mini Hello Kitty Instant Film Camera Stickers & Strap - Working",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/940167040250?hash=itemdae6528cfa%3Ag%3A3BoAAeSwFHZrHwoN&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 248.18,
+   "new_price": 189.65,
+   "pct": 0.236,
+   "saved_cad": 58.53,
+   "drop_date": "2026-12-15",
+   "model_path": null
+  },
+  {
    "id": "ebay-8ebfe299ca",
    "title": "Sony Cyber-shot DSC-H300 20.1MP Digital Camera 35x Optical Zoom Box,unused strap",
    "dealer": "eBay (Canadian sellers)",
@@ -363,21 +378,6 @@
    "saved_cad": 30,
    "drop_date": "2026-12-11",
    "model_path": null
-  },
-  {
-   "id": "ebay-96eb45cbb2",
-   "title": "*NEW*Sony Fe 50mm F1.8 Lens (SEL50F18F/2), Black",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/880186771141?hash=itemccef3846c5%3Ag%3AVUAAAeSwdxlrFrOm&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-sony-sony-e-50mm-f1_8",
-   "model_name": "Sony 50mm f/1.8 (Sony E)",
-   "category": "lens",
-   "old_price": 388.43,
-   "new_price": 300,
-   "pct": 0.228,
-   "saved_cad": 88.43,
-   "drop_date": "2026-12-14",
-   "model_path": "/model/lens-sony-sony-e-50mm-f1_8/"
   }
  ]
 }
