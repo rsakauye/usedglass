@@ -1,7 +1,7 @@
 {
- "week_start": "2026-12-08",
- "week_end": "2026-12-15",
- "generated_at": "2026-12-16T05:19:14+00:00",
+ "week_start": "2026-12-09",
+ "week_end": "2026-12-16",
+ "generated_at": "2026-12-16T20:30:22+00:00",
  "count": 25,
  "items": [
   {
@@ -18,6 +18,36 @@
    "saved_cad": 430.01,
    "drop_date": "2026-12-15",
    "model_path": null
+  },
+  {
+   "id": "ebay-9455ec3ef4",
+   "title": "Mint Nikon FM Black Film Camera Ai Nikkor 50mm F/1.4 Lens From Japan",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/117432879270?hash=item1b578b88a6%3Ag%3AgHgAAeSw4MBorK7R&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-nikon-fm",
+   "model_name": "Nikon FM",
+   "category": "camera",
+   "old_price": 548.56,
+   "new_price": 308.48,
+   "pct": 0.438,
+   "saved_cad": 240.08,
+   "drop_date": "2026-12-16",
+   "model_path": "/model/camera-nikon-fm/"
+  },
+  {
+   "id": "ebay-511a61e3b0",
+   "title": "Minolta Maxxum 7000AF 35mm SLR Film Camera Bundle Pack - Tested Working EUC",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/117432879332?hash=item1b578b88e4%3Ag%3AZhcAAeSw9vRopDMR&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-minolta-maxxum7000af",
+   "model_name": "Minolta MAXXUM7000AF",
+   "category": "camera",
+   "old_price": 297.07,
+   "new_price": 175,
+   "pct": 0.411,
+   "saved_cad": 122.07,
+   "drop_date": "2026-12-16",
+   "model_path": "/model/camera-minolta-maxxum7000af/"
   },
   {
    "id": "ebay-c9073952eb",
@@ -48,6 +78,21 @@
    "saved_cad": 39,
    "drop_date": "2026-12-11",
    "model_path": null
+  },
+  {
+   "id": "gosselin-02421a17cf",
+   "title": "Minolta X-700 + 50mm f/2",
+   "dealer": "Gosselin Photo",
+   "url": "https://gosselinphoto.ca/products/minolta-usage-8-minolta-x-700-50mm-f-2-u109105",
+   "model_key": "camera-minolta-x700",
+   "model_name": "Minolta X700",
+   "category": "camera",
+   "old_price": 199,
+   "new_price": 129,
+   "pct": 0.352,
+   "saved_cad": 70,
+   "drop_date": "2026-12-16",
+   "model_path": "/model/camera-minolta-x700/"
   },
   {
    "id": "ebay-428fe3f97e",
@@ -95,6 +140,36 @@
    "model_path": null
   },
   {
+   "id": "cameracanada-265d24160f",
+   "title": "Sony Battery Grip VG-C3EM Sony a9 a7RIII and a7III Open Box",
+   "dealer": "Camera Canada",
+   "url": "https://www.cameracanada.com/products/productDetail.aspx?pid=VGC3EM_OBDUR",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 220,
+   "new_price": 149,
+   "pct": 0.323,
+   "saved_cad": 71,
+   "drop_date": "2026-12-11",
+   "model_path": null
+  },
+  {
+   "id": "ebay-b49381fe1b",
+   "title": "Nikon AF-S Nikkor 50mm f/1.4G SWM FX Prime Lens - Clean Glass - Caps",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/128243214220?hash=item1ddbe4278c%3Ag%3A-44AAeSwbUJrGhIA&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-nikon-nikon-f-50mm-f1_4-afs",
+   "model_name": "Nikon 50mm f/1.4 AFS (Nikon F)",
+   "category": "lens",
+   "old_price": 222.22,
+   "new_price": 155.55,
+   "pct": 0.3,
+   "saved_cad": 66.67,
+   "drop_date": "2026-12-16",
+   "model_path": "/model/lens-nikon-nikon-f-50mm-f1_4-afs/"
+  },
+  {
    "id": "ebay-a29ef49248",
    "title": "Sony Cyber-Shot DSC-TX5 10.2MP CMOS 4x Optical Zoom Digital Camera - Black",
    "dealer": "eBay (Canadian sellers)",
@@ -106,21 +181,6 @@
    "new_price": 154,
    "pct": 0.3,
    "saved_cad": 66,
-   "drop_date": "2026-12-11",
-   "model_path": null
-  },
-  {
-   "id": "ebay-abea6ef224",
-   "title": "Casio EXILIM ZOOM EX-Z50 Silver 5.0 MP Digital Camera - Works",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/366868805170?hash=item556b15b632%3Ag%3AaxYAAeSwbshrGGjT&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 120,
-   "new_price": 84,
-   "pct": 0.3,
-   "saved_cad": 36,
    "drop_date": "2026-12-11",
    "model_path": null
   },
@@ -137,21 +197,6 @@
    "pct": 0.3,
    "saved_cad": 33,
    "drop_date": "2026-12-15",
-   "model_path": null
-  },
-  {
-   "id": "ebay-25df4c658b",
-   "title": "CANON EOS 650 SLR Film Camera 35-80mm Lens, Starblitz 3800 DFC Flash.",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/407395244447?hash=item5edaa6199f%3Ag%3AiWgAAeSwf85rCdsK&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "flash/lighting",
-   "old_price": 95,
-   "new_price": 66.5,
-   "pct": 0.3,
-   "saved_cad": 28.5,
-   "drop_date": "2026-12-09",
    "model_path": null
   },
   {
@@ -192,11 +237,11 @@
    "model_key": "lens-zeiss-75mm-f4_5",
    "model_name": "Zeiss 75mm f/4.5",
    "category": "lens",
-   "old_price": 2066.11,
-   "new_price": 1514.73,
+   "old_price": 2066.4,
+   "new_price": 1514.52,
    "pct": 0.267,
-   "saved_cad": 551.38,
-   "drop_date": "2026-12-15",
+   "saved_cad": 551.88,
+   "drop_date": "2026-12-16",
    "model_path": "/model/lens-zeiss-75mm-f4_5/"
   },
   {
@@ -213,21 +258,6 @@
    "saved_cad": 85,
    "drop_date": "2026-12-14",
    "model_path": "/model/lens-nikon-nikon-f-80-200mm-f2_8-afd/"
-  },
-  {
-   "id": "cameracanada-265d24160f",
-   "title": "Sony Battery Grip VG-C3EM Sony a9 a7RIII and a7III Open Box",
-   "dealer": "Camera Canada",
-   "url": "https://www.cameracanada.com/products/productDetail.aspx?pid=VGC3EM_OBDUR",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 199,
-   "new_price": 149,
-   "pct": 0.251,
-   "saved_cad": 50,
-   "drop_date": "2026-12-11",
-   "model_path": null
   },
   {
    "id": "ebay-115406aff0",
@@ -305,21 +335,6 @@
    "model_path": null
   },
   {
-   "id": "ebay-53803af864",
-   "title": "Olympus Zuiko Digital 40-150 mm 1:3.5-4.5 Lens",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/137977414014?hash=item202018417e%3Ag%3AiuwAAeSwMwVomlWk&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-olympus-four-thirds-40-150mm-f3_5-4_5",
-   "model_name": "Olympus 40-150mm f/3.5-4.5 (Four Thirds)",
-   "category": "lens",
-   "old_price": 89.49,
-   "new_price": 67.12,
-   "pct": 0.25,
-   "saved_cad": 22.37,
-   "drop_date": "2026-12-11",
-   "model_path": "/model/lens-olympus-four-thirds-40-150mm-f3_5-4_5/"
-  },
-  {
    "id": "ebay-2e40dd0d82",
    "title": "Fujifilm DL-270 Zoom 35mm Film Camera 35-70mm Lens + Remote Strap Working",
    "dealer": "eBay (Canadian sellers)",
@@ -362,21 +377,6 @@
    "pct": 0.236,
    "saved_cad": 58.53,
    "drop_date": "2026-12-15",
-   "model_path": null
-  },
-  {
-   "id": "ebay-8ebfe299ca",
-   "title": "Sony Cyber-shot DSC-H300 20.1MP Digital Camera 35x Optical Zoom Box,unused strap",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/257869017800?hash=item3c0a30f2c8%3Ag%3AGnUAAeSwY3xqPF7Y&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 169,
-   "new_price": 129.64,
-   "pct": 0.233,
-   "saved_cad": 39.36,
-   "drop_date": "2026-12-13",
    "model_path": null
   }
  ]

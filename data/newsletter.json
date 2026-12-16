@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "note": "Data hook for the weekly Kit broadcast; regenerated daily.",
  "fx": {
   "USD": {
@@ -46,7 +46,7 @@
    "url": "https://www.ebay.com/itm/800387827859?_skw=Leica+Q3&hash=itemba5ad50893:g:P-MAAeSwmaVqYIll",
    "price": 30.51,
    "currency": "USD",
-   "as_of": "2026-12-16T05:19:14+00:00",
+   "as_of": "2026-12-16T20:30:22+00:00",
    "rate": 1.4412,
    "goods_cad": 43.97,
    "ship_cad": 9.3,
@@ -70,7 +70,7 @@
    "url": "https://www.ebay.com/itm/800874525846?_skw=Nikon+Z9&hash=itemba77d77496:g:yCoAAeSww~1q6swq",
    "price": 25.19,
    "currency": "USD",
-   "as_of": "2026-12-16T05:19:14+00:00",
+   "as_of": "2026-12-16T20:30:22+00:00",
    "rate": 1.4412,
    "goods_cad": 36.3,
    "ship_cad": 9.3,
@@ -94,7 +94,7 @@
    "url": "https://www.ebay.com/itm/366764799690?_skw=Canon+EOS+R5+Mark+II&hash=item5564e2b6ca:g:MkcAAeSwVJFq4MYt",
    "price": 26.46,
    "currency": "USD",
-   "as_of": "2026-12-16T05:19:14+00:00",
+   "as_of": "2026-12-16T20:30:22+00:00",
    "rate": 1.4412,
    "goods_cad": 38.13,
    "ship_cad": 9.3,
@@ -118,7 +118,7 @@
    "url": "https://www.ebay.com/itm/387903320595?_skw=Sony+A7S+III&hash=item5a50d6f213:g:U~kAAeSwB9ZqzUGW",
    "price": 11.0,
    "currency": "USD",
-   "as_of": "2026-12-16T05:19:14+00:00",
+   "as_of": "2026-12-16T20:30:22+00:00",
    "rate": 1.4412,
    "goods_cad": 15.85,
    "ship_cad": 0.0,
@@ -142,7 +142,7 @@
    "url": "https://www.ebay.com/itm/236170303986?_skw=Sony+A7R+V&hash=item36fcd8d9f2:g:GAEAAOSw2Itk3B4o",
    "price": 38.0,
    "currency": "USD",
-   "as_of": "2026-12-16T05:19:14+00:00",
+   "as_of": "2026-12-16T20:30:22+00:00",
    "rate": 1.4412,
    "goods_cad": 54.77,
    "ship_cad": 15.32,
@@ -164,7 +164,7 @@
    "title": "Canon AE-1 Silver Body Only 35mm SLR *Functional Tested Minor Issues* *Read*",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/257896348005?hash=item3c0bd1f965%3Ag%3AXBUAAeSwUmdrHgnn&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 86.54,
+   "price_cad": 86.53,
    "deal_score": 100,
    "score_why": [
     "69% below the median of 59 comparable listings",
@@ -200,7 +200,7 @@
    "title": "Light Lens Lab 35mm f2 8-Element V.1 Black Paint Leica-M Mount Lens",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/820347312823?hash=itembf00829ab7%3Ag%3AuTEAAeSwYj1q9fI2&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 1190.15,
+   "price_cad": 1189.98,
    "deal_score": 100,
    "score_why": [
     "66% below the median of 6 comparable listings",
@@ -212,13 +212,25 @@
    "title": "Leica 90mm f2 Summicron-M Lens Silver 11123 SEOOM BARGAIN",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/820377232153?hash=itembf024b2319%3Ag%3AGjIAAeSw4qBrAG5h&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 569.83,
+   "price_cad": 569.75,
    "deal_score": 100,
    "score_why": [
     "67% below the median of 5 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "model_name": "Leica 90mm f/2 (Leica M)"
+  },
+  {
+   "title": "Nikon Coolpix P520 Digital Camera, Red, Near Mint Condition 18.1MP, 42X Zoom",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/960241706846?hash=itemdf92dda75e%3Ag%3ArjIAAeSwk6RrBbRF&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 140.0,
+   "deal_score": 100,
+   "score_why": [
+    "64% below the median of 5 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "model_name": "Nikon COOLPIXP520"
   },
   {
    "title": "NIKKOR-H 1:3.5 f=28mm Vintage Nikon Wide Angle Lens",
@@ -231,18 +243,6 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "model_name": "Nikon 28mm f/3.5 (Nikon F)"
-  },
-  {
-   "title": "Canon PowerShot G7 Compact Digital Camera Black 10.0MP 6x Zoom with Accessories",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/407436501335?hash=item5edd1ba157%3Ag%3Aw3wAAeSw7q9rIgzN&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 499.99,
-   "deal_score": 100,
-   "score_why": [
-    "50% below the median of 21 comparable listings",
-    "looks like a kit or a different version, so it is only compared with similar listings"
-   ],
-   "model_name": "Canon POWERSHOTG7"
   },
   {
    "title": "Image MC Pentax M(K) 28mm F2.8 Used Lens",
@@ -269,16 +269,16 @@
    "model_name": "Olympus 50mm f/1.8 (Olympus OM)"
   },
   {
-   "title": "Olympus OM F.Zuiko 50mm F1.8 Used Lens",
-   "dealer": "McBain Camera",
-   "url": "https://www.mcbaincamera.com/productdetail.php?mcbain_id=U1905175",
-   "price_cad": 59.99,
+   "title": "Nikon FE 3696599 Chrome 35mm SLR Film Camera w/ Lens Untested Made In Japan",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/237225651494?hash=item373bc02d26%3Ag%3AY2YAAeSwv%7EFq6io1&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 212.5,
    "deal_score": 100,
    "score_why": [
-    "59% below the median of 7 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
+    "46% below the median of 17 comparable listings",
+    "looks like a kit or a different version, so it is only compared with similar listings"
    ],
-   "model_name": "Olympus 50mm f/1.8 (Olympus OM)"
+   "model_name": "Nikon FE"
   }
  ]
 }
