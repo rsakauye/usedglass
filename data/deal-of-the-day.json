@@ -1390,29 +1390,28 @@
  },
  {
   "type": "listing",
-  "id": "ebay-19b5b2dee0",
-  "title": "Minolta Maxxum 5000 35mm Autofocus Film SLR Camera 28-80mm Zoom Lens",
+  "id": "ebay-a24cf5aa39",
+  "title": "Canon PowerShot G7 Compact Digital Camera Black 10.0MP 6x Zoom with Accessories",
   "dealer": "eBay (Canadian sellers)",
-  "url": "https://www.ebay.ca/itm/327503975599?hash=item4c40c214af%3Ag%3AL2wAAeSw0dxrHIB3&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-  "price_cad": 59.99,
-  "comp_median": 114.0,
-  "comps": 6,
-  "model_key": "camera-minolta-maxxum5000",
-  "model_name": "Minolta MAXXUM5000",
+  "url": "https://www.ebay.ca/itm/407436501335?hash=item5edd1ba157%3Ag%3Aw3wAAeSw7q9rIgzN&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 499.99,
+  "comp_median": 999.0,
+  "comps": 21,
+  "model_key": "camera-canon-powershotg7",
+  "model_name": "Canon POWERSHOTG7",
   "condition": null,
   "reasons": [
-   "47% below the median of 6 comparable listings"
+   "50% below the median of 21 comparable listings"
   ],
-  "score": 61.4,
+  "score": 68.0,
   "is_new": true,
-  "deal_score": 98,
+  "deal_score": 100,
   "score_why": [
-   "47% below the median of 6 comparable listings",
-   "the lowest price we've recorded for this model in 90 days",
-   "no release-date or successor data for this model yet, so the score uses price history only"
+   "50% below the median of 21 comparable listings",
+   "looks like a kit or a different version, so it is only compared with similar listings"
   ],
-  "score_basis": "history only (no model metadata yet)",
-  "fetched_at": "2026-12-15T09:00:47+00:00",
+  "score_basis": "history only (bundle or version mismatch)",
+  "fetched_at": "2026-12-16T05:19:14+00:00",
   "date": "2026-12-15"
  }
 ]
