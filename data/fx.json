@@ -3,7 +3,7 @@
  "source_url": "https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/",
  "terms_url": "https://www.bankofcanada.ca/terms/",
  "note": "Indicative daily average rates, published around 4:30 p.m. ET on business days. Banks and card issuers charge more.",
- "fetched_at": "2026-12-16T20:30:22+00:00",
+ "fetched_at": "2026-12-17T17:24:00+00:00",
  "series": {
   "USD": {
    "series": "FXUSDCAD",
@@ -493,6 +493,10 @@
     [
      "2026-12-15",
      1.4412
+    ],
+    [
+     "2026-12-16",
+     1.447
     ]
    ]
   },
@@ -984,6 +988,10 @@
     [
      "2026-12-15",
      1.5505
+    ],
+    [
+     "2026-12-16",
+     1.5456
     ]
    ]
   },
@@ -1475,6 +1483,10 @@
     [
      "2026-12-15",
      1.8508
+    ],
+    [
+     "2026-12-16",
+     1.8451
     ]
    ]
   },
@@ -1966,50 +1978,54 @@
     [
      "2026-12-15",
      0.0089
+    ],
+    [
+     "2026-12-16",
+     0.00892
     ]
    ]
   }
  },
  "latest": {
   "USD": {
-   "date": "2026-12-15",
-   "rate": 1.4412,
-   "chg_7d": 0.0109,
-   "from_7d": 1.4256,
-   "chg_30d": 0.0109,
-   "from_30d": 1.4257,
-   "text_30d": "The Canadian dollar weakened 1.1% against the USD over 30 days.",
-   "text_7d": "The Canadian dollar weakened 1.1% against the USD over 7 days."
+   "date": "2026-12-16",
+   "rate": 1.447,
+   "chg_7d": 0.0127,
+   "from_7d": 1.4288,
+   "chg_30d": 0.012,
+   "from_30d": 1.4298,
+   "text_30d": "The Canadian dollar weakened 1.2% against the USD over 30 days.",
+   "text_7d": "The Canadian dollar weakened 1.3% against the USD over 7 days."
   },
   "EUR": {
-   "date": "2026-12-15",
-   "rate": 1.5505,
-   "chg_7d": 0.0013,
-   "from_7d": 1.5485,
-   "chg_30d": -0.0146,
-   "from_30d": 1.5734,
-   "text_30d": "The Canadian dollar strengthened 1.5% against the EUR over 30 days.",
-   "text_7d": "The Canadian dollar weakened 0.1% against the EUR over 7 days."
+   "date": "2026-12-16",
+   "rate": 1.5456,
+   "chg_7d": -0.0051,
+   "from_7d": 1.5536,
+   "chg_30d": -0.0178,
+   "from_30d": 1.5736,
+   "text_30d": "The Canadian dollar strengthened 1.8% against the EUR over 30 days.",
+   "text_7d": "The Canadian dollar strengthened 0.5% against the EUR over 7 days."
   },
   "GBP": {
-   "date": "2026-12-15",
-   "rate": 1.8508,
-   "chg_7d": -0.0017,
-   "from_7d": 1.8539,
-   "chg_30d": -0.018,
-   "from_30d": 1.8848,
-   "text_30d": "The Canadian dollar strengthened 1.8% against the GBP over 30 days.",
-   "text_7d": "The Canadian dollar strengthened 0.2% against the GBP over 7 days."
+   "date": "2026-12-16",
+   "rate": 1.8451,
+   "chg_7d": -0.0097,
+   "from_7d": 1.8632,
+   "chg_30d": -0.0217,
+   "from_30d": 1.886,
+   "text_30d": "The Canadian dollar strengthened 2.2% against the GBP over 30 days.",
+   "text_7d": "The Canadian dollar strengthened 1.0% against the GBP over 7 days."
   },
   "JPY": {
-   "date": "2026-12-15",
-   "rate": 0.0089,
-   "chg_7d": 0.0034,
-   "from_7d": 0.00887,
-   "chg_30d": -0.0022,
-   "from_30d": 0.00892,
-   "text_30d": "The Canadian dollar strengthened 0.2% against the JPY over 30 days.",
-   "text_7d": "The Canadian dollar weakened 0.3% against the JPY over 7 days."
+   "date": "2026-12-16",
+   "rate": 0.00892,
+   "chg_7d": 0.0068,
+   "from_7d": 0.00886,
+   "chg_30d": -0.0045,
+   "from_30d": 0.00896,
+   "text_30d": "The Canadian dollar strengthened 0.4% against the JPY over 30 days.",
+   "text_7d": "The Canadian dollar weakened 0.7% against the JPY over 7 days."
   }
  },
  "error": null
