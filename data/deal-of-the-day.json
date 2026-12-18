@@ -1466,5 +1466,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-17T17:24:00+00:00",
   "date": "2026-12-17"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-3f4bd33075",
+  "title": "Minolta MD Celtic 28mm f/2.8 Lens - Excellent",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/198875446311?hash=item2e4de67c27%3Ag%3AuQ8AAeSw0UBrJOHU&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 79.0,
+  "comp_median": 237.5,
+  "comps": 6,
+  "model_key": "lens-minolta-minolta-md-28mm-f2_8",
+  "model_name": "Minolta 28mm f/2.8 (Minolta MD)",
+  "condition": "Excellent",
+  "reasons": [
+   "67% below the median of 6 comparable listings"
+  ],
+  "score": 80.7,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "67% below the median of 6 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-18T16:59:39+00:00",
+  "date": "2026-12-18"
  }
 ]
