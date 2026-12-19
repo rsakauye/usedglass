@@ -1492,5 +1492,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-18T16:59:39+00:00",
   "date": "2026-12-18"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-86ec773e8e",
+  "title": "Sony a6000 - Body Only - Mirrorless Camera - Shutter:98000 - Heavily Used",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/801059361719?hash=itemba82dbd3b7%3Ag%3AE%7EIAAeSwSI1rC2AT&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 299.0,
+  "comp_median": 524.5,
+  "comps": 24,
+  "model_key": "camera-sony-a6000",
+  "model_name": "Sony A6000",
+  "condition": null,
+  "reasons": [
+   "43% below the median of 24 comparable listings"
+  ],
+  "score": 61.0,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "43% below the median of 24 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-19T16:10:03+00:00",
+  "date": "2026-12-19"
  }
 ]
