@@ -1518,5 +1518,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-19T16:10:03+00:00",
   "date": "2026-12-19"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-5cb7093975",
+  "title": "Minolta New MD 28mm f/2.8 Wide Angle Lens with Hood & Bottom Cap TESTED!",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/257905836059?hash=item3c0c62c01b%3Ag%3AsoAAAeSwd7NrJtx1&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 101.0,
+  "comp_median": 225.0,
+  "comps": 7,
+  "model_key": "lens-minolta-minolta-md-28mm-f2_8",
+  "model_name": "Minolta 28mm f/2.8 (Minolta MD)",
+  "condition": null,
+  "reasons": [
+   "55% below the median of 7 comparable listings"
+  ],
+  "score": 70.1,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "55% below the median of 7 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-20T16:26:20+00:00",
+  "date": "2026-12-20"
  }
 ]

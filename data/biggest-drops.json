@@ -1,7 +1,7 @@
 {
- "week_start": "2026-12-12",
- "week_end": "2026-12-19",
- "generated_at": "2026-12-19T16:10:03+00:00",
+ "week_start": "2026-12-13",
+ "week_end": "2026-12-20",
+ "generated_at": "2026-12-20T16:26:20+00:00",
  "count": 25,
  "items": [
   {
@@ -65,21 +65,6 @@
    "model_path": "/model/lens-canon-70-200mm-f2_8-stab/"
   },
   {
-   "id": "ebay-a4a8c54810",
-   "title": "Tamron SP 60-300mm f/3.8-5.4 BBAR MC 23A Adaptall-2 Macro Zoom Lens w/ Hard Case",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/900145903151?hash=itemd194e0762f%3Ag%3AizsAAeSwyDxrEvJo&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-tamron-60-300mm-f3_8-5_4-macro",
-   "model_name": "Tamron 60-300mm f/3.8-5.4 MACRO",
-   "category": "lens",
-   "old_price": 120,
-   "new_price": 70,
-   "pct": 0.417,
-   "saved_cad": 50,
-   "drop_date": "2026-12-18",
-   "model_path": "/model/lens-tamron-60-300mm-f3_8-5_4-macro/"
-  },
-  {
    "id": "ebay-511a61e3b0",
    "title": "Minolta Maxxum 7000AF 35mm SLR Film Camera Bundle Pack - Tested Working EUC",
    "dealer": "eBay (Canadian sellers)",
@@ -95,21 +80,6 @@
    "model_path": "/model/camera-minolta-maxxum7000af/"
   },
   {
-   "id": "ebay-c9073952eb",
-   "title": "MINOLTA weathermatic A - underwater 110 cartridge camera w/case",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/147726792583?hash=item226533f787%3Ag%3AuJUAAeSwv0FrFLGz&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 110,
-   "new_price": 65,
-   "pct": 0.409,
-   "saved_cad": 45,
-   "drop_date": "2026-12-14",
-   "model_path": null
-  },
-  {
    "id": "ebay-226c84b643",
    "title": "Nikon ED AF-S Nikkor 28-70mm F2.8 D Lens Light Grey Parts Repair",
    "dealer": "eBay (Canadian sellers)",
@@ -118,10 +88,10 @@
    "model_name": "Nikon 28-70mm f/2.8 AFD AFS (Nikon F)",
    "category": "lens",
    "old_price": 149,
-   "new_price": 99,
-   "pct": 0.336,
-   "saved_cad": 50,
-   "drop_date": "2026-12-18",
+   "new_price": 89,
+   "pct": 0.403,
+   "saved_cad": 60,
+   "drop_date": "2026-12-20",
    "model_path": "/model/lens-nikon-nikon-f-28-70mm-f2_8-afd_afs/"
   },
   {
@@ -155,6 +125,21 @@
    "model_path": null
   },
   {
+   "id": "ebay-994fcb5ee9",
+   "title": "[MINT] PENTAX SMC PENTAX-M 50mm f/1.7 for Pentax K Prime Lens From JAPAN",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/227667797960?hash=item35020ee7c8%3Ag%3AhtYAAeSwYv9rJUnC&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-pentax-pentax-k-50mm-f1_7",
+   "model_name": "Pentax 50mm f/1.7 (Pentax K)",
+   "category": "lens",
+   "old_price": 149.99,
+   "new_price": 99.99,
+   "pct": 0.333,
+   "saved_cad": 50,
+   "drop_date": "2026-12-20",
+   "model_path": "/model/lens-pentax-pentax-k-50mm-f1_7/"
+  },
+  {
    "id": "gosselin-99d6e91a2c",
    "title": "Canon EOS XSI + 18-55mm f/3.5-5.6 IS",
    "dealer": "Gosselin Photo",
@@ -170,6 +155,21 @@
    "model_path": null
   },
   {
+   "id": "ebay-0b98048bfe",
+   "title": "📷 Canon EOS 50D + EFS Lens 17-85mm – Made in Japan 🇯🇵 | Pro Quality 🔥",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/860241781208?hash=itemc84a67e1d8%3Ag%3AcK4AAeSwwORrI%7EtB&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-canon-50d",
+   "model_name": "Canon 50D",
+   "category": "camera",
+   "old_price": 349.99,
+   "new_price": 244.99,
+   "pct": 0.3,
+   "saved_cad": 105,
+   "drop_date": "2026-12-20",
+   "model_path": "/model/camera-canon-50d/"
+  },
+  {
    "id": "ebay-b3600639d4",
    "title": "Kodak EasyShare Z760 6.1MP Digital Camera - Silver with 2 charging, docks by kod",
    "dealer": "eBay (Canadian sellers)",
@@ -182,6 +182,21 @@
    "pct": 0.3,
    "saved_cad": 33,
    "drop_date": "2026-12-15",
+   "model_path": null
+  },
+  {
+   "id": "ebay-ce3a07eea1",
+   "title": "Canon Sure Shot 70 Zoom Date 35mm Point & Shoot Film Camera",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/257879091090?hash=item3c0acaa792%3Ag%3AbyAAAeSwQ4VrDYWz&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 100,
+   "new_price": 70,
+   "pct": 0.3,
+   "saved_cad": 30,
+   "drop_date": "2026-12-20",
    "model_path": null
   },
   {
@@ -215,21 +230,6 @@
    "model_path": null
   },
   {
-   "id": "ebay-585bb8f6c7",
-   "title": "Zeiss Biogon 75mm f/4.5, Linhof select",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/198839451835?hash=item2e4bc140bb%3Ag%3AdAsAAeSwIIJrDyRK&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-zeiss-75mm-f4_5",
-   "model_name": "Zeiss 75mm f/4.5",
-   "category": "lens",
-   "old_price": 2085.39,
-   "new_price": 1515.26,
-   "pct": 0.273,
-   "saved_cad": 570.13,
-   "drop_date": "2026-12-19",
-   "model_path": "/model/lens-zeiss-75mm-f4_5/"
-  },
-  {
    "id": "ebay-a3d71d7429",
    "title": "Sony Cyber-shot DSC-HX1 9.1MP Digital Camera 20x Zoom Tested Working + Bag Cable",
    "dealer": "eBay (Canadian sellers)",
@@ -243,6 +243,21 @@
    "saved_cad": 45.8,
    "drop_date": "2026-12-19",
    "model_path": null
+  },
+  {
+   "id": "ebay-97d0fdb409",
+   "title": "Canon 800mm f/5.6 FD Lens SSC",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/128240768595?hash=item1ddbbed653%3Ag%3AUfQAAeSwmMtrGGOg&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-canon-canon-fd-800mm-f5_6",
+   "model_name": "Canon 800mm f/5.6 (Canon FD)",
+   "category": "lens",
+   "old_price": 1600,
+   "new_price": 1200,
+   "pct": 0.25,
+   "saved_cad": 400,
+   "drop_date": "2026-12-20",
+   "model_path": "/model/lens-canon-canon-fd-800mm-f5_6/"
   },
   {
    "id": "ebay-5b0dd1033b",
@@ -305,6 +320,51 @@
    "model_path": null
   },
   {
+   "id": "ebay-b781810cb0",
+   "title": "Fujifilm Clear Shot II 2 35mm Film Camera Fixed Focus 33mm f/8 Fujinon Lens RARE",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/227564933246?hash=item34fbed507e%3Ag%3AYUEAAeSw2epqzb0z&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 99,
+   "new_price": 74.25,
+   "pct": 0.25,
+   "saved_cad": 24.75,
+   "drop_date": "2026-12-14",
+   "model_path": null
+  },
+  {
+   "id": "ebay-2e40dd0d82",
+   "title": "Fujifilm DL-270 Zoom 35mm Film Camera 35-70mm Lens + Remote Strap Working",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/257879087091?hash=item3c0aca97f3%3Ag%3AZOwAAeSwX59rDYRG&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 80,
+   "new_price": 60,
+   "pct": 0.25,
+   "saved_cad": 20,
+   "drop_date": "2026-12-15",
+   "model_path": null
+  },
+  {
+   "id": "ebay-c914d855da",
+   "title": "Canon Sure Shot 85 Zoom Point & Shoot 35mm Film Camera . Tested W optex Bag",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/147644739023?hash=item22604fedcf%3Ag%3Ac80AAeSwvBNq1%7EOO&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 80,
+   "new_price": 60,
+   "pct": 0.25,
+   "saved_cad": 20,
+   "drop_date": "2026-12-15",
+   "model_path": null
+  },
+  {
    "id": "ebay-2f0ef694f0",
    "title": "Fujifilm Instax Mini Hello Kitty Instant Film Camera Stickers & Strap - Working",
    "dealer": "eBay (Canadian sellers)",
@@ -317,66 +377,6 @@
    "pct": 0.236,
    "saved_cad": 58.53,
    "drop_date": "2026-12-15",
-   "model_path": null
-  },
-  {
-   "id": "ebay-a81d296ef3",
-   "title": "Nikon Lite Touch Zoom 120 ED AF 35mm Point & Shoot Film Camera w/ Case",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/800710582304?hash=itemba6e11e020%3Ag%3AcMEAAeSwSgtqtW1k&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 255,
-   "new_price": 195,
-   "pct": 0.235,
-   "saved_cad": 60,
-   "drop_date": "2026-12-19",
-   "model_path": null
-  },
-  {
-   "id": "cameratrading-11f73fd948",
-   "title": "Very Rare Efka Square Format (24mm x 24mm) 35mm film camera with case circa 1947",
-   "dealer": "Camera Trading Company",
-   "url": "https://cameratradingcompany.com/products/copy-of-vintage-edixa-mat-flex-mod-bl-35mm-film-camera-w-iscotar-50-2-8-lens-and-hood-by-wirgin",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 1299.99,
-   "new_price": 999.99,
-   "pct": 0.231,
-   "saved_cad": 300,
-   "drop_date": "2026-12-15",
-   "model_path": null
-  },
-  {
-   "id": "ebay-7ffaa87154",
-   "title": "(9825586) Canon EF 100-400mm f/4.5-5.6L IS USM Lens w/ Case, Hood & Tripod Ring",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/327505473111?hash=item4c40d8ee57%3Ag%3A1agAAeSwcJ5rHtp0&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-canon-canon-ef-100-400mm-f4_5-5_6-l_stab",
-   "model_name": "Canon 100-400mm f/4.5-5.6 L STAB (Canon EF)",
-   "category": "lens",
-   "old_price": 2299.99,
-   "new_price": 1839.99,
-   "pct": 0.2,
-   "saved_cad": 460,
-   "drop_date": "2026-12-13",
-   "model_path": "/model/lens-canon-canon-ef-100-400mm-f4_5-5_6-l_stab/"
-  },
-  {
-   "id": "ebay-82c3b166ef",
-   "title": "(9927457) Canon EOS 90D DSLR Camera w/ EF-S 18-55mm Lens, Bag & Tripods",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/227663816008?hash=item3501d22548%3Ag%3AgHAAAeSwbaFrIbWl&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 919.99,
-   "new_price": 735.99,
-   "pct": 0.2,
-   "saved_cad": 184,
-   "drop_date": "2026-12-16",
    "model_path": null
   }
  ]
