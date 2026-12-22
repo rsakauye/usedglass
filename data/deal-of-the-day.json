@@ -1571,5 +1571,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-21T20:30:29+00:00",
   "date": "2026-12-21"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-105e3154d7",
+  "title": "Nikon COOLPIX P520 18.1MP DSLR-Styled Digital Ultrazoom Bridge Camera",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/366897416440?hash=item556cca48f8%3Ag%3A4WwAAeSw2wZrKZyh&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 129.99,
+  "comp_median": 284.44,
+  "comps": 6,
+  "model_key": "camera-nikon-coolpixp520",
+  "model_name": "Nikon COOLPIXP520",
+  "condition": null,
+  "reasons": [
+   "54% below the median of 6 comparable listings"
+  ],
+  "score": 68.3,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "54% below the median of 6 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-22T18:26:01+00:00",
+  "date": "2026-12-22"
  }
 ]
