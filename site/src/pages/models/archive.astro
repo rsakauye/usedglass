@@ -1,0 +1,41 @@
+---
+// Crawlable index of retained models with no listing today, so every sitemap model URL is one click from a hub.
+import Base from '../../layouts/Base.astro';
+import { dormantModels, retainDays, money, u, modelUrl } from '../../lib/data.js';
+const seenLabel = (d) => (d ? new Date(d + 'T12:00:00Z').toLocaleDateString('en-CA', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' }) : '');
+const cats = [...new Set(dormantModels.map((m) => m.category || 'other'))];
+const catOrder = ['camera', 'lens', ...cats.filter((c) => c !== 'camera' && c !== 'lens').sort()];
+const groups = catOrder.filter((cat) => dormantModels.some((m) => (m.category || 'other') === cat)).map((cat) => {
+  const ms = dormantModels.filter((m) => (m.category || 'other') === cat);
+  const brands = [...new Set(ms.map((m) => m.brand || 'Other'))].sort((a, b) => a.localeCompare(b));
+  const label = cat === 'camera' ? 'Cameras' : cat === 'lens' ? 'Lenses' : 'Other gear';
+  const noun = cat === 'camera' ? 'cameras' : cat === 'lens' ? 'lenses' : 'models';
+  return { cat, label, noun, count: ms.length, brands: brands.map((b) => ({ b, id: `${cat}-${b.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, ms: ms.filter((m) => (m.brand || 'Other') === b).sort((x, y) => x.name.localeCompare(y.name)) })) };
+});
+---
+<Base title="No current listings: recently seen cameras and lenses" crumb="No current listings" breadcrumbs={[['All models', 'models/']]}
+  description={`Browse ${dormantModels.length} camera and lens models last seen at Canadian dealers in the past ${retainDays} days that have no used listing today, with the last price we recorded.`}>
+  <p class="muted kicker"><a href={u('models/')}>All models</a> › No current listings</p>
+  <h1>No current listings</h1>
+  <p class="muted">{dormantModels.length} {dormantModels.length === 1 ? 'model' : 'models'} last seen at Canadian dealers in the past {retainDays} days, with no used listing today. Each page keeps the last price we recorded. Models for sale today are on the <a href={u('models/')}>A–Z index</a>.</p>
+  {groups.length ? groups.map((g) => (
+    <section>
+      <h2 id={g.cat}>{g.label} ({g.count})</h2>
+      <p class="brand-jump">{g.brands.map((x) => <a href={`#${x.id}`}>{x.b}</a>)}</p>
+      {g.brands.map((x) => (
+        <div class="card brand-card">
+          <h3 id={x.id}>{x.b} {g.noun}</h3>
+          <ul class="mlist">{x.ms.map((m) => <li><a href={modelUrl(m.key)}>{m.name}</a> <span class="muted">{m.last_price != null ? `last ${money(m.last_price)}` : 'no listing today'}{m.last_seen ? ` · ${seenLabel(m.last_seen)}` : ''}</span></li>)}</ul>
+        </div>
+      ))}
+    </section>
+  )) : <p>Every model we still track has a listing today. See the <a href={u('models/')}>A–Z index</a>.</p>}
+</Base>
+<style>
+  .kicker { margin:0; }
+  .brand-jump a { display:inline-block; margin:0 .6rem .3rem 0; white-space:nowrap; }
+  .brand-card { margin:.8rem 0; }
+  .brand-card h3 { margin:.1rem 0 .5rem; }
+  .mlist { margin:0; padding-left:1.1rem; columns:3 260px; column-gap:1.5rem; }
+  .mlist li { break-inside:avoid; margin-bottom:.15rem; }
+</style>
