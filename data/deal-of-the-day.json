@@ -1623,5 +1623,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-23T18:20:04+00:00",
   "date": "2026-12-23"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-3595342afb",
+  "title": "Pentax ME Super 35mm Film SLR Camera Takumar-A 70-200mm f/4 Lens Untested",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/960344500882?hash=itemdf98fe2a92%3Ag%3AgJ4AAeSwkHlrLD21&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 100.0,
+  "comp_median": 200.0,
+  "comps": 27,
+  "model_key": "camera-pentax-mesuper",
+  "model_name": "Pentax MESUPER",
+  "condition": null,
+  "reasons": [
+   "50% below the median of 27 comparable listings"
+  ],
+  "score": 68.0,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "50% below the median of 27 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-24T17:59:33+00:00",
+  "date": "2026-12-24"
  }
 ]
