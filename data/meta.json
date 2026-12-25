@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-25T07:11:05+00:00",
+ "run_at": "2026-12-25T17:59:58+00:00",
  "date": "2026-12-25",
  "dealers": {
   "mcbain": {
@@ -9,27 +9,27 @@
   "downtowncamera": {
    "count": 915,
    "status": "ok",
-   "seconds": 0.8
+   "seconds": 1.0
   },
   "gosselin": {
-   "count": 428,
+   "count": 414,
    "status": "ok",
-   "seconds": 2.6
+   "seconds": 3.0
   },
   "beauphoto": {
    "count": 365,
    "status": "ok",
-   "seconds": 18.4
+   "seconds": 20.7
   },
   "thecamerastore": {
    "count": 69,
    "status": "ok",
-   "seconds": 0.4
+   "seconds": 0.7
   },
   "camtec": {
    "count": 153,
    "status": "ok",
-   "seconds": 4.2
+   "seconds": 3.5
   },
   "plotcamera": {
    "count": 0,
@@ -46,27 +46,27 @@
   "cameratrading": {
    "count": 51,
    "status": "ok",
-   "seconds": 0.5
+   "seconds": 0.8
   },
   "cameracanada": {
    "count": 184,
    "status": "ok",
-   "seconds": 45.4
+   "seconds": 40.7
   },
   "ebay": {
    "count": 3000,
    "status": "ok",
-   "seconds": 38.0
+   "seconds": 39.3
   }
  },
  "errors": {
   "mcbain": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
  },
- "total": 6097,
- "models": 1902,
- "new_today": 9,
- "price_dropped": 277,
- "deals": 201,
+ "total": 6082,
+ "models": 1892,
+ "new_today": 19,
+ "price_dropped": 14,
+ "deals": 207,
  "dealer_info": {
   "thecamerastore": {
    "name": "The Camera Store",
@@ -136,7 +136,7 @@
   "newprices": {
    "count": 910,
    "status": "ok",
-   "seconds": 14.2
+   "seconds": 16.5
   },
   "fx": {
    "status": "ok",

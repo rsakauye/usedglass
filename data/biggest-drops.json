@@ -1,7 +1,7 @@
 {
  "week_start": "2026-12-18",
  "week_end": "2026-12-25",
- "generated_at": "2026-12-25T07:11:05+00:00",
+ "generated_at": "2026-12-25T17:59:58+00:00",
  "count": 25,
  "items": [
   {
@@ -28,25 +28,10 @@
    "model_name": null,
    "category": "camera",
    "old_price": 199.99,
-   "new_price": 119.99,
-   "pct": 0.4,
-   "saved_cad": 80,
-   "drop_date": "2026-12-24",
-   "model_path": null
-  },
-  {
-   "id": "ebay-783b8bd0fd",
-   "title": "Canon Sure Shot 76 Zoom 35mm Film Camera 38-76mm AF Vintage Point & Shoot",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/336954035642?hash=item4e74068dba%3Ag%3ANVYAAeSwG5ZrKXxm&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 100,
-   "new_price": 60,
-   "pct": 0.4,
-   "saved_cad": 40,
-   "drop_date": "2026-12-24",
+   "new_price": 99.99,
+   "pct": 0.5,
+   "saved_cad": 100,
+   "drop_date": "2026-12-25",
    "model_path": null
   },
   {
@@ -108,21 +93,6 @@
    "saved_cad": 40,
    "drop_date": "2026-12-24",
    "model_path": "/model/lens-vivitar-canon-ef-19mm-f3_8/"
-  },
-  {
-   "id": "ebay-a9c49528b5",
-   "title": "Nikon D3400 DSLR Camera Kit 18-55mm VR Lens Last Minute Christmas Gift",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/960327030628?hash=itemdf97f39764%3Ag%3ATBsAAeSw2KNrJVH2&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "camera-nikon-d3400",
-   "model_name": "Nikon D3400",
-   "category": "camera",
-   "old_price": 359.99,
-   "new_price": 249.99,
-   "pct": 0.306,
-   "saved_cad": 110,
-   "drop_date": "2026-12-24",
-   "model_path": "/model/camera-nikon-d3400/"
   },
   {
    "id": "ebay-7235c49985",
@@ -350,6 +320,21 @@
    "model_path": "/model/camera-canon-50d/"
   },
   {
+   "id": "ebay-a81d296ef3",
+   "title": "Nikon Lite Touch Zoom 120 ED AF 35mm Point & Shoot Film Camera w/ Case",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/800710582304?hash=itemba6e11e020%3Ag%3AcMEAAeSwSgtqtW1k&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 255,
+   "new_price": 195,
+   "pct": 0.235,
+   "saved_cad": 60,
+   "drop_date": "2026-12-19",
+   "model_path": null
+  },
+  {
    "id": "ebay-934774886f",
    "title": "Tamron SP 70-300mm f/4-5.6 Di VC USD Telephoto Zoom Lens Canon EF + Hood & Caps",
    "dealer": "eBay (Canadian sellers)",
@@ -377,6 +362,21 @@
    "pct": 0.222,
    "saved_cad": 20,
    "drop_date": "2026-12-20",
+   "model_path": null
+  },
+  {
+   "id": "ebay-1e2ae02c2d",
+   "title": "Canon EOS Rebel T3i Digital SLR Camera w/ Canon Zoom Lens EF-S 18-55mm and Grip",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/128257128855?hash=item1ddcb87997%3Ag%3AdL8AAeSwuvprJGI5&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "accessory",
+   "old_price": 299,
+   "new_price": 239,
+   "pct": 0.201,
+   "saved_cad": 60,
+   "drop_date": "2026-12-21",
    "model_path": null
   }
  ]

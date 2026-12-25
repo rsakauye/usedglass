@@ -1652,28 +1652,29 @@
  },
  {
   "type": "listing",
-  "id": "ebay-dbe473c90c",
-  "title": "Canon AE-1 Silver Body Only 35mm SLR *Functional Tested Minor Issues* *Read*",
+  "id": "ebay-5d7e5231b4",
+  "title": "Canon EOS R5 Mark II 45MP Mirrorless Digital Camera + MORE ''Read description''",
   "dealer": "eBay (Canadian sellers)",
-  "url": "https://www.ebay.ca/itm/257896348005?hash=item3c0bd1f965%3Ag%3AXBUAAeSwUmdrHgnn&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-  "price_cad": 86.08,
-  "comp_median": 281.2,
-  "comps": 65,
-  "model_key": "camera-canon-ae1",
-  "model_name": "Canon AE1",
+  "url": "https://www.ebay.ca/itm/198891665540?hash=item2e4eddf884%3Ag%3AZKUAAeSwGUhrLqdl&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 3498.29,
+  "comp_median": 4549.99,
+  "comps": 5,
+  "model_key": "camera-canon-r5-ii",
+  "model_name": "Canon R5 II",
   "condition": null,
   "reasons": [
-   "69% below the median of 65 comparable listings"
+   "23% below the median of 5 comparable listings"
   ],
-  "score": 79.4,
-  "is_new": false,
-  "deal_score": 100,
+  "score": 36.1,
+  "is_new": true,
+  "deal_score": 95,
   "score_why": [
-   "69% below the median of 65 comparable listings",
-   "no release-date or successor data for this model yet, so the score uses price history only"
+   "23% below the median of 5 comparable listings",
+   "the lowest price we've recorded for this model in 90 days",
+   "looks like a kit or a different version, so it is only compared with similar listings"
   ],
-  "score_basis": "history only (no model metadata yet)",
-  "fetched_at": "2026-12-25T07:11:05+00:00",
+  "score_basis": "history only (bundle or version mismatch)",
+  "fetched_at": "2026-12-25T17:59:58+00:00",
   "date": "2026-12-25"
  }
 ]
