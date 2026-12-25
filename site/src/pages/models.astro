@@ -1,7 +1,8 @@
 ---
-// Crawlable A–Z index of every camera and lens we track, so each model page is one click from a hub.
+// Crawlable A–Z index of every camera and lens with a listing today, so each live model page is one click from a hub.
+// Retained models with no listing today are listed on /models/archive/, linked from this page.
 import Base from '../layouts/Base.astro';
-import { models, money, u, modelUrl } from '../lib/data.js';
+import { models, dormantModels, retainDays, money, u, modelUrl } from '../lib/data.js';
 const all = Object.values(models);
 const groups = ['camera', 'lens'].map((cat) => {
   const ms = all.filter((m) => m.category === cat);
@@ -12,6 +13,9 @@ const groups = ['camera', 'lens'].map((cat) => {
 <Base title="All used cameras and lenses we track, A–Z" description={`Browse all ${all.length} camera and lens models with used listings at Canadian dealers, by brand, with today's lowest used price in CAD.`}>
   <h1>Every camera &amp; lens we track</h1>
   <p class="muted">{all.length} models with used listings at Canadian dealers today. Each page shows every listing, the 90-day median and the best Deal Score. Prefer filters? Use the <a href={u('')}>search</a>.</p>
+  {dormantModels.length > 0 && (
+    <p class="card archive-link">{dormantModels.length} more {dormantModels.length === 1 ? 'model was' : 'models were'} seen in the last {retainDays} days and {dormantModels.length === 1 ? 'has' : 'have'} no listing today. Browse them on the <a href={u('models/archive/')}>no current listings</a> index. Those pages keep the last price we recorded.</p>
+  )}
   {groups.map((g) => (
     <section>
       <h2 id={g.cat}>{g.label} ({g.count})</h2>
@@ -26,6 +30,7 @@ const groups = ['camera', 'lens'].map((cat) => {
   ))}
 </Base>
 <style>
+  .archive-link { margin:.8rem 0 1.1rem; }
   .brand-jump a { display:inline-block; margin:0 .6rem .3rem 0; white-space:nowrap; }
   .brand-card { margin:.8rem 0; }
   .brand-card h3 { margin:.1rem 0 .5rem; }

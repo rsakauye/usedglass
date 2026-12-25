@@ -1,7 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { u, money, modelUrl, meta } from '../../lib/data.js';
-import { getReports } from '../../lib/reports.js';
+import { getReports, reportJsonLd } from '../../lib/reports.js';
 export function getStaticPaths() {
   return getReports().map((r) => ({ params: { slug: r.slug }, props: { r } }));
 }
@@ -9,9 +9,10 @@ const { r } = Astro.props;
 const top = r.rows.filter((x) => x.listings >= 2).slice(0, 3);
 const pct = (v) => Math.round(v * -100) + '%';
 const dealerSites = Object.values(meta.dealer_info || {}).filter((d) => r.dealers.includes(d.name));
+const description = `What used ${r.topic.noun} cost at Canadian dealers in ${r.month}: median, low and high prices for ${r.totals.models} models across ${r.totals.listings} listings, plus the biggest price drops.`;
 ---
 <Base title={r.title} crumb={`${r.topic.brand} ${r.month}`} breadcrumbs={[['Price reports', 'reports/']]} ogType="article"
-  description={`What used ${r.topic.noun} cost at Canadian dealers in ${r.month}: median, low and high prices for ${r.totals.models} models across ${r.totals.listings} listings, plus the biggest price drops.`}>
+  description={description} jsonld={reportJsonLd(r, description)}>
   <p class="muted kicker"><a href={u('reports/')}>Price reports</a> › {r.month}</p>
   <h1>{r.title}</h1>
   <p class="lede">We tracked <b>{r.totals.listings}</b> used {r.topic.noun} across <b>{r.totals.models}</b> models at <b>{r.totals.dealers}</b> Canadian dealers between {r.fromLabel} and {r.toLabel}. {r.totals.onSaleNow} were still for sale on {r.toLabel}.</p>

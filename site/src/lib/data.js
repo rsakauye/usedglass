@@ -19,7 +19,7 @@ export const meta = read('meta.json', { dealers: {}, dealer_info: {} });
 // so counts, the A–Z index and the kit catalog stay "for sale today".
 const seenRoot = read('model-seen.json', {});
 const seenModels = seenRoot && typeof seenRoot.models === 'object' && seenRoot.models ? seenRoot.models : {};
-const retainDays = Number(seenRoot.retain_days) > 0 ? Number(seenRoot.retain_days) : 90;
+export const retainDays = Number(seenRoot.retain_days) > 0 ? Number(seenRoot.retain_days) : 90;
 const KEY_OK = /^[a-z0-9][a-z0-9_-]*$/;
 function isoShift(iso, days) {
   const t = Date.parse(`${iso}T00:00:00Z`);

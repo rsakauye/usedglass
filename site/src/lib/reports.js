@@ -105,3 +105,26 @@ export function sitemapEntries() {
   const rs = getReports();
   return rs.map((r) => [`reports/${r.slug}/`, r.to]);
 }
+
+const ORIGIN = 'https://usedglass.ca';
+const ORG = { '@type': 'Organization', '@id': `${ORIGIN}/#org`, name: 'UsedGlass.ca', url: `${ORIGIN}/` };
+
+// Article JSON-LD for a monthly price report. Headline matches the visible h1; dates are the
+// first and last tracking days in the report window. BreadcrumbList still comes from the layout.
+export function reportJsonLd(r, description) {
+  const url = `${ORIGIN}/reports/${r.slug}/`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: r.title,
+    description,
+    datePublished: r.from,
+    dateModified: r.to,
+    author: ORG,
+    publisher: ORG,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    url,
+    image: `${ORIGIN}/og.png`,
+    inLanguage: 'en-CA',
+  };
+}
