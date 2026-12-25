@@ -1,7 +1,7 @@
 {
- "week_start": "2026-12-17",
- "week_end": "2026-12-24",
- "generated_at": "2026-12-25T02:52:41+00:00",
+ "week_start": "2026-12-18",
+ "week_end": "2026-12-25",
+ "generated_at": "2026-12-25T07:11:05+00:00",
  "count": 25,
  "items": [
   {
@@ -18,21 +18,6 @@
    "saved_cad": 315.72,
    "drop_date": "2026-12-24",
    "model_path": null
-  },
-  {
-   "id": "ebay-226c84b643",
-   "title": "Nikon ED AF-S Nikkor 28-70mm F2.8 D Lens Light Grey Parts Repair",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/128236424567?hash=item1ddb7c8d77%3Ag%3ADOIAAeSwzPNrFUXT&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-nikon-nikon-f-28-70mm-f2_8-afd_afs",
-   "model_name": "Nikon 28-70mm f/2.8 AFD AFS (Nikon F)",
-   "category": "lens",
-   "old_price": 149,
-   "new_price": 89,
-   "pct": 0.403,
-   "saved_cad": 60,
-   "drop_date": "2026-12-20",
-   "model_path": "/model/lens-nikon-nikon-f-28-70mm-f2_8-afd_afs/"
   },
   {
    "id": "ebay-a964b830db",
@@ -78,21 +63,6 @@
    "saved_cad": 54.99,
    "drop_date": "2026-12-23",
    "model_path": null
-  },
-  {
-   "id": "ebay-47758d06da",
-   "title": "Canon EOS 7D 18MP Digital SLR DSLR Camera Body Only - Black",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/267867613464?hash=item3e5e276918%3Ag%3AORMAAeSwLR1rHzfs&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "camera-canon-7d",
-   "model_name": "Canon 7D",
-   "category": "camera",
-   "old_price": 279,
-   "new_price": 185,
-   "pct": 0.337,
-   "saved_cad": 94,
-   "drop_date": "2026-12-22",
-   "model_path": "/model/camera-canon-7d/"
   },
   {
    "id": "ebay-994fcb5ee9",
@@ -153,21 +123,6 @@
    "saved_cad": 110,
    "drop_date": "2026-12-24",
    "model_path": "/model/camera-nikon-d3400/"
-  },
-  {
-   "id": "ebay-934774886f",
-   "title": "Tamron SP 70-300mm f/4-5.6 Di VC USD Telephoto Zoom Lens Canon EF + Hood & Caps",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/267868023024?hash=item3e5e2da8f0%3Ag%3ARcMAAeSw1JZrHzzz&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-tamron-canon-ef-70-300mm-f4-5_6-stab",
-   "model_name": "Tamron 70-300mm f/4-5.6 STAB (Canon EF)",
-   "category": "lens",
-   "old_price": 295,
-   "new_price": 205,
-   "pct": 0.305,
-   "saved_cad": 90,
-   "drop_date": "2026-12-23",
-   "model_path": "/model/lens-tamron-canon-ef-70-300mm-f4-5_6-stab/"
   },
   {
    "id": "ebay-7235c49985",
@@ -245,6 +200,21 @@
    "model_path": "/model/camera-nikon-d3100/"
   },
   {
+   "id": "ebay-47758d06da",
+   "title": "Canon EOS 7D 18MP Digital SLR DSLR Camera Body Only - Black",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/267867613464?hash=item3e5e276918%3Ag%3AORMAAeSwLR1rHzfs&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-canon-7d",
+   "model_name": "Canon 7D",
+   "category": "camera",
+   "old_price": 259,
+   "new_price": 185,
+   "pct": 0.286,
+   "saved_cad": 74,
+   "drop_date": "2026-12-22",
+   "model_path": "/model/camera-canon-7d/"
+  },
+  {
    "id": "ebay-f0a6ba3d0c",
    "title": "Asahi Pentax AP w/ rare Fujitar 35mm f2.5 M42 12 aperture blade lens",
    "dealer": "eBay (Canadian sellers)",
@@ -297,11 +267,11 @@
    "model_key": null,
    "model_name": null,
    "category": "camera",
-   "old_price": 86.88,
-   "new_price": 64.64,
-   "pct": 0.256,
-   "saved_cad": 22.24,
-   "drop_date": "2026-12-24",
+   "old_price": 86.63,
+   "new_price": 64.56,
+   "pct": 0.255,
+   "saved_cad": 22.07,
+   "drop_date": "2026-12-25",
    "model_path": null
   },
   {
@@ -335,21 +305,6 @@
    "model_path": "/model/camera-pentax-k1000/"
   },
   {
-   "id": "ebay-20f8d661ec",
-   "title": "Canon EX AUTO QL SLR 35mm Film Camera EX 50mm F1.8 Lens - Tested",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/137978730594?hash=item20202c5862%3Ag%3A7tMAAeSwyXRqC9p2&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 144.89,
-   "new_price": 108.67,
-   "pct": 0.25,
-   "saved_cad": 36.22,
-   "drop_date": "2026-12-19",
-   "model_path": null
-  },
-  {
    "id": "ebay-99c6b584fc",
    "title": "Kodak EasyShare C360 5.0MP Digital Camera Silver CCD Tested Box SD Card Case",
    "dealer": "eBay (Canadian sellers)",
@@ -378,6 +333,51 @@
    "saved_cad": 110,
    "drop_date": "2026-12-22",
    "model_path": "/model/camera-canon-7d/"
+  },
+  {
+   "id": "gosselin-d6b018608b",
+   "title": "Canon EOS 50D + 18-200mm",
+   "dealer": "Gosselin Photo",
+   "url": "https://gosselinphoto.ca/products/canon-usage-8-canon-eos-50d-18-200mm-u108660",
+   "model_key": "camera-canon-50d",
+   "model_name": "Canon 50D",
+   "category": "camera",
+   "old_price": 249,
+   "new_price": 190,
+   "pct": 0.237,
+   "saved_cad": 59,
+   "drop_date": "2026-12-24",
+   "model_path": "/model/camera-canon-50d/"
+  },
+  {
+   "id": "ebay-934774886f",
+   "title": "Tamron SP 70-300mm f/4-5.6 Di VC USD Telephoto Zoom Lens Canon EF + Hood & Caps",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/267868023024?hash=item3e5e2da8f0%3Ag%3ARcMAAeSw1JZrHzzz&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-tamron-canon-ef-70-300mm-f4-5_6-stab",
+   "model_name": "Tamron 70-300mm f/4-5.6 STAB (Canon EF)",
+   "category": "lens",
+   "old_price": 265.5,
+   "new_price": 205,
+   "pct": 0.228,
+   "saved_cad": 60.5,
+   "drop_date": "2026-12-23",
+   "model_path": "/model/lens-tamron-canon-ef-70-300mm-f4-5_6-stab/"
+  },
+  {
+   "id": "ebay-ce3a07eea1",
+   "title": "Canon Sure Shot 70 Zoom Date 35mm Point & Shoot Film Camera",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/257879091090?hash=item3c0acaa792%3Ag%3AbyAAAeSwQ4VrDYWz&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 90,
+   "new_price": 70,
+   "pct": 0.222,
+   "saved_cad": 20,
+   "drop_date": "2026-12-20",
+   "model_path": null
   }
  ]
 }
