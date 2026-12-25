@@ -46,7 +46,7 @@
    "url": "https://www.ebay.com/itm/800387827859?_skw=Leica+Q3&hash=itemba5ad50893:g:P-MAAeSwmaVqYIll",
    "price": 30.51,
    "currency": "USD",
-   "as_of": "2026-12-24T17:59:33+00:00",
+   "as_of": "2026-12-25T02:52:41+00:00",
    "rate": 1.4339,
    "goods_cad": 43.75,
    "ship_cad": 9.25,
@@ -70,7 +70,7 @@
    "url": "https://www.ebay.com/itm/800874525846?_skw=Nikon+Z9&hash=itemba77d77496:g:yCoAAeSww~1q6swq",
    "price": 25.19,
    "currency": "USD",
-   "as_of": "2026-12-24T17:59:33+00:00",
+   "as_of": "2026-12-25T02:52:41+00:00",
    "rate": 1.4339,
    "goods_cad": 36.12,
    "ship_cad": 9.25,
@@ -94,7 +94,7 @@
    "url": "https://www.ebay.com/itm/366764799690?_skw=Canon+EOS+R5+Mark+II&hash=item5564e2b6ca:g:MkcAAeSwVJFq4MYt",
    "price": 26.46,
    "currency": "USD",
-   "as_of": "2026-12-24T17:59:33+00:00",
+   "as_of": "2026-12-25T02:52:41+00:00",
    "rate": 1.4339,
    "goods_cad": 37.94,
    "ship_cad": 9.25,
@@ -118,7 +118,7 @@
    "url": "https://www.ebay.com/itm/387903320595?_skw=Sony+A7S+III&hash=item5a50d6f213:g:U~kAAeSwB9ZqzUGW",
    "price": 11.0,
    "currency": "USD",
-   "as_of": "2026-12-24T17:59:33+00:00",
+   "as_of": "2026-12-25T02:52:41+00:00",
    "rate": 1.4339,
    "goods_cad": 15.77,
    "ship_cad": 0.0,
@@ -142,7 +142,7 @@
    "url": "https://www.ebay.com/itm/236170303986?_skw=Sony+A7R+V&hash=item36fcd8d9f2:g:GAEAAOSw2Itk3B4o",
    "price": 38.0,
    "currency": "USD",
-   "as_of": "2026-12-24T17:59:33+00:00",
+   "as_of": "2026-12-25T02:52:41+00:00",
    "rate": 1.4339,
    "goods_cad": 54.49,
    "ship_cad": 15.24,
@@ -167,22 +167,10 @@
    "price_cad": 86.19,
    "deal_score": 100,
    "score_why": [
-    "69% below the median of 63 comparable listings",
+    "69% below the median of 65 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "model_name": "Canon AE1"
-  },
-  {
-   "title": "Canon 28mm f2.8 S.C.(BGN) FD used",
-   "dealer": "McBain Camera",
-   "url": "https://www.mcbaincamera.com/productdetail.php?mcbain_id=U8908038",
-   "price_cad": 49.99,
-   "deal_score": 100,
-   "score_why": [
-    "66% below the median of 12 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "model_name": "Canon 28mm f/2.8 (Canon FD)"
   },
   {
    "title": "Light Lens Lab 35mm f2 8-Element V.1 Black Paint Leica-M Mount Lens",
@@ -203,7 +191,7 @@
    "price_cad": 99.99,
    "deal_score": 100,
    "score_why": [
-    "64% below the median of 63 comparable listings",
+    "64% below the median of 65 comparable listings",
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "model_name": "Canon AE1"
@@ -257,28 +245,40 @@
    "model_name": "Nikon 28mm f/3.5 (Nikon F)"
   },
   {
-   "title": "Pentax ME Super 35mm Film SLR Camera Takumar-A 70-200mm f/4 Lens Untested",
+   "title": "Minolta XG-M 35mm SLR Film Camera 80-200mm f/4 Macro Zoom Lens Tested Working",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/960344500882?hash=itemdf98fe2a92%3Ag%3AgJ4AAeSwkHlrLD21&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "url": "https://www.ebay.ca/itm/820337705847?hash=itembefff00377%3Ag%3A82YAAeSwiw9q8Wxn&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 116.99,
+   "deal_score": 100,
+   "score_why": [
+    "60% below the median of 4 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "model_name": "Minolta XGM"
+  },
+  {
+   "title": "Canon AE-1 35mm SLR Film Camera Osawa MC 28-80mm F3.5-4.5 Macro Lens Parts Repai",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/287791698882?hash=item4301b8d3c2%3Ag%3A8sAAAeSwyIlrGkSo&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 129.3,
+   "deal_score": 100,
+   "score_why": [
+    "54% below the median of 65 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "model_name": "Canon AE1"
+  },
+  {
+   "title": "Used Zeiss Jena Biometar 80mm f2.8",
+   "dealer": "Beau Photo",
+   "url": "https://www.beauphoto.com/product/used-zeiss-jena-biometar-80mm-f2-8/",
    "price_cad": 100.0,
    "deal_score": 100,
    "score_why": [
-    "50% below the median of 27 comparable listings",
+    "60% below the median of 3 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
-   "model_name": "Pentax MESUPER"
-  },
-  {
-   "title": "Image MC Pentax M(K) 28mm F2.8 Used Lens",
-   "dealer": "McBain Camera",
-   "url": "https://www.mcbaincamera.com/productdetail.php?mcbain_id=U9901161",
-   "price_cad": 50.0,
-   "deal_score": 100,
-   "score_why": [
-    "57% below the median of 12 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "model_name": "Pentax 28mm f/2.8 (Pentax K)"
+   "model_name": "Zeiss 80mm f/2.8"
   }
  ]
 }
