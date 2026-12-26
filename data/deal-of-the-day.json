@@ -1676,5 +1676,32 @@
   "score_basis": "history only (bundle or version mismatch)",
   "fetched_at": "2026-12-25T17:59:58+00:00",
   "date": "2026-12-25"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-1211109435",
+  "title": "Minolta XG-M 35mm SLR Film Camera 80-200mm f/4 Macro Zoom Lens Tested Working",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/820337705847?hash=itembefff00377%3Ag%3A82YAAeSwiw9q8Wxn&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 116.99,
+  "comp_median": 295.0,
+  "comps": 4,
+  "model_key": "camera-minolta-xgm",
+  "model_name": "Minolta XGM",
+  "condition": null,
+  "reasons": [
+   "60% below the median of 4 comparable listings",
+   "price dropped 10% (was $130)"
+  ],
+  "score": 70.3,
+  "is_new": false,
+  "deal_score": 100,
+  "score_why": [
+   "60% below the median of 4 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-26T17:03:09+00:00",
+  "date": "2026-12-26"
  }
 ]
