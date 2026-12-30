@@ -1782,5 +1782,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-29T19:18:59+00:00",
   "date": "2026-12-29"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-9f29e8990f",
+  "title": "Nikon FE 4058415 Camera with add ons Untested",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/138039943456?hash=item2023d26120%3Ag%3ALiYAAeSwoAxrNIPt&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 152.82,
+  "comp_median": 342.25,
+  "comps": 18,
+  "model_key": "camera-nikon-fe",
+  "model_name": "Nikon FE",
+  "condition": null,
+  "reasons": [
+   "55% below the median of 18 comparable listings"
+  ],
+  "score": 73.3,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "55% below the median of 18 comparable listings",
+   "looks like a kit or a different version, so it is only compared with similar listings"
+  ],
+  "score_basis": "history only (bundle or version mismatch)",
+  "fetched_at": "2026-12-30T18:48:38+00:00",
+  "date": "2026-12-30"
  }
 ]
