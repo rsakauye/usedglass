@@ -16,7 +16,6 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = path.join(ROOT, 'site');
-const DIST = path.join(SITE, 'dist');
 const ORIGIN = 'https://usedglass.ca';
 const BT = String.fromCharCode(96);
 
@@ -37,25 +36,30 @@ export function isEbayAffiliateUrl(href) {
   }
 }
 
+// Build into this test's own output folder. Other test files build site/dist at the same time
+// (node --test runs files in parallel), and two builds sharing site/dist can break each other.
+const OUT = path.join(SITE, 'node_modules', '.disclosure-dist');
+const BUILT = path.join(OUT, 'sitemap.xml');
+
 function newestMtime(dir, acc = 0) {
   if (!fs.existsSync(dir)) return acc;
   for (const name of fs.readdirSync(dir)) {
     const p = path.join(dir, name);
     const st = fs.statSync(p);
     acc = Math.max(acc, st.mtimeMs);
-    if (st.isDirectory() && name !== 'dist' && name !== 'node_modules') acc = newestMtime(p, acc);
+    if (st.isDirectory() && !name.startsWith('.') && name !== 'dist' && name !== 'node_modules') acc = newestMtime(p, acc);
   }
   return acc;
 }
 
 function ensureBuild() {
-  const sitemap = path.join(DIST, 'sitemap.xml');
-  const stale = !fs.existsSync(sitemap)
-    || newestMtime(path.join(SITE, 'src')) > fs.statSync(sitemap).mtimeMs
-    || newestMtime(path.join(ROOT, 'data')) > fs.statSync(sitemap).mtimeMs;
+  const stale = !fs.existsSync(BUILT)
+    || newestMtime(path.join(SITE, 'src')) > fs.statSync(BUILT).mtimeMs
+    || newestMtime(path.join(ROOT, 'data')) > fs.statSync(BUILT).mtimeMs;
   if (!stale) return;
   if (!fs.existsSync(path.join(SITE, 'node_modules', 'astro'))) execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
-  execFileSync('npm', ['run', 'build'], {
+  fs.rmSync(OUT, { recursive: true, force: true });
+  execFileSync('npx', ['astro', 'build', '--outDir', OUT], {
     cwd: SITE,
     stdio: 'inherit',
     env: { ...process.env, SITE_URL: ORIGIN, BASE_PATH: '/', PUBLIC_AMAZON_TAG: process.env.PUBLIC_AMAZON_TAG || 'usedglass-20' },
@@ -93,10 +97,10 @@ test('every eBay affiliate link in the built HTML has the disclosure label right
   ensureBuild();
   let total = 0;
   const bad = [];
-  for (const f of walk(DIST)) {
+  for (const f of walk(OUT)) {
     const { count, missing } = unlabelledAffiliateLinks(fs.readFileSync(f, 'utf8'));
     total += count;
-    for (const href of missing) bad.push(path.relative(DIST, f) + ' -> ' + href);
+    for (const href of missing) bad.push(path.relative(OUT, f) + ' -> ' + href);
   }
   assert.ok(total > 0, 'expected the build to contain eBay affiliate links to check');
   assert.deepEqual(bad.slice(0, 20), [], bad.length + ' eBay affiliate link(s) rendered without the label');
@@ -105,19 +109,19 @@ test('every eBay affiliate link in the built HTML has the disclosure label right
 test('pages that list several eBay affiliate links show the page line', () => {
   ensureBuild();
   const bad = [];
-  for (const f of walk(DIST)) {
+  for (const f of walk(OUT)) {
     const html = fs.readFileSync(f, 'utf8');
     const { count } = unlabelledAffiliateLinks(html);
-    if (count >= 2 && !html.includes(PAGE_NOTE)) bad.push(path.relative(DIST, f));
+    if (count >= 2 && !html.includes(PAGE_NOTE)) bad.push(path.relative(OUT, f));
   }
   assert.deepEqual(bad.slice(0, 20), [], 'pages missing the eBay affiliate page line');
 });
 
 test('About and privacy pages carry the eBay affiliate wording', () => {
   ensureBuild();
-  const about = fs.readFileSync(path.join(DIST, 'about', 'index.html'), 'utf8');
+  const about = fs.readFileSync(path.join(OUT, 'about', 'index.html'), 'utf8');
   assert.ok(about.includes('Links to eBay are affiliate links that earn UsedGlass a commission. Links to dealers are not affiliate links unless marked.'));
-  const privacy = fs.readFileSync(path.join(DIST, 'privacy', 'index.html'), 'utf8');
+  const privacy = fs.readFileSync(path.join(OUT, 'privacy', 'index.html'), 'utf8');
   assert.ok(privacy.includes('Affiliate links and eBay tracking'));
   assert.ok(privacy.includes('UsedGlass is a member of the eBay Partner Network, an affiliate program.'));
   assert.ok(privacy.includes('eBay and eBay Partner Network may set cookies or use similar technology in your browser after you click'));
@@ -128,11 +132,11 @@ test('no eBay Partner Network script, pixel or eBay resource loads with the page
   ensureBuild();
   const bad = [];
   const patterns = [/epn-smart-tools/i, /smartlinks?\.ebay/i, /rover\.ebay\./i, /ebaystatic\.com/i, /pulsar\.ebay\./i, /epn\.ebay\./i];
-  for (const f of walk(DIST)) {
+  for (const f of walk(OUT)) {
     const html = fs.readFileSync(f, 'utf8');
     for (const x of html.matchAll(/<(?:script|img|iframe|link|embed)\b[^>]*>/gi)) {
       const src = (x[0].match(/\b(?:src|href|data-src)="([^"]+)"/i) || [])[1];
-      if (src && patterns.some((p) => p.test(src))) bad.push(path.relative(DIST, f) + ' -> ' + src);
+      if (src && patterns.some((p) => p.test(src))) bad.push(path.relative(OUT, f) + ' -> ' + src);
     }
   }
   assert.deepEqual(bad.slice(0, 20), [], 'eBay script or pixel loaded on page open');
@@ -177,7 +181,7 @@ function dumpDom(chrome, url) {
 const chrome = findChrome();
 test('client-rendered eBay affiliate links show the label in a browser', { skip: chrome ? false : 'no Chrome or Chromium installed' }, async () => {
   ensureBuild();
-  const server = await serve(DIST);
+  const server = await serve(OUT);
   const port = server.address().port;
   try {
     for (const page of ['/?dealer=' + encodeURIComponent('eBay (Canadian sellers)')]) {
