@@ -1,12 +1,14 @@
 ---
 // Reusable eBay affiliate disclosure.
-//   <EbayAffiliateNote url={link} />          per-link label, rendered only when the link is an eBay affiliate link
-//   <EbayAffiliateNote page items={rows} />   one line for pages with many listings, only when a listed link is one
+//   <EbayAffiliateNote url={link} />          short tag after the listing title, only for eBay affiliate links
+//   <EbayAffiliateNote page items={rows} />   one sentence for the page, only when a listed link is one
 // Client-rendered lists produce the same markup with ebayNoteHtml() in lib/affiliate.js.
-import { isEbayAffiliateUrl, hasEbayAffiliate, EBAY_AFFILIATE_LABEL, EBAY_PAGE_NOTE } from '../lib/affiliate.js';
+import { isEbayAffiliateUrl, hasEbayAffiliate, EBAY_AFFILIATE_LABEL, EBAY_PAGE_NOTE, EBAY_HOW_IT_WORKS, EBAY_PRIVACY_HASH } from '../lib/affiliate.js';
+import { u } from '../lib/data.js';
 const { url = null, page = false, items = null } = Astro.props;
 const show = page ? (items == null || hasEbayAffiliate(items)) : isEbayAffiliateUrl(url);
+const privacyHref = u('privacy/#' + EBAY_PRIVACY_HASH);
 ---
 {show && (page
-  ? <p class="ebay-affiliate-page">{EBAY_PAGE_NOTE}</p>
-  : <span class="ebay-affiliate-note">{EBAY_AFFILIATE_LABEL}</span>)}
+  ? <p class="ebay-affiliate-page">{EBAY_PAGE_NOTE} <a href={privacyHref}>{EBAY_HOW_IT_WORKS}</a></p>
+  : <> <span class="ebay-affiliate-note">{EBAY_AFFILIATE_LABEL}</span></>)}

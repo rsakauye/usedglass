@@ -30,8 +30,11 @@ export function amazonSearchUrl(query) {
 // eBay Partner Network links. The scraper adds the campaign parameters (campid, mkcid, mkevt)
 // to eBay.ca listing URLs. eBay.com "eBay US seller" links from the currency watch carry none
 // of them, so they are not affiliate links and get no label.
-export const EBAY_AFFILIATE_LABEL = 'Ad · eBay affiliate link: I earn a commission from qualifying purchases.';
+export const EBAY_AFFILIATE_LABEL = 'Ad · eBay affiliate';
 export const EBAY_PAGE_NOTE = 'Some links on this page are eBay affiliate links. If you buy through them, UsedGlass earns a commission at no extra cost to you.';
+export const EBAY_HOW_IT_WORKS = 'How this works';
+export const EBAY_PRIVACY_HASH = 'ebay-affiliates';
+export const EBAY_PRIVACY_HREF = '/privacy/#' + EBAY_PRIVACY_HASH;
 
 const EBAY_HOST = /(^|\.)ebay\.(ca|com|co\.uk|de|fr|it|es|com\.au)$/i;
 const EBAY_TRACKING = ['campid', 'mkcid', 'mkevt'];
@@ -59,8 +62,10 @@ export function hasEbayAffiliate(items) {
 // HTML for client-rendered lists (home search, adapter checker, My kit). Keep in sync with
 // components/EbayAffiliateNote.astro. The label text has no characters that need HTML escaping.
 export function ebayNoteHtml(url) {
-  return isEbayAffiliateUrl(url) ? '<span class="ebay-affiliate-note">' + EBAY_AFFILIATE_LABEL + '</span>' : '';
+  return isEbayAffiliateUrl(url) ? ' <span class="ebay-affiliate-note">' + EBAY_AFFILIATE_LABEL + '</span>' : '';
 }
-export function ebayPageNoteHtml(items) {
-  return hasEbayAffiliate(items) ? '<p class="ebay-affiliate-page">' + EBAY_PAGE_NOTE + '</p>' : '';
+export function ebayPageNoteHtml(items, privacyHref = EBAY_PRIVACY_HREF) {
+  if (!hasEbayAffiliate(items)) return '';
+  const href = String(privacyHref || EBAY_PRIVACY_HREF).replace(/"/g, '');
+  return '<p class="ebay-affiliate-page">' + EBAY_PAGE_NOTE + ' <a href="' + href + '">' + EBAY_HOW_IT_WORKS + '</a></p>';
 }

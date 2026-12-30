@@ -22,6 +22,7 @@ const fmtRate = (code, v) => (v == null ? '—' : code === 'JPY' ? v.toFixed(5) 
 <Base title="Exchange rates and currency price gaps" description="Bank of Canada USD/CAD rate with 7- and 30-day changes, estimated landed cost of US-priced camera gear, and Canadian prices that may adjust after a currency move.">
   <h1>Currency watch</h1>
   <p class="muted">When the Canadian dollar moves, Canadian camera prices usually follow weeks later. This page tracks the official rate daily and points out where that lag may matter. Everything here is an <b>estimate</b>, not a promise that a price will change.</p>
+  <EbayAffiliateNote page items={[...(rm.items || []), ...flagged]} />
 
   <h2>Exchange rates (Bank of Canada)</h2>
   <table>

@@ -22,6 +22,7 @@ const nDealers = dealers.length;
     <div><b>{(deals.deals || []).length}</b><span class="muted"><a href={u('deals/')}>flagged deals</a></span></div>
   </div>
   <p class="muted" style="margin-top:-.4rem">Shooting film? Browse <a href={u('vintage/')}>vintage &amp; thrift finds</a>: film cameras, instant cameras and manual-focus lenses. Build a kit or wish list on <a href={u('my/')}>My kit</a>.</p>
+  {deals.deal_of_the_day && <EbayAffiliateNote page items={[deals.deal_of_the_day, ...listings]} />}
   {deals.deal_of_the_day && <div style="max-width:620px;margin-bottom:1.2rem"><DealCard d={deals.deal_of_the_day} headline /></div>}
 
   <form id="f" class="card" style="display:flex;flex-wrap:wrap;gap:.5rem;align-items:end" onsubmit="return false">
@@ -35,7 +36,7 @@ const nDealers = dealers.length;
     <label>Max $<br /><input id="max" type="number" min="0" style="width:6rem" /></label>
     <label>Sort<br /><select id="sort"><option value="new">Newest first</option><option value="pa">Price low → high</option><option value="pd">Price high → low</option><option value="t">A → Z</option></select></label>
   </form>
-  <EbayAffiliateNote page items={listings} />
+  {!deals.deal_of_the_day && <EbayAffiliateNote page items={listings} />}
   <p id="count" class="muted">Loading listings…</p>
   <table id="results" class="ltable">
     <thead><tr><th>Item</th><th>Dealer</th><th>Condition</th><th class="price">Price (CAD)</th><th>As of</th></tr></thead>
@@ -56,7 +57,7 @@ const nDealers = dealers.length;
     let rows = [], shown = 50;
     // Same rule as isEbayAffiliateUrl() in lib/affiliate.js: an eBay URL with Partner Network tracking.
     const isEbayAff = (url) => { try { const x = new URL(url); return /(^|\.)ebay\.(ca|com|co\.uk|de|fr|it|es|com\.au)$/i.test(x.hostname) && ['campid', 'mkcid', 'mkevt'].some((k) => { const v = x.searchParams.get(k); return v != null && v !== '' && v !== '0'; }); } catch { return false; } };
-    const ebayNote = (url) => isEbayAff(url) ? '<span class="ebay-affiliate-note">' + esc(ebayLabel) + '</span>' : '';
+    const ebayNote = (url) => isEbayAff(url) ? ' <span class="ebay-affiliate-note">' + esc(ebayLabel) + '</span>' : '';
     const params = new URLSearchParams(location.search);
     for (const k of ['q', 'cat', 'mount', 'brand', 'dealer', 'cond', 'min', 'max', 'sort']) if (params.get(k)) $(k).value = params.get(k);
     function render() {
