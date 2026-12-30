@@ -247,6 +247,9 @@ const ldJson = JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u00
     html[data-theme=dark] #a11y-dlg h2 { border-bottom-color:var(--safelight); }
     html[data-a11y-contrast=high] #a11y-dlg { --a11y-muted:#000; --a11y-line:#000; --a11y-ctl:#000; }
     html[data-theme=dark][data-a11y-contrast=high] #a11y-dlg { --a11y-bg:#000; --a11y-fg:#fff; --a11y-muted:#fff; --a11y-line:#fff; --a11y-ctl:#fff; }
+    /* eBay affiliate disclosures: body-size text in the normal text colour, always visible (no hover or tooltip). */
+    .ebay-affiliate-note { display:block; font-size:1rem; line-height:1.4; font-weight:400; color:var(--fg); margin:.2rem 0 .1rem; }
+    .ebay-affiliate-page { font-size:1rem; line-height:1.5; color:var(--fg); margin:.6rem 0 .8rem; }
   </style>
 </head>
 <body>

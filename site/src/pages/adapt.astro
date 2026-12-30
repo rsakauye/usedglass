@@ -62,6 +62,7 @@ const gear = Object.values(models).filter((m) => m.mount && (m.category === 'cam
   <script is:inline type="application/json" id="ad-data" set:html={safeJson({ mounts, adapters, gear, tag: AMAZON_TAG, rel: SPONSORED_REL, myUrl: u('my/') })}></script>
   <script>
     import { verdict } from '../lib/adapt.js';
+    import { ebayNoteHtml, ebayPageNoteHtml } from '../lib/affiliate.js';
     const { mounts, adapters, gear, tag, rel } = JSON.parse((document.getElementById('ad-data') as any).textContent);
     const $ = (id: string) => document.getElementById(id) as any;
     const esc = (s: any) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' } as any)[c]);
@@ -81,7 +82,8 @@ const gear = Object.values(models).filter((m) => m.mount && (m.category === 'cam
         const rows = adapters.filter((a: any) => a.from === L && a.to === B);
         const q = `${L} to ${B} lens mount adapter`;
         h += `<h2>Adapters for sale (${rows.length} in stock at our dealers)</h2>`;
-        if (rows.length) h += `<ul class="ad-list">${rows.map((a: any) => `<li><a href="${esc(a.url)}" rel="nofollow noopener" target="_blank">${esc(a.t)}</a><br><b>${money(a.p)}</b> · ${esc(a.c)} · ${esc(a.d)}${a.b ? ` · ${esc(a.b)}` : ''}</li>`).join('')}</ul>`;
+        h += ebayPageNoteHtml(rows);
+        if (rows.length) h += `<ul class="ad-list">${rows.map((a: any) => `<li><a href="${esc(a.url)}" rel="nofollow noopener" target="_blank">${esc(a.t)}</a>${ebayNoteHtml(a.url)}<br><b>${money(a.p)}</b> · ${esc(a.c)} · ${esc(a.d)}${a.b ? ` · ${esc(a.b)}` : ''}</li>`).join('')}</ul>`;
         else h += `<p>None of our Canadian dealers has a ${esc(L)} to ${esc(B)} adapter in stock today.</p>`;
         h += `<p class="amazon-cta"><a href="${amazon(q)}" rel="${rel}" target="_blank">${rows.length ? 'Compare new adapters' : 'Search new adapters'} on Amazon.ca</a> <span class="muted">(affiliate link)</span></p>`;
       }
