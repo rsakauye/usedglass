@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import Base from '../layouts/Base.astro';
 import ListingTable from '../components/ListingTable.astro';
+import EbayAffiliateNote from '../components/EbayAffiliateNote.astro';
 import { listings, byId, money, asOf, meta, u } from '../lib/data.js';
 import { GROUPS, vintageGroups } from '../lib/vintage.js';
 const groups = vintageGroups(listings);
@@ -33,11 +34,13 @@ const SHOW = 12;
   <p>Film cameras, instant cameras, pocket point-and-shoots and old manual-focus glass from Canadian dealers, pulled from today's {listings.length.toLocaleString('en-CA')} listings and refreshed daily ({asOf(meta.run_at)}). It's real gear you can hold and real film you have to wait for.</p>
   <p class="muted">We sort listings into these groups using the dealer's mount tag and keywords in the title. When a title could be a digital camera, we leave it out, so a few real film cameras will be missing. Check the listing before you buy.</p>
 
+  <EbayAffiliateNote page items={[...Object.values(groups).flat(), ...(showFow ? [{ url: (live && live.url) || fow.listing_url }] : [])]} />
+
   {showFow && (
     <div class="card fow" style="margin:1rem 0 1.2rem">
       <div>
         <div class="muted"><b class="fow-label">Find of the week</b>{fow.week_of && <> · week of {fow.week_of}</>}{fow.editor && <> · picked by {fow.editor}</>}</div>
-        <div style="font-weight:700;font-size:1.15rem;margin:.2rem 0"><a href={(live && live.url) || fow.listing_url} rel="nofollow noopener" target="_blank">{(live && live.title) || fow.title}</a></div>
+        <div style="font-weight:700;font-size:1.15rem;margin:.2rem 0"><a href={(live && live.url) || fow.listing_url} rel="nofollow noopener" target="_blank">{(live && live.title) || fow.title}</a><EbayAffiliateNote url={(live && live.url) || fow.listing_url} /></div>
         <div class="big">{money((live && live.price_cad) ?? fow.price_cad)}</div>
         <div class="muted">{(live && live.dealer) || fow.dealer}{live && live.condition && <> · {live.condition}</>}{!live && <> · <span class="pill warn">may have sold</span></>}</div>
         {fow.why && <p style="margin:.5rem 0 0">{fow.why}</p>}

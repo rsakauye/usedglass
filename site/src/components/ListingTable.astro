@@ -4,6 +4,7 @@
 import { money, asOf, modelUrl, shortDate } from '../lib/data.js';
 import ScoreBadge from './ScoreBadge.astro';
 import SaveButton from './SaveButton.astro';
+import EbayAffiliateNote from './EbayAffiliateNote.astro';
 const { rows = [], showModel = true, showScoreWhy = false, hideAfter = 0 } = Astro.props;
 ---
 <table class="ltable">
@@ -13,6 +14,7 @@ const { rows = [], showModel = true, showScoreWhy = false, hideAfter = 0 } = Ast
       <tr data-s={l.deal_score ?? -1} data-p={l.price_cad} class={hideAfter && i >= hideAfter ? 'v-hide' : undefined}>
         <td class="c-item">
           <a class="l-title" href={l.url} rel="nofollow noopener" target="_blank">{l.title}</a>
+          <EbayAffiliateNote url={l.url} />
           <div class="m-only l-mid">
             <span class="l-meta">{l.dealer}{l.location && ` (${l.location})`} · {l.condition ?? 'Not graded'}{l.deal_score != null && <> <ScoreBadge score={l.deal_score} why={l.score_why} compact={true} /></>}</span>
             <span class="l-price">{money(l.price_cad)}{l.prev_price && l.prev_price > l.price_cad && <s class="muted">{money(l.prev_price)}</s>}</span>

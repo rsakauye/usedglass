@@ -1,6 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import DealCard from '../components/DealCard.astro';
+import EbayAffiliateNote from '../components/EbayAffiliateNote.astro';
+import { EBAY_AFFILIATE_LABEL } from '../lib/affiliate.js';
 import { listings, models, meta, deals, changes, u, uniqSorted, asOf } from '../lib/data.js';
 const brands = uniqSorted(listings.map((l) => l.brand));
 const mounts = uniqSorted(listings.map((l) => l.mount));
@@ -20,6 +22,7 @@ const nDealers = dealers.length;
     <div><b>{(deals.deals || []).length}</b><span class="muted"><a href={u('deals/')}>flagged deals</a></span></div>
   </div>
   <p class="muted" style="margin-top:-.4rem">Shooting film? Browse <a href={u('vintage/')}>vintage &amp; thrift finds</a>: film cameras, instant cameras and manual-focus lenses. Build a kit or wish list on <a href={u('my/')}>My kit</a>.</p>
+  {deals.deal_of_the_day && <EbayAffiliateNote page items={[deals.deal_of_the_day, ...listings]} />}
   {deals.deal_of_the_day && <div style="max-width:620px;margin-bottom:1.2rem"><DealCard d={deals.deal_of_the_day} headline /></div>}
 
   <form id="f" class="card" style="display:flex;flex-wrap:wrap;gap:.5rem;align-items:end" onsubmit="return false">
@@ -33,6 +36,7 @@ const nDealers = dealers.length;
     <label>Max $<br /><input id="max" type="number" min="0" style="width:6rem" /></label>
     <label>Sort<br /><select id="sort"><option value="new">Newest first</option><option value="pa">Price low → high</option><option value="pd">Price high → low</option><option value="t">A → Z</option></select></label>
   </form>
+  {!deals.deal_of_the_day && <EbayAffiliateNote page items={listings} />}
   <p id="count" class="muted">Loading listings…</p>
   <table id="results" class="ltable">
     <thead><tr><th>Item</th><th>Dealer</th><th>Condition</th><th class="price">Price (CAD)</th><th>As of</th></tr></thead>
@@ -41,7 +45,7 @@ const nDealers = dealers.length;
   <p style="text-align:center"><button id="more" type="button" hidden>Show more</button></p>
   <noscript><p>Search needs JavaScript. Browse <a href={u('deals/')}>deals</a>, <a href={u('new/')}>new listings</a> or <a href={u('dealers/')}>dealers</a> instead.</p></noscript>
 
-  <script is:inline define:vars={{ base: u(''), dataUrl: u('listings.json') }}>
+  <script is:inline define:vars={{ base: u(''), dataUrl: u('listings.json'), ebayLabel: EBAY_AFFILIATE_LABEL }}>
     const $ = (id) => document.getElementById(id);
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const money = (v) => '$' + Number(v).toLocaleString('en-CA', { minimumFractionDigits: v % 1 ? 2 : 0, maximumFractionDigits: 2 });
@@ -51,6 +55,9 @@ const nDealers = dealers.length;
     const scoreCls = (s) => (s >= 65 ? 'good' : s >= 45 ? '' : 'warn');
     const badge = (s) => s == null ? '' : ` <a class="pill score ${scoreCls(s)}" href="${base}about/deal-score/">Deal Score ${s} · ${scoreLabel(s)}</a>`;
     let rows = [], shown = 50;
+    // Same rule as isEbayAffiliateUrl() in lib/affiliate.js: an eBay URL with Partner Network tracking.
+    const isEbayAff = (url) => { try { const x = new URL(url); return /(^|\.)ebay\.(ca|com|co\.uk|de|fr|it|es|com\.au)$/i.test(x.hostname) && ['campid', 'mkcid', 'mkevt'].some((k) => { const v = x.searchParams.get(k); return v != null && v !== '' && v !== '0'; }); } catch { return false; } };
+    const ebayNote = (url) => isEbayAff(url) ? ' <span class="ebay-affiliate-note">' + esc(ebayLabel) + '</span>' : '';
     const params = new URLSearchParams(location.search);
     for (const k of ['q', 'cat', 'mount', 'brand', 'dealer', 'cond', 'min', 'max', 'sort']) if (params.get(k)) $(k).value = params.get(k);
     function render() {
@@ -71,7 +78,7 @@ const nDealers = dealers.length;
       out.sort(s === 'pa' ? (a, b) => a[6] - b[6] : s === 'pd' ? (a, b) => b[6] - a[6] : s === 't' ? (a, b) => a[0].localeCompare(b[0]) : (a, b) => (b[10] || '').localeCompare(a[10] || '') || a[6] - b[6]);
       $('count').textContent = out.length.toLocaleString('en-CA') + ' matching listings';
       $('results').tBodies[0].innerHTML = out.slice(0, shown).map((r) => `<tr>
-        <td class="c-item"><a class="l-title" href="${esc(r[7])}" rel="nofollow noopener" target="_blank">${esc(r[0])}</a>
+        <td class="c-item"><a class="l-title" href="${esc(r[7])}" rel="nofollow noopener" target="_blank">${esc(r[0])}</a>${ebayNote(r[7])}
           <div class="m-only l-mid"><span class="l-meta">${esc(r[1])}${r[12] ? ` (${esc(r[12])})` : ''} · ${r[4] ? esc(r[4]) : 'Not graded'}${badge(r[13])}</span><span class="l-price">${money(r[6])}${r[11] > r[6] ? `<s class="muted">${money(r[11])}</s>` : ''}</span></div>
           <div class="l-tags">${r[8] ? `<button type="button" class="ug-save" data-k="${esc(r[8])}" data-n="${esc(r[0])}" data-m="${esc(r[3])}" data-cat="${esc(r[5])}" aria-pressed="false" aria-label="Save to your wish list"><span class="ug-heart" aria-hidden="true"></span></button>` : ''}${r[3] ? `<span class="pill">${esc(r[3])}</span>` : ''}${r[8] ? `<a class="pill" href="${base}model/${esc(r[8])}/">Compare prices</a>` : ''}${r[13] != null ? `<span class="d-only">${badge(r[13])}</span>` : ''}${r[14] ? '<span class="pill warn m-only">older data</span>' : ''}<time class="m-only l-time" datetime="${esc(r[9])}" title="${esc(asOfFull(r[9]))}" data-rel>${esc(asOf(r[9]))}</time></div></td>
         <td class="d-cell">${esc(r[1])}${r[12] ? `<div class="muted">${esc(r[12])}</div>` : ''}</td>

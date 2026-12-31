@@ -1,5 +1,6 @@
 // Shared rendering for /my/ (editable) and /kit/ (read-only shared view).
 import { esc, money, scoreLabel, scoreCls, checkList, kitTotals, CAT_LABEL, isBodyCat } from './mykit-core.js';
+import { ebayNoteHtml, ebayPageNoteHtml } from './affiliate.js';
 
 export function mountOf(cat) { return (it) => it.m || (it.k && cat?.byKey.get(it.k)?.mount) || null; }
 export function nameOf(cat, it) { return (it.k && cat?.byKey.get(it.k)?.name) || it.n; }
@@ -9,11 +10,12 @@ const STATUS = { ok: ['good', 'Fits'], adapter: ['warn', 'Needs an adapter'], no
 // show: 'all' | 'owned' | 'wish' (not owned). Hidden items keep their index so edits still hit the right one.
 export const SHOW_MATCH = { all: () => true, owned: (it) => it.owned === true, wish: (it) => it.owned !== true };
 export function itemsHtml(items, cat, { base = '/', editable = false, lists = [], currentId = '', show = 'all' } = {}) {
+  const note = ebayPageNoteHtml(items.map((it) => { const m = it.k && cat && cat.byKey ? cat.byKey.get(it.k) : null; return m ? m.usedUrl : null; }), base + 'privacy/#ebay-affiliates');
   if (!items.length) return `<p class="muted mk-empty">${editable ? 'Nothing here yet. Tap the ♡ on any listing, deal or model page, or add gear below.' : 'This kit is empty.'}</p>`;
   const compat = checkList(items, mountOf(cat));
   const keep = Object.prototype.hasOwnProperty.call(SHOW_MATCH, show) ? SHOW_MATCH[show] : SHOW_MATCH.all;
   if (!items.some(keep)) return `<p class="muted mk-empty">${show === 'owned' ? 'Nothing in this list is marked Owned yet.' : 'Everything in this list is marked Owned.'}</p>`;
-  return items.map((it, idx) => {
+  return note + items.map((it, idx) => {
     if (!keep(it)) return '';
     const m = it.k ? cat?.byKey.get(it.k) : null;
     const name = nameOf(cat, it), mount = mountOf(cat)(it);
@@ -28,7 +30,7 @@ export function itemsHtml(items, cat, { base = '/', editable = false, lists = []
         ${st ? `<div class="mk-note mk-${st[0]}">${esc(c.note.charAt(0).toUpperCase() + c.note.slice(1))}${c.body ? ` (with ${esc(nameOf(cat, c.body))})` : ''}.</div>` : ''}
       </div>
       <div class="mk-price">
-        ${m && m.used != null ? `<div class="mk-used"><b>${money(m.used)}</b> <span class="muted">used at ${m.usedUrl ? `<a href="${esc(m.usedUrl)}" rel="nofollow noopener" target="_blank">${esc(m.usedDealer)}</a>` : esc(m.usedDealer)}</span></div>` : `<div class="muted">${m ? 'No used listing today' : 'Not tracked yet'}</div>`}
+        ${m && m.used != null ? `<div class="mk-used"><b>${money(m.used)}</b> <span class="muted">used at ${m.usedUrl ? `<a href="${esc(m.usedUrl)}" rel="nofollow noopener" target="_blank">${esc(m.usedDealer)}</a>${ebayNoteHtml(m.usedUrl)}` : esc(m.usedDealer)}</span></div>` : `<div class="muted">${m ? 'No used listing today' : 'Not tracked yet'}</div>`}
         ${m && m.newPrice != null ? `<div class="muted">New ${money(m.newPrice)}${m.newDealer ? ` at ${m.newUrl ? `<a href="${esc(m.newUrl)}" rel="nofollow noopener" target="_blank">${esc(m.newDealer)}</a>` : esc(m.newDealer)}` : ''}</div>` : ''}
         ${m && m.score != null ? `<a class="pill score ${scoreCls(m.score)}" href="${base}about/deal-score/" title="Best Deal Score among today's listings">Deal Score ${m.score} · ${scoreLabel(m.score)}</a>` : ''}
       </div>
