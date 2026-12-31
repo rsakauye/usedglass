@@ -1,30 +1,30 @@
 {
- "date": "2026-12-30",
- "generated_at": "2026-12-30T18:48:38+00:00",
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T06:20:19+00:00",
  "deal_of_the_day": {
   "type": "listing",
-  "id": "ebay-9f29e8990f",
-  "title": "Nikon FE 4058415 Camera with add ons Untested",
+  "id": "ebay-982f10f1df",
+  "title": "Rodenstock TV-Heligon 50mm f/0.75 Ultra Fast X-Ray Lens #6334878 UNTESTED",
   "dealer": "eBay (Canadian sellers)",
-  "url": "https://www.ebay.ca/itm/138039943456?hash=item2023d26120%3Ag%3ALiYAAeSwoAxrNIPt&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-  "price_cad": 152.82,
-  "comp_median": 342.25,
-  "comps": 18,
-  "model_key": "camera-nikon-fe",
-  "model_name": "Nikon FE",
+  "url": "https://www.ebay.ca/itm/287790104980?hash=item4301a08194%3Ag%3Ah3AAAeSw8XNrGfLH&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 299.99,
+  "comp_median": null,
+  "comps": 1,
+  "model_key": "lens-rodenstock-50mm-f0_7",
+  "model_name": "Rodenstock 50mm f/0.7",
   "condition": null,
   "reasons": [
-   "55% below the median of 18 comparable listings"
+   "price dropped 25% (was $400)"
   ],
-  "score": 73.3,
-  "is_new": true,
-  "deal_score": 100,
+  "score": 15.0,
+  "is_new": false,
+  "deal_score": 90,
   "score_why": [
-   "55% below the median of 18 comparable listings",
-   "looks like a kit or a different version, so it is only compared with similar listings"
+   "the lowest price we've recorded for this model in 90 days",
+   "no release-date or successor data for this model yet, so the score uses price history only"
   ],
-  "score_basis": "history only (bundle or version mismatch)",
-  "fetched_at": "2026-12-30T18:48:38+00:00"
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-31T06:20:19+00:00"
  },
  "deals": [
   {
@@ -33,7 +33,7 @@
    "title": "Leica Q3 from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/800387827859?_skw=Leica+Q3&hash=itemba5ad50893:g:P-MAAeSwmaVqYIll",
-   "price_cad": 80.86,
+   "price_cad": 80.98,
    "model_key": "camera-leica-q3",
    "model_name": "Leica Q3",
    "reasons": [
@@ -42,7 +42,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -50,7 +50,7 @@
    "title": "Nikon Z9 from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/800874525846?_skw=Nikon+Z9&hash=itemba77d77496:g:yCoAAeSww~1q6swq",
-   "price_cad": 72.82,
+   "price_cad": 72.93,
    "model_key": "camera-nikon-z9",
    "model_name": "Nikon Z9",
    "reasons": [
@@ -59,7 +59,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -67,7 +67,7 @@
    "title": "Canon R5 II from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/801094918108?_skw=Canon+EOS+R5+Mark+II&hash=itemba84fa5fdc:g:micAAeSwPihrM1Mn",
-   "price_cad": 76.58,
+   "price_cad": 76.7,
    "model_key": "camera-canon-r5-ii",
    "model_name": "Canon R5 II",
    "reasons": [
@@ -76,7 +76,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -84,7 +84,7 @@
    "title": "Sony A7S III from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/387903320595?_skw=Sony+A7S+III&hash=item5a50d6f213:g:U~kAAeSwB9ZqzUGW",
-   "price_cad": 41.63,
+   "price_cad": 41.66,
    "model_key": "camera-sony-a7s-iii",
    "model_name": "Sony A7S III",
    "reasons": [
@@ -93,7 +93,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -101,16 +101,16 @@
    "title": "Sony A7R V from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/236170303986?_skw=Sony+A7R+V&hash=item36fcd8d9f2:g:GAEAAOSw2Itk3B4o",
-   "price_cad": 98.5,
+   "price_cad": 98.66,
    "model_key": "camera-sony-a7r-v",
    "model_name": "Sony A7R V",
    "reasons": [
-    "estimated landed cost $98 vs $4,499 at The Camera Store (estimate: shipping, brokerage and GST included; HST provinces pay more)"
+    "estimated landed cost $99 vs $4,499 at The Camera Store (estimate: shipping, brokerage and GST included; HST provinces pay more)"
    ],
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -118,7 +118,7 @@
    "title": "Nikon Z8 from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/145498152889?_skw=Nikon+Z8&hash=item21e05d9fb9:g:xyYAAOSwxltlenyu",
-   "price_cad": 87.81,
+   "price_cad": 87.86,
    "model_key": "camera-nikon-z8",
    "model_name": "Nikon Z8",
    "reasons": [
@@ -127,7 +127,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -135,7 +135,7 @@
    "title": "Sony A7 V from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/920241660357?_skw=Sony+a7+V&hash=itemd642ad61c5:g:aIcAAeSwPWlrGzxa",
-   "price_cad": 71.87,
+   "price_cad": 71.97,
    "model_key": "camera-sony-a7-v",
    "model_name": "Sony A7 V",
    "reasons": [
@@ -144,7 +144,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -152,7 +152,7 @@
    "title": "Canon R5 from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/127620673358?_skw=Canon+EOS+R5&hash=item1db6c8ef4e:g:8bMAAOSwWZ1mC0Vr",
-   "price_cad": 70.57,
+   "price_cad": 70.67,
    "model_key": "camera-canon-r5",
    "model_name": "Canon R5",
    "reasons": [
@@ -161,7 +161,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -169,7 +169,7 @@
    "title": "Canon R6 III from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/800130777545?_skw=Canon+EOS+R6+Mark+III&hash=itemba4b82c1c9:g:3LMAAeSwy95qI7jY",
-   "price_cad": 79.83,
+   "price_cad": 79.95,
    "model_key": "camera-canon-r6-iii",
    "model_name": "Canon R6 III",
    "reasons": [
@@ -178,7 +178,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "currency_gap",
@@ -186,7 +186,7 @@
    "title": "OM System OM1 II from eBay US seller (US)",
    "dealer": "eBay US seller",
    "url": "https://www.ebay.com/itm/800219501980?_skw=OM+System+OM1+II&hash=itemba50cc959c:g:~P4AAeSw4PlqN~8a",
-   "price_cad": 86.23,
+   "price_cad": 86.36,
    "model_key": "camera-om-system-om1-ii",
    "model_name": "OM System OM1 II",
    "reasons": [
@@ -195,7 +195,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -203,7 +203,7 @@
    "title": "Canon AE-1 Silver Body Only 35mm SLR *Functional Tested Minor Issues* *Read*",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/257896348005?hash=item3c0bd1f965%3Ag%3AXBUAAeSwUmdrHgnn&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 86.45,
+   "price_cad": 86.54,
    "comp_median": 279.95,
    "comps": 67,
    "model_key": "camera-canon-ae1",
@@ -220,7 +220,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -245,7 +245,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -253,7 +253,7 @@
    "title": "Light Lens Lab 35mm f2 8-Element V.1 Black Paint Leica-M Mount Lens",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/820347312823?hash=itembf00829ab7%3Ag%3AuTEAAeSwYj1q9fI2&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 1116.78,
+   "price_cad": 1118.02,
    "comp_median": 3550.0,
    "comps": 6,
    "model_key": "lens-leica-leica-m-35mm-f2",
@@ -270,32 +270,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-9f29e8990f",
-   "title": "Nikon FE 4058415 Camera with add ons Untested",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/138039943456?hash=item2023d26120%3Ag%3ALiYAAeSwoAxrNIPt&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 152.82,
-   "comp_median": 342.25,
-   "comps": 18,
-   "model_key": "camera-nikon-fe",
-   "model_name": "Nikon FE",
-   "condition": null,
-   "reasons": [
-    "55% below the median of 18 comparable listings"
-   ],
-   "score": 73.3,
-   "is_new": true,
-   "deal_score": 100,
-   "score_why": [
-    "55% below the median of 18 comparable listings",
-    "looks like a kit or a different version, so it is only compared with similar listings"
-   ],
-   "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -320,7 +295,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -345,7 +320,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -370,7 +345,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -395,7 +370,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -420,7 +395,32 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-9f29e8990f",
+   "title": "Nikon FE 4058415 Camera with add ons Untested",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/138039943456?hash=item2023d26120%3Ag%3ALiYAAeSwoAxrNIPt&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 152.82,
+   "comp_median": 342.25,
+   "comps": 18,
+   "model_key": "camera-nikon-fe",
+   "model_name": "Nikon FE",
+   "condition": null,
+   "reasons": [
+    "55% below the median of 18 comparable listings"
+   ],
+   "score": 65.3,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "55% below the median of 18 comparable listings",
+    "looks like a kit or a different version, so it is only compared with similar listings"
+   ],
+   "score_basis": "history only (bundle or version mismatch)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -445,7 +445,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -453,7 +453,7 @@
    "title": "Canon AE-1 35mm SLR Film Camera Osawa MC 28-80mm F3.5-4.5 Macro Lens Parts Repai",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/287791698882?hash=item4301b8d3c2%3Ag%3A8sAAAeSwyIlrGkSo&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 129.68,
+   "price_cad": 129.82,
    "comp_median": 279.95,
    "comps": 67,
    "model_key": "camera-canon-ae1",
@@ -462,7 +462,7 @@
    "reasons": [
     "54% below the median of 67 comparable listings"
    ],
-   "score": 63.7,
+   "score": 63.6,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
@@ -470,7 +470,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -495,7 +495,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -520,7 +520,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -545,7 +545,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -555,22 +555,22 @@
    "url": "https://www.ebay.ca/itm/960344500882?hash=itemdf98fe2a92%3Ag%3AgJ4AAeSwkHlrLD21&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
    "price_cad": 100.0,
    "comp_median": 200.0,
-   "comps": 28,
+   "comps": 29,
    "model_key": "camera-pentax-mesuper",
    "model_name": "Pentax MESUPER",
    "condition": null,
    "reasons": [
-    "50% below the median of 28 comparable listings"
+    "50% below the median of 29 comparable listings"
    ],
    "score": 60.0,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
-    "50% below the median of 28 comparable listings",
+    "50% below the median of 29 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -595,7 +595,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -620,32 +620,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-1247942715",
-   "title": "Canon PowerShot A510 3.2MP CCD Digital Camera Silver Tested Working Y2K Retro",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/840261595993?hash=itemc3a37e7359%3Ag%3AJPAAAeSwq-JrNMYb&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 63.99,
-   "comp_median": 107.99,
-   "comps": 12,
-   "model_key": "camera-canon-powershota510",
-   "model_name": "Canon POWERSHOTA510",
-   "condition": null,
-   "reasons": [
-    "41% below the median of 12 comparable listings"
-   ],
-   "score": 58.7,
-   "is_new": true,
-   "deal_score": 100,
-   "score_why": [
-    "41% below the median of 12 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -654,24 +629,24 @@
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/880216304732?hash=itemccf0faec5c%3Ag%3AX1wAAeSw7plrJHN%7E&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
    "price_cad": 150.0,
-   "comp_median": 286.81,
-   "comps": 100,
+   "comp_median": 289.0,
+   "comps": 101,
    "model_key": "camera-canon-powershotelph",
    "model_name": "Canon POWERSHOTELPH",
    "condition": null,
    "reasons": [
-    "48% below the median of 100 comparable listings"
+    "48% below the median of 101 comparable listings"
    ],
-   "score": 57.7,
+   "score": 58.1,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
-    "48% below the median of 100 comparable listings",
+    "48% below the median of 101 comparable listings",
     "28% of the new price ($529); used ones this age typically sell around 75%",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -696,33 +671,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-fa924f436a",
-   "title": "Nikon FE 3696599 Chrome 35mm SLR Film Camera w/ Lens Untested Made In Japan",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/237225651494?hash=item373bc02d26%3Ag%3AY2YAAeSwv%7EFq6io1&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 212.5,
-   "comp_median": 342.25,
-   "comps": 18,
-   "model_key": "camera-nikon-fe",
-   "model_name": "Nikon FE",
-   "condition": null,
-   "reasons": [
-    "38% below the median of 18 comparable listings",
-    "price dropped 15% (was $250)"
-   ],
-   "score": 56.9,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "38% below the median of 18 comparable listings",
-    "looks like a kit or a different version, so it is only compared with similar listings"
-   ],
-   "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -747,32 +696,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-b0a8f932bd",
-   "title": "Tamron SP A005 70-300mm f/4.0-5.6 Di VC USD Lens For Nikon",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/336963343767?hash=item4e74949597%3Ag%3AhTgAAeSw7HVrMBFz&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 140.0,
-   "comp_median": 300.0,
-   "comps": 3,
-   "model_key": "lens-tamron-nikon-f-70-300mm-f4-5_6-stab",
-   "model_name": "Tamron 70-300mm f/4-5.6 STAB (Nikon F)",
-   "condition": null,
-   "reasons": [
-    "53% below the median of 3 comparable listings"
-   ],
-   "score": 56.3,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "53% below the median of 3 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -797,7 +721,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -822,7 +746,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -847,32 +771,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-e82370778b",
-   "title": "Camera Lens Nikon AF Nikkor 70-210mm 1:4-5.6 Blacks Coated 62mm Made Japan Zoom",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/168956901246?hash=item27569db77e%3Ag%3AsU8AAOSwGiJlzVY7&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 64.83,
-   "comp_median": 109.95,
-   "comps": 5,
-   "model_key": "lens-nikon-nikon-f-70-210mm-f4-5_6",
-   "model_name": "Nikon 70-210mm f/4-5.6 (Nikon F)",
-   "condition": null,
-   "reasons": [
-    "41% below the median of 5 comparable listings"
-   ],
-   "score": 54.0,
-   "is_new": true,
-   "deal_score": 100,
-   "score_why": [
-    "41% below the median of 5 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -880,7 +779,7 @@
    "title": "Canon AE-1 35mm Film SLR Camera w/ 50mm F1.8 Lens - TESTED - WORKING",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/940159565795?hash=itemdae5e07fe3%3Ag%3A6U8AAeSwRkVrGxbi&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 158.44,
+   "price_cad": 158.61,
    "comp_median": 279.95,
    "comps": 67,
    "model_key": "camera-canon-ae1",
@@ -889,7 +788,7 @@
    "reasons": [
     "43% below the median of 67 comparable listings"
    ],
-   "score": 53.4,
+   "score": 53.3,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
@@ -897,7 +796,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -922,7 +821,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -947,7 +846,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -957,22 +856,22 @@
    "url": "https://www.ebay.ca/itm/327482459509?hash=item4c3f79c575%3Ag%3AFBgAAeSwkddrC1o4&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
    "price_cad": 116.99,
    "comp_median": 200.0,
-   "comps": 28,
+   "comps": 29,
    "model_key": "camera-pentax-mesuper",
    "model_name": "Pentax MESUPER",
    "condition": "Good",
    "reasons": [
-    "42% below the median of 28 comparable listings"
+    "42% below the median of 29 comparable listings"
    ],
    "score": 51.5,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
-    "42% below the median of 28 comparable listings",
+    "42% below the median of 29 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -981,7 +880,7 @@
    "dealer": "Downtown Camera",
    "url": "https://downtowncamera.com/used-equipment",
    "price_cad": 595.0,
-   "comp_median": 1075.75,
+   "comp_median": 1076.31,
    "comps": 6,
    "model_key": "lens-leica-leica-m-90mm-f2_8",
    "model_name": "Leica 90mm f/2.8 (Leica M)",
@@ -997,7 +896,32 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-1247942715",
+   "title": "Canon PowerShot A510 3.2MP CCD Digital Camera Silver Tested Working Y2K Retro",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/840261595993?hash=itemc3a37e7359%3Ag%3AJPAAAeSwq-JrNMYb&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 63.99,
+   "comp_median": 107.99,
+   "comps": 12,
+   "model_key": "camera-canon-powershota510",
+   "model_name": "Canon POWERSHOTA510",
+   "condition": null,
+   "reasons": [
+    "41% below the median of 12 comparable listings"
+   ],
+   "score": 50.7,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "41% below the median of 12 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1022,7 +946,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1047,59 +971,32 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
-   "id": "ebay-cc8d698f04",
-   "title": "Canon PowerShot ELPH 135 Digital Camera – 16MP – 8x Optical Zoom",
+   "id": "ebay-fa924f436a",
+   "title": "Nikon FE 3696599 Chrome 35mm SLR Film Camera w/ Lens Untested Made In Japan",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/880246387533?hash=itemccf2c5f34d%3Ag%3AcGUAAeSwpClrNBDu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 199.99,
-   "comp_median": 286.81,
-   "comps": 100,
-   "model_key": "camera-canon-powershotelph",
-   "model_name": "Canon POWERSHOTELPH",
+   "url": "https://www.ebay.ca/itm/237225651494?hash=item373bc02d26%3Ag%3AY2YAAeSwv%7EFq6io1&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 212.5,
+   "comp_median": 342.25,
+   "comps": 18,
+   "model_key": "camera-nikon-fe",
+   "model_name": "Nikon FE",
    "condition": null,
    "reasons": [
-    "30% below the median of 100 comparable listings"
+    "38% below the median of 18 comparable listings"
    ],
-   "score": 48.3,
-   "is_new": true,
+   "score": 47.9,
+   "is_new": false,
    "deal_score": 100,
    "score_why": [
-    "30% below the median of 100 comparable listings",
-    "38% of the new price ($529); used ones this age typically sell around 75%",
-    "no release-date or successor data for this model yet, so the score uses price history only"
+    "38% below the median of 18 comparable listings",
+    "looks like a kit or a different version, so it is only compared with similar listings"
    ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "beauphoto-237ad03ced",
-   "title": "Used Leica Summilux 50mm f1.4",
-   "dealer": "Beau Photo",
-   "url": "https://www.beauphoto.com/product/used-leica-summilux-50mm-f1-4/",
-   "price_cad": 3000.0,
-   "comp_median": 4199.0,
-   "comps": 10,
-   "model_key": "lens-leica-leica-m-50mm-f1_4",
-   "model_name": "Leica 50mm f/1.4 (Leica M)",
-   "condition": "Good",
-   "reasons": [
-    "29% below the median of 10 comparable listings"
-   ],
-   "score": 46.6,
-   "is_new": true,
-   "deal_score": 100,
-   "score_why": [
-    "29% below the median of 10 comparable listings",
-    "46% of the new price ($6,485); used ones this age typically sell around 75%",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "score_basis": "history only (bundle or version mismatch)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1124,7 +1021,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1149,7 +1046,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1174,7 +1071,32 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-e82370778b",
+   "title": "Camera Lens Nikon AF Nikkor 70-210mm 1:4-5.6 Blacks Coated 62mm Made Japan Zoom",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/168956901246?hash=item27569db77e%3Ag%3AsU8AAOSwGiJlzVY7&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 64.9,
+   "comp_median": 109.95,
+   "comps": 5,
+   "model_key": "lens-nikon-nikon-f-70-210mm-f4-5_6",
+   "model_name": "Nikon 70-210mm f/4-5.6 (Nikon F)",
+   "condition": null,
+   "reasons": [
+    "41% below the median of 5 comparable listings"
+   ],
+   "score": 46.0,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "41% below the median of 5 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1199,7 +1121,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1224,7 +1146,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1250,7 +1172,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1275,7 +1197,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1300,7 +1222,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1325,7 +1247,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1350,32 +1272,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-9ea09cbd06",
-   "title": "Nikon D7000 16.2MP Digital SLR Camera - Black -Shutter Count 13,063.",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/287824054526?hash=item4303a688fe%3Ag%3A0-UAAeSwL8prNFbC&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 220.0,
-   "comp_median": 297.07,
-   "comps": 16,
-   "model_key": "camera-nikon-d7000",
-   "model_name": "Nikon D7000",
-   "condition": null,
-   "reasons": [
-    "26% below the median of 16 comparable listings"
-   ],
-   "score": 43.9,
-   "is_new": true,
-   "deal_score": 100,
-   "score_why": [
-    "26% below the median of 16 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1400,7 +1297,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1425,7 +1322,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1450,7 +1347,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1476,7 +1373,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1501,7 +1398,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1526,7 +1423,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1551,7 +1448,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1576,7 +1473,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1601,7 +1498,58 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-acdb199b94",
+   "title": "Asahi Pentax Spotmatic SP with Super-Takumar 55 mm 1:1.8/55 Lens & Light Meter",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/287780069443?hash=item4301076043%3Ag%3AbZMAAeSwSndrEytq&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 99.99,
+   "comp_median": 145.0,
+   "comps": 35,
+   "model_key": "camera-pentax-spotmatic",
+   "model_name": "Pentax SPOTMATIC",
+   "condition": null,
+   "reasons": [
+    "31% below the median of 35 comparable listings"
+   ],
+   "score": 41.0,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "31% below the median of 35 comparable listings",
+    "looks like a kit or a different version, so it is only compared with similar listings"
+   ],
+   "score_basis": "history only (bundle or version mismatch)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-cc8d698f04",
+   "title": "Canon PowerShot ELPH 135 Digital Camera – 16MP – 8x Optical Zoom",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/880246387533?hash=itemccf2c5f34d%3Ag%3AcGUAAeSwpClrNBDu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 199.99,
+   "comp_median": 289.0,
+   "comps": 101,
+   "model_key": "camera-canon-powershotelph",
+   "model_name": "Canon POWERSHOTELPH",
+   "condition": null,
+   "reasons": [
+    "31% below the median of 101 comparable listings"
+   ],
+   "score": 40.8,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "31% below the median of 101 comparable listings",
+    "38% of the new price ($529); used ones this age typically sell around 75%",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1626,7 +1574,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1651,7 +1599,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1677,32 +1625,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-acdb199b94",
-   "title": "Asahi Pentax Spotmatic SP with Super-Takumar 55 mm 1:1.8/55 Lens & Light Meter",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/287780069443?hash=item4301076043%3Ag%3AbZMAAeSwSndrEytq&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 99.99,
-   "comp_median": 142.5,
-   "comps": 34,
-   "model_key": "camera-pentax-spotmatic",
-   "model_name": "Pentax SPOTMATIC",
-   "condition": null,
-   "reasons": [
-    "30% below the median of 34 comparable listings"
-   ],
-   "score": 39.8,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "30% below the median of 34 comparable listings",
-    "looks like a kit or a different version, so it is only compared with similar listings"
-   ],
-   "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1727,7 +1650,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1752,7 +1675,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1777,7 +1700,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1802,7 +1725,33 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "beauphoto-237ad03ced",
+   "title": "Used Leica Summilux 50mm f1.4",
+   "dealer": "Beau Photo",
+   "url": "https://www.beauphoto.com/product/used-leica-summilux-50mm-f1-4/",
+   "price_cad": 3000.0,
+   "comp_median": 4199.0,
+   "comps": 10,
+   "model_key": "lens-leica-leica-m-50mm-f1_4",
+   "model_name": "Leica 50mm f/1.4 (Leica M)",
+   "condition": "Good",
+   "reasons": [
+    "29% below the median of 10 comparable listings"
+   ],
+   "score": 38.6,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "29% below the median of 10 comparable listings",
+    "46% of the new price ($6,485); used ones this age typically sell around 75%",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1827,7 +1776,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1852,7 +1801,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1877,7 +1826,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1902,7 +1851,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1927,7 +1876,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1952,7 +1901,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -1977,7 +1926,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2002,7 +1951,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2027,32 +1976,32 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
-   "id": "beauphoto-2240020f72",
-   "title": "Used Nikon D750 w/ Nikkor 50mm AF-S f1.8",
-   "dealer": "Beau Photo",
-   "url": "https://www.beauphoto.com/product/used-nikon-d750-w-nikkor-50mm-af-s-f1-8/",
-   "price_cad": 500.0,
-   "comp_median": 675.0,
-   "comps": 17,
-   "model_key": "camera-nikon-d750",
-   "model_name": "Nikon D750",
-   "condition": "Good",
+   "id": "ebay-9ea09cbd06",
+   "title": "Nikon D7000 16.2MP Digital SLR Camera - Black -Shutter Count 13,063.",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/287824054526?hash=item4303a688fe%3Ag%3A0-UAAeSwL8prNFbC&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 220.0,
+   "comp_median": 297.07,
+   "comps": 16,
+   "model_key": "camera-nikon-d7000",
+   "model_name": "Nikon D7000",
+   "condition": null,
    "reasons": [
-    "26% below the median of 17 comparable listings"
+    "26% below the median of 16 comparable listings"
    ],
    "score": 35.9,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
-    "26% below the median of 17 comparable listings",
-    "looks like a kit or a different version, so it is only compared with similar listings"
+    "26% below the median of 16 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
    ],
-   "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2078,7 +2027,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2103,7 +2052,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2128,7 +2077,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2137,7 +2086,7 @@
    "dealer": "The Camera Store",
    "url": "https://thecamerastore.com/products/leica-summicron-m-35mm-f2-asph-used",
    "price_cad": 2150.0,
-   "comp_median": 3033.39,
+   "comp_median": 3034.01,
    "comps": 6,
    "model_key": "lens-leica-leica-m-35mm-f2",
    "model_name": "Leica 35mm f/2 (Leica M)",
@@ -2154,7 +2103,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2179,7 +2128,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2204,7 +2153,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2229,7 +2178,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2254,7 +2203,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2279,7 +2228,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2304,7 +2253,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2329,7 +2278,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2337,7 +2286,7 @@
    "title": "LEICA LEITZ M6 PANDA 10414 SILVER CHROME +BLACK RANGEFINDER CAMERA BODY RARE!",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/267842714611?hash=item3e5cab7bf3%3Ag%3Au8kAAeSwRy1qzprY&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 4171.7,
+   "price_cad": 4176.33,
    "comp_median": 5995.0,
    "comps": 3,
    "model_key": "camera-leica-m6",
@@ -2346,7 +2295,7 @@
    "reasons": [
     "30% below the median of 3 comparable listings"
    ],
-   "score": 33.4,
+   "score": 33.3,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
@@ -2354,7 +2303,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2362,7 +2311,7 @@
    "title": "Nikon AF Nikkor 70-210mm f/4-5.6 Zoom Lens - Nikon F Mount",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/407421016263?hash=item5edc2f58c7%3Ag%3AYCsAAeSwGHlrGNJd&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 79.26,
+   "price_cad": 79.34,
    "comp_median": 109.95,
    "comps": 5,
    "model_key": "lens-nikon-nikon-f-70-210mm-f4-5_6",
@@ -2371,7 +2320,7 @@
    "reasons": [
     "28% below the median of 5 comparable listings"
    ],
-   "score": 32.9,
+   "score": 32.8,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
@@ -2379,7 +2328,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2404,7 +2353,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2430,7 +2379,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   },
   {
    "type": "listing",
@@ -2455,7 +2404,57 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2026-12-30T18:48:38+00:00"
+   "fetched_at": "2026-12-31T06:20:19+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-b93825d636",
+   "title": "Sony 75-300mm f/4.5-5.6 SAL75300 Telephoto Zoom Lens A-Mount Autofocus Tested",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/880157918423?hash=itemcced8004d7%3Ag%3AfzkAAeSwJQlrCgZi&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 70.0,
+   "comp_median": 95.0,
+   "comps": 5,
+   "model_key": "lens-sony-sony-a-75-300mm-f4_5-5_6",
+   "model_name": "Sony 75-300mm f/4.5-5.6 (Sony A)",
+   "condition": null,
+   "reasons": [
+    "26% below the median of 5 comparable listings"
+   ],
+   "score": 31.3,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "26% below the median of 5 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-36f7dced85",
+   "title": "Olympus OM-1 MD SLR Film Camera W F.Zuiko Auto-s 50mm F1.8 Lens Tested Working",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/820486818271?hash=itembf08d349df%3Ag%3ARcUAAeSwZehrIfK0&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 247.0,
+   "comp_median": 329.25,
+   "comps": 6,
+   "model_key": "camera-olympus-om1",
+   "model_name": "Olympus OM1",
+   "condition": null,
+   "reasons": [
+    "25% below the median of 6 comparable listings"
+   ],
+   "score": 31.0,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "25% below the median of 6 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2026-12-31T06:20:19+00:00"
   }
  ],
  "rules": {

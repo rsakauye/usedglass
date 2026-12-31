@@ -1808,5 +1808,31 @@
   "score_basis": "history only (bundle or version mismatch)",
   "fetched_at": "2026-12-30T18:48:38+00:00",
   "date": "2026-12-30"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-982f10f1df",
+  "title": "Rodenstock TV-Heligon 50mm f/0.75 Ultra Fast X-Ray Lens #6334878 UNTESTED",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/287790104980?hash=item4301a08194%3Ag%3Ah3AAAeSw8XNrGfLH&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 299.99,
+  "comp_median": null,
+  "comps": 1,
+  "model_key": "lens-rodenstock-50mm-f0_7",
+  "model_name": "Rodenstock 50mm f/0.7",
+  "condition": null,
+  "reasons": [
+   "price dropped 25% (was $400)"
+  ],
+  "score": 15.0,
+  "is_new": false,
+  "deal_score": 90,
+  "score_why": [
+   "the lowest price we've recorded for this model in 90 days",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2026-12-31T06:20:19+00:00",
+  "date": "2026-12-31"
  }
 ]
