@@ -1,7 +1,7 @@
 {
  "week_start": "2026-12-24",
  "week_end": "2026-12-31",
- "generated_at": "2026-12-31T06:20:19+00:00",
+ "generated_at": "2026-12-31T15:27:37+00:00",
  "count": 25,
  "items": [
   {
@@ -365,19 +365,19 @@
    "model_path": null
   },
   {
-   "id": "ebay-350f8eb192",
-   "title": "Pentax PZ-10 35mm SLR Film Camera + Takumar-A 28-80mm Zoom & Camera Film,Working",
+   "id": "ebay-df3522b7bd",
+   "title": "SMC Takumar 1:1.8/55mm Lens M42 Mount Used condition works well",
    "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/960285072339?hash=itemdf95735bd3%3Ag%3AEzsAAeSwgHtrFyH2&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 79.99,
-   "new_price": 60,
+   "url": "https://www.ebay.ca/itm/860113536030?hash=itemc842c3041e%3Ag%3AwjQAAeSwhENq64VW&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-pentax-pentax-k-55mm-f1_8",
+   "model_name": "Pentax 55mm f/1.8 (Pentax K)",
+   "category": "lens",
+   "old_price": 100,
+   "new_price": 75,
    "pct": 0.25,
-   "saved_cad": 19.99,
-   "drop_date": "2026-12-28",
-   "model_path": null
+   "saved_cad": 25,
+   "drop_date": "2026-12-27",
+   "model_path": "/model/lens-pentax-pentax-k-55mm-f1_8/"
   }
  ]
 }
