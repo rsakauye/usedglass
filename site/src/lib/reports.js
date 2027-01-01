@@ -1,97 +1,222 @@
-// Monthly used-price reports, computed at build time from our own daily snapshots (data/history/*.json),
-// listing state (data/state.json: listing -> model) and today's listings. Nothing is estimated or invented:
-// every number is a price a Canadian dealer showed on a day our daily scrape ran.
-// The current month refreshes with each daily build; past months keep their numbers while the history exists.
+// Monthly used-price reports, computed at build time from the permanent daily per-model
+// history (data/model-history.json). That file is never pruned. When it is not on disk yet,
+// the generated seed at data-seed/model-history-backfill.json fills the same role.
+// Pruned listing state and short-lived daily snapshots are not used: state drops listings
+// unseen for 120 days, and snapshot rows then lose their model key. Nothing is estimated
+// or invented: every number is a summary of prices Canadian dealers showed on a day our
+// daily scrape ran.
+// The current month refreshes with each daily build; past months keep their numbers.
 import fs from 'node:fs';
 import path from 'node:path';
 import { modelByKey, listings, meta, PAUSED_DEALER_IDS } from './data.js';
 
 const DATA_DIR = process.env.DATA_DIR || path.resolve(process.cwd(), '..', 'data');
-const HIST = path.join(DATA_DIR, 'history');
+const SEED_DIR = process.env.SEED_DIR || path.resolve(DATA_DIR, '..', 'data-seed');
 const readJson = (f, fb) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return fb; } };
 
 // Which reports to publish each month. Add a line to add a report.
 export const REPORT_TOPICS = [
   { brand: 'Fujifilm', category: 'camera', slug: 'used-fujifilm-camera-prices', title: 'Used Fujifilm camera prices in Canada', noun: 'Fujifilm camera bodies' },
 ];
-// Obvious accessories that the model matcher can mistake for a body (e.g. "BLC-XT10" is a leather case).
-// Kept narrow on purpose: bodies are often sold 'with battery' or 'with grip'. The outlier rule below catches the rest.
-const ACCESSORY = /(\bblc-|\bhalf[- ]case\b|\bleather case\b|\bcamera case\b|\bscreen protector\b|\bl-?bracket\b)/i;
-const median = (a) => { if (!a.length) return null; const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const ROW_FIELDS = ['median', 'min', 'max', 'p25', 'p75', 'listing_count', 'dealer_count'];
 const round = (v) => (v == null ? null : Math.round(v * 100) / 100);
 const monthLabel = (ym) => new Date(ym + '-15T12:00:00Z').toLocaleDateString('en-CA', { month: 'long', year: 'numeric', timeZone: 'UTC' });
 const dayLabel = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-CA', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+
+const dealerIdFromListingId = (id) => String(id || '').split('-')[0];
+const pausedNames = new Set(
+  Object.entries(meta.dealer_info || {})
+    .filter(([id, info]) => PAUSED_DEALER_IDS.has(id) || info?.paused)
+    .map(([, info]) => info?.name)
+    .filter(Boolean),
+);
+
+function isPausedDealer(dealerId, dealerName) {
+  return PAUSED_DEALER_IDS.has(dealerId) || !!meta.dealer_info?.[dealerId]?.paused || pausedNames.has(dealerName);
+}
+
+function dealerName(dealerId) {
+  return meta.dealer_info?.[dealerId]?.name || dealerId;
+}
+
+function unpackRow(row) {
+  if (Array.isArray(row) && row.length >= ROW_FIELDS.length) {
+    const out = {};
+    ROW_FIELDS.forEach((k, i) => { out[k] = row[i]; });
+    return out;
+  }
+  if (row && typeof row === 'object') return row;
+  return null;
+}
+
+function usableRow(row) {
+  const stats = unpackRow(row);
+  if (!stats) return null;
+  const median = Number(stats.median);
+  const min = Number(stats.min);
+  const max = Number(stats.max);
+  const listingCount = Number(stats.listing_count);
+  if (!(median > 0) || !(min > 0) || !(max > 0) || !(listingCount > 0)) return null;
+  return { median, min, max, listing_count: listingCount, dealer_count: Number(stats.dealer_count) || 0 };
+}
+
+function daysFromBlob(blob) {
+  const days = blob && typeof blob === 'object' ? blob.days : null;
+  if (!days || typeof days !== 'object') return {};
+  const out = {};
+  for (const [date, models] of Object.entries(days)) {
+    if (!ISO_DAY.test(date) || !models || typeof models !== 'object') continue;
+    out[date] = models;
+  }
+  return out;
+}
+
+// Seed first, then live permanent history. A date already in the live file wins, matching
+// the daily merge. Missing files are treated as empty so a first build still publishes reports.
+function loadHistoryDays() {
+  const seed = daysFromBlob(readJson(path.join(SEED_DIR, 'model-history-backfill.json'), null));
+  const live = daysFromBlob(readJson(path.join(DATA_DIR, 'model-history.json'), null));
+  return { ...seed, ...live };
+}
+
+function loadListingMap() {
+  const live = readJson(path.join(DATA_DIR, 'listing-model-map.json'), null);
+  const seed = readJson(path.join(SEED_DIR, 'listing-model-map.json'), null);
+  const listingsMap = {
+    ...((seed && seed.listings) || {}),
+    ...((live && live.listings) || {}),
+  };
+  return listingsMap && typeof listingsMap === 'object' ? listingsMap : {};
+}
 
 let cache = null;
 function load() {
   if (cache) return cache;
-  let files = [];
-  try { files = fs.readdirSync(HIST).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).sort(); } catch {}
-  const days = files.map((f) => ({ date: f.slice(0, 10), prices: (readJson(path.join(HIST, f), {}).prices) || {} }));
-  const state = readJson(path.join(DATA_DIR, 'state.json'), {});
+  const days = loadHistoryDays();
+  const listingMap = loadListingMap();
   const byId = Object.fromEntries(listings.map((l) => [l.id, l]));
-  cache = { days, state, byId };
+  const catalog = readJson(path.join(DATA_DIR, 'models.json'), {});
+  const seenRoot = readJson(path.join(DATA_DIR, 'model-seen.json'), {});
+  const seen = seenRoot && typeof seenRoot.models === 'object' && seenRoot.models ? seenRoot.models : {};
+  cache = { days, listingMap, byId, catalog, seen };
   return cache;
 }
 
+function modelName(key, prefix, topic) {
+  const { catalog, seen } = load();
+  const live = listings.find((l) => l.model_key === key && l.model_name);
+  if (modelByKey[key]?.name) return modelByKey[key].name;
+  if (catalog[key]?.name) return catalog[key].name;
+  if (seen[key]?.name) return seen[key].name;
+  if (live?.model_name) return live.model_name;
+  const pretty = key.slice(prefix.length).split('-').filter(Boolean).map((part) => part.toUpperCase()).join(' ');
+  return pretty ? `${topic.brand} ${pretty}` : key;
+}
+
+function dealersForModels(keys) {
+  const { listingMap, byId } = load();
+  const wanted = new Set(keys);
+  const names = new Set();
+  const add = (dealerId, name) => {
+    if (!dealerId || isPausedDealer(dealerId, name)) return;
+    names.add(name || dealerName(dealerId));
+  };
+  for (const listing of listings) {
+    if (wanted.has(listing.model_key)) add(listing.dealer_id || dealerIdFromListingId(listing.id), listing.dealer);
+  }
+  for (const [id, mk] of Object.entries(listingMap)) {
+    if (!wanted.has(mk)) continue;
+    const dealerId = dealerIdFromListingId(id);
+    add(dealerId, byId[id]?.dealer || dealerName(dealerId));
+  }
+  return names;
+}
+
+function dealerForModel(key) {
+  const { listingMap, byId } = load();
+  for (const listing of listings) {
+    if (listing.model_key !== key) continue;
+    const dealerId = listing.dealer_id || dealerIdFromListingId(listing.id);
+    if (!isPausedDealer(dealerId, listing.dealer)) return listing.dealer || dealerName(dealerId);
+  }
+  for (const [id, mk] of Object.entries(listingMap)) {
+    if (mk !== key) continue;
+    const dealerId = dealerIdFromListingId(id);
+    const name = byId[id]?.dealer || dealerName(dealerId);
+    if (!isPausedDealer(dealerId, name)) return name;
+  }
+  return null;
+}
+
+function urlForModel(key) {
+  const hit = listings.find((l) => l.model_key === key && !isPausedDealer(l.dealer_id || dealerIdFromListingId(l.id), l.dealer));
+  return hit?.url || null;
+}
+
 function build(ym, topic) {
-  const { days, state, byId } = load();
-  const inMonth = days.filter((d) => d.date.startsWith(ym));
+  const { days } = load();
+  const inMonth = Object.keys(days).filter((d) => d.startsWith(ym)).sort();
   if (!inMonth.length) return null;
   const prefix = `${topic.category}-${topic.brand.toLowerCase()}-`;
-  const seen = new Map(); // listing id -> {key, prices: [[date, price]]}
-  for (const d of inMonth) {
-    for (const [id, price] of Object.entries(d.prices)) {
-      if (PAUSED_DEALER_IDS.has(String(id).split('-')[0])) continue;
-      const key = state[id]?.mk || byId[id]?.model_key;
-      if (!key || !key.startsWith(prefix) || !(price > 0)) continue;
-      const title = byId[id]?.title || '';
-      if (title && ACCESSORY.test(title)) continue;
-      // Camera reports: skip lenses the matcher filed under a body name (e.g. "XF 18mm f/1.4"), unless it's a kit ("with" / "w/" / "kit").
-      if (topic.category === 'camera' && title && /\bXF\s?\d|\d{2,3}\s?mm\b/i.test(title) && !/\b(with|w\/|kit|body)\b/i.test(title)) continue;
+  const lastDay = inMonth.at(-1);
+  const byModel = new Map(); // key -> [{date, stats}]
+  for (const date of inMonth) {
+    const models = days[date] || {};
+    for (const [key, raw] of Object.entries(models)) {
+      if (!key.startsWith(prefix)) continue;
+      const stats = usableRow(raw);
+      if (!stats) continue;
       // Under $150 is never a used body from these brands at a dealer; it's an accessory or a typo.
-      if (topic.category === 'camera' && price < 150) continue;
-      if (!seen.has(id)) seen.set(id, { id, key, prices: [] });
-      seen.get(id).prices.push([d.date, price]);
+      if (topic.category === 'camera' && stats.median < 150) continue;
+      if (!byModel.has(key)) byModel.set(key, []);
+      byModel.get(key).push({ date, stats });
     }
   }
-  // Group by model, then drop price outliers (< 30% of the model's median), which are almost always accessories.
-  const byModel = new Map();
-  for (const l of seen.values()) { if (!byModel.has(l.key)) byModel.set(l.key, []); byModel.get(l.key).push(l); }
-  const lastDay = inMonth.at(-1).date;
   const rows = [];
   const drops = [];
-  const dealersUsed = new Set();
-  let excluded = 0;
-  for (const [key, ls] of byModel) {
-    const med0 = median(ls.map((l) => l.prices.at(-1)[1]));
-    const keep = ls.length >= 2 ? ls.filter((l) => l.prices.at(-1)[1] >= 0.3 * med0) : ls;
-    excluded += ls.length - keep.length;
-    if (!keep.length) continue;
-    const last = keep.map((l) => l.prices.at(-1)[1]);
-    const all = keep.flatMap((l) => l.prices.map((p) => p[1]));
+  for (const [key, series] of byModel) {
+    series.sort((a, b) => a.date.localeCompare(b.date));
+    const last = series.at(-1);
+    const first = series[0];
     const m = modelByKey[key];
-    const name = m?.name || byId[keep[0].id]?.model_name || key.slice(prefix.length).replace(/-/g, ' ');
-    for (const l of keep) {
-      const dealerId = l.id.split('-')[0];
-      if (PAUSED_DEALER_IDS.has(dealerId) || meta.dealer_info?.[dealerId]?.paused) continue;
-      const dealer = byId[l.id]?.dealer || meta.dealer_info?.[dealerId]?.name || dealerId;
-      dealersUsed.add(dealer);
-      const first = l.prices[0][1], now = l.prices.at(-1)[1];
-      if (now < first) drops.push({ key, name, hasPage: !!m, dealer, from: first, to: now, pct: (now - first) / first, onSale: l.prices.at(-1)[0] === lastDay, url: byId[l.id]?.url || null });
+    const name = modelName(key, prefix, topic);
+    const listingsCount = Math.max(...series.map((d) => d.stats.listing_count));
+    const onSaleNow = last.date === lastDay ? last.stats.listing_count : 0;
+    const low = Math.min(...series.map((d) => d.stats.min));
+    const high = Math.max(...series.map((d) => d.stats.max));
+    rows.push({
+      key, name, hasPage: !!m, listings: listingsCount, onSaleNow,
+      median: round(last.stats.median), low: round(low), high: round(high),
+    });
+    if (last.stats.median < first.stats.median) {
+      const dealer = dealerForModel(key);
+      if (dealer && !pausedNames.has(dealer)) {
+        drops.push({
+          key, name, hasPage: !!m, dealer,
+          from: first.stats.median, to: last.stats.median,
+          pct: (last.stats.median - first.stats.median) / first.stats.median,
+          onSale: last.date === lastDay, url: urlForModel(key),
+        });
+      }
     }
-    rows.push({ key, name, hasPage: !!m, listings: keep.length, onSaleNow: keep.filter((l) => l.prices.at(-1)[0] === lastDay).length,
-      median: round(median(last)), low: round(Math.min(...all)), high: round(Math.max(...all)) });
   }
   rows.sort((a, b) => b.listings - a.listings || (b.median || 0) - (a.median || 0) || a.name.localeCompare(b.name));
   drops.sort((a, b) => a.pct - b.pct);
+  const dealerNames = [...dealersForModels(rows.map((r) => r.key))].sort();
   return {
     slug: `${ym}-${topic.slug}`, ym, month: monthLabel(ym), topic,
     title: `${topic.title}, ${monthLabel(ym)}`,
-    from: inMonth[0].date, to: lastDay, fromLabel: dayLabel(inMonth[0].date), toLabel: dayLabel(lastDay), daysCount: inMonth.length,
-    complete: ym < (meta.date || lastDay).slice(0, 7),
-    totals: { listings: [...seen.values()].length - excluded, models: rows.length, dealers: dealersUsed.size, onSaleNow: rows.reduce((s, r) => s + r.onSaleNow, 0), excluded },
-    dealers: [...dealersUsed].sort(), rows, drops: drops.slice(0, 10),
+    from: inMonth[0], to: lastDay, fromLabel: dayLabel(inMonth[0]), toLabel: dayLabel(lastDay), daysCount: inMonth.length,
+    complete: ym < (Object.keys(days).sort().at(-1) || lastDay).slice(0, 7),
+    totals: {
+      listings: rows.reduce((s, r) => s + r.listings, 0),
+      models: rows.length,
+      dealers: dealerNames.length,
+      onSaleNow: rows.reduce((s, r) => s + r.onSaleNow, 0),
+      excluded: 0,
+    },
+    dealers: dealerNames, rows, drops: drops.slice(0, 10),
   };
 }
 
@@ -99,7 +224,7 @@ let all = null;
 export function getReports() {
   if (all) return all;
   const { days } = load();
-  const months = [...new Set(days.map((d) => d.date.slice(0, 7)))].sort().reverse();
+  const months = [...new Set(Object.keys(days).map((d) => d.slice(0, 7)))].sort().reverse();
   all = months.flatMap((ym) => REPORT_TOPICS.map((t) => build(ym, t))).filter((r) => r && r.rows.length);
   return all;
 }

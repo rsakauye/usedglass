@@ -116,7 +116,8 @@ export const currency = read('currency.json', { gaps: [], rate_moved: { items: [
 export const modelMeta = read('model-meta.json', { models: {} }).models || {};
 export const byId = Object.fromEntries(listings.map((l) => [l.id, l]));
 
-export const BASE = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : import.meta.env.BASE_URL + '/';
+const BASE_URL = (import.meta.env && import.meta.env.BASE_URL) || '/';
+export const BASE = BASE_URL.endsWith('/') ? BASE_URL : BASE_URL + '/';
 export const u = (p = '') => BASE + String(p).replace(/^\//, '');
 
 export const money = (v) =>
