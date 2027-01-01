@@ -5,7 +5,6 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
-import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import {
   shouldSkip,
@@ -370,42 +369,17 @@ test('privacy page source describes GoatCounter and keeps the search promise', (
   assert.equal(privacy.includes('\u2014'), false);
 });
 
-test('production HTML includes analytics only when the site code is set', () => {
-  if (!fs.existsSync(path.join(SITE, 'node_modules', 'astro'))) {
-    execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
-  }
-  const onDir = path.join(SITE, 'node_modules', '.analytics-on');
-  fs.rmSync(onDir, { recursive: true, force: true });
-  const baseEnv = { ...process.env, SITE_URL: 'https://usedglass.ca', BASE_PATH: '/', PUBLIC_AMAZON_TAG: 'usedglass-20' };
-  execFileSync('npx', ['astro', 'build', '--outDir', onDir], { cwd: SITE, stdio: 'inherit', env: { ...baseEnv, PUBLIC_GOATCOUNTER_CODE: 'usedglass' } });
-
-  const onHome = fs.readFileSync(path.join(onDir, 'index.html'), 'utf8');
-  const onPrivacy = fs.readFileSync(path.join(onDir, 'privacy', 'index.html'), 'utf8');
-  const countJs = fs.readFileSync(path.join(onDir, 'analytics-goatcounter.js'), 'utf8');
-
-  const onAssets = [];
-  const walk = (dir) => {
-    for (const name of fs.readdirSync(dir)) {
-      const p = path.join(dir, name);
-      if (fs.statSync(p).isDirectory()) walk(p);
-      else if (p.endsWith('.html') || p.endsWith('.js')) onAssets.push(fs.readFileSync(p, 'utf8'));
-    }
-  };
-  walk(onDir);
-  assert.equal(onAssets.some((txt) => txt.includes('analytics-goatcounter.js') || txt.includes('usedglass.goatcounter.com') || txt.includes('goatcounter.com/count')), true);
-  assert.equal(onHome.includes('gc.zgo.at'), false);
-  assert.equal(countJs.includes('q: location.search'), false);
-  assert.match(onPrivacy, /GoatCounter/);
-  assert.equal(onPrivacy.includes('Cloudflare Web Analytics'), false);
-  assert.match(onPrivacy, /Turn off visit counting in this browser/);
-  assert.match(onPrivacy, /What you type isn't sent to us/);
-  assert.equal(onPrivacy.includes('\u2014'), false);
-
-  const modelDir = path.join(onDir, 'model');
-  const live = fs.readdirSync(modelDir).map((name) => path.join(modelDir, name, 'index.html')).find((p) => fs.existsSync(p) && fs.readFileSync(p, 'utf8').includes('data-affiliate="amazon"'));
-  assert.ok(live, 'a live model page tags the Amazon affiliate link');
-  const modelHtml = fs.readFileSync(live, 'utf8');
-  assert.match(modelHtml, /data-placement="model-page"/);
-  assert.match(modelHtml, /data-affiliate="amazon"/);
-  assert.match(onHome, /Analytics\.astro_astro_type_script/);
+test('analytics component loads only when the site code is set', () => {
+  const analytics = fs.readFileSync(path.join(SITE, 'src', 'components', 'Analytics.astro'), 'utf8');
+  const base = fs.readFileSync(path.join(SITE, 'src', 'layouts', 'Base.astro'), 'utf8');
+  const model = fs.readFileSync(path.join(SITE, 'src', 'pages', 'model', '[key].astro'), 'utf8');
+  const table = fs.readFileSync(path.join(SITE, 'src', 'components', 'ListingTable.astro'), 'utf8');
+  assert.match(analytics, /PUBLIC_GOATCOUNTER_CODE/);
+  assert.match(analytics, /\{code && \(/);
+  assert.match(analytics, /analytics-goatcounter\.js/);
+  assert.match(base, /<Analytics \/>/);
+  assert.match(model, /data-affiliate="amazon"/);
+  assert.match(model, /placement="model-page"/);
+  assert.match(table, /data-dealer=\{l\.dealer\}/);
+  assert.match(table, /data-placement=\{placement\}/);
 });

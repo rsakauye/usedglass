@@ -149,6 +149,7 @@ test('default HTML build leaves GoatCounter off and updates the privacy page', (
   const privacy = readDist('privacy/index.html');
   const countJs = fs.readFileSync(path.join(DIST, 'analytics-goatcounter.js'), 'utf8');
   assert.equal(home.includes('goatcounter'), false, 'preview-style build does not load GoatCounter');
+  assert.equal(home.includes('Analytics.astro_astro_type_script'), false);
   assert.equal(home.includes('gc.zgo.at'), false);
   assert.equal(privacy.includes('Cloudflare Web Analytics'), false);
   assert.match(privacy, /GoatCounter/);
@@ -159,4 +160,12 @@ test('default HTML build leaves GoatCounter off and updates the privacy page', (
   assert.equal(countJs.includes('q: location.search'), false);
   assert.match(countJs, /ISC license/);
   assert.equal(privacy.includes('\u2014'), false);
+
+  const modelDir = path.join(DIST, 'model');
+  const live = fs.readdirSync(modelDir).map((name) => path.join(modelDir, name, 'index.html')).find((p) => fs.existsSync(p) && fs.readFileSync(p, 'utf8').includes('data-affiliate="amazon"'));
+  assert.ok(live, 'a live model page tags the Amazon affiliate link');
+  const modelHtml = fs.readFileSync(live, 'utf8');
+  assert.match(modelHtml, /data-placement="model-page"/);
+  assert.match(modelHtml, /data-dealer=/);
+  assert.match(home, /data-placement="home-search"/);
 });
