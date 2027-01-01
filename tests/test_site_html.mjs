@@ -7,6 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { withAstroBuildLock } from './build-lock.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = path.join(ROOT, 'site');
@@ -30,13 +31,20 @@ function ensureBuild() {
     || newestMtime(path.join(SITE, 'src')) > fs.statSync(sitemap).mtimeMs
     || newestMtime(path.join(ROOT, 'data')) > fs.statSync(sitemap).mtimeMs;
   if (!stale) return;
-  if (!fs.existsSync(path.join(SITE, 'node_modules', 'astro'))) {
-    execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
-  }
-  execFileSync('npm', ['run', 'build'], {
-    cwd: SITE,
-    stdio: 'inherit',
-    env: { ...process.env, SITE_URL: ORIGIN, BASE_PATH: '/', PUBLIC_AMAZON_TAG: process.env.PUBLIC_AMAZON_TAG || 'usedglass-20' },
+  withAstroBuildLock(() => {
+    const sitemapNow = path.join(DIST, 'sitemap.xml');
+    const stillStale = !fs.existsSync(sitemapNow)
+      || newestMtime(path.join(SITE, 'src')) > fs.statSync(sitemapNow).mtimeMs
+      || newestMtime(path.join(ROOT, 'data')) > fs.statSync(sitemapNow).mtimeMs;
+    if (!stillStale) return;
+    if (!fs.existsSync(path.join(SITE, 'node_modules', 'astro'))) {
+      execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
+    }
+    execFileSync('npm', ['run', 'build'], {
+      cwd: SITE,
+      stdio: 'inherit',
+      env: { ...process.env, SITE_URL: ORIGIN, BASE_PATH: '/', PUBLIC_AMAZON_TAG: process.env.PUBLIC_AMAZON_TAG || 'usedglass-20' },
+    });
   });
 }
 
