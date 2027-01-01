@@ -71,8 +71,8 @@ jobs:
           cache: npm
           cache-dependency-path: site/package-lock.json
 
-      - name: JS unit tests (kit builder, vintage classifier)
-        run: node --test tests/test_mykit.mjs tests/test_vintage.mjs tests/test_ebay_account_deletion.mjs
+      - name: JS unit tests (kit builder, vintage classifier, analytics)
+        run: node --test tests/test_mykit.mjs tests/test_vintage.mjs tests/test_ebay_account_deletion.mjs tests/test_analytics.mjs
 
       - name: Build site (GitHub Pages preview base path)
         working-directory: site
@@ -107,6 +107,7 @@ jobs:
           BASE_PATH: /
           PUBLIC_KIT_FORM_ID: ${{ vars.KIT_FORM_ID }}
           PUBLIC_AMAZON_TAG: ${{ vars.AMAZON_TAG || 'usedglass-20' }}
+          PUBLIC_GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE || 'usedglass' }}
         run: npm run build
 
       - name: IndexNow snapshot of the live sitemap (before deploy)

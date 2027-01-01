@@ -32,11 +32,12 @@ function ensureBuild() {
     || newestMtime(path.join(ROOT, 'data')) > fs.statSync(sitemap).mtimeMs;
   if (!stale) return;
   withSiteBuildLock(() => {
-    const stillStale = !fs.existsSync(sitemap)
-      || newestMtime(path.join(SITE, 'src')) > fs.statSync(sitemap).mtimeMs
-      || newestMtime(path.join(ROOT, 'data')) > fs.statSync(sitemap).mtimeMs;
+    const sitemapNow = path.join(DIST, 'sitemap.xml');
+    const stillStale = !fs.existsSync(sitemapNow)
+      || newestMtime(path.join(SITE, 'src')) > fs.statSync(sitemapNow).mtimeMs
+      || newestMtime(path.join(ROOT, 'data')) > fs.statSync(sitemapNow).mtimeMs;
     if (!stillStale) return;
-    if (!fs.existsSync(path.join(SITE, 'node_modules', 'astro'))) {
+    if (!fs.existsSync(path.join(SITE, 'node_modules', '.bin', 'astro'))) {
       execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
     }
     execFileSync('npm', ['run', 'build'], {
@@ -147,6 +148,33 @@ test('report pages emit Article JSON-LD alongside BreadcrumbList', () => {
     }
 
     const desc = html.match(/<meta name="description" content="([^"]*)"/);
-    if (desc) assert.equal(article.description, desc[1].replace(/&amp;/g, '&'), `${slug} description matches the meta description`);
+    if (desc)     assert.equal(article.description, desc[1].replace(/&amp;/g, '&'), `${slug} description matches the meta description`);
   }
+});
+
+test('default HTML build leaves GoatCounter off and updates the privacy page', () => {
+  const home = readDist('index.html');
+  const privacy = readDist('privacy/index.html');
+  const countJs = fs.readFileSync(path.join(DIST, 'analytics-goatcounter.js'), 'utf8');
+  assert.equal(home.includes('goatcounter'), false, 'preview-style build does not load GoatCounter');
+  assert.equal(home.includes('Analytics.astro_astro_type_script'), false);
+  assert.equal(home.includes('gc.zgo.at'), false);
+  assert.equal(privacy.includes('Cloudflare Web Analytics'), false);
+  assert.match(privacy, /GoatCounter/);
+  assert.match(privacy, /Finland and Germany/);
+  assert.match(privacy, /Effective January 1, 2027/);
+  assert.match(privacy, /Unmatched free text never leaves the browser/);
+  assert.match(privacy, /does not send the sharer's display name or the kit name/);
+  assert.match(privacy, /Turn off visit counting in this browser/);
+  assert.equal(countJs.includes('q: location.search'), false);
+  assert.match(countJs, /ISC license/);
+  assert.equal(privacy.includes('\u2014'), false);
+
+  const modelDir = path.join(DIST, 'model');
+  const live = fs.readdirSync(modelDir).map((name) => path.join(modelDir, name, 'index.html')).find((p) => fs.existsSync(p) && fs.readFileSync(p, 'utf8').includes('data-affiliate="amazon"'));
+  assert.ok(live, 'a live model page tags the Amazon affiliate link');
+  const modelHtml = fs.readFileSync(live, 'utf8');
+  assert.match(modelHtml, /data-placement="model-page"/);
+  assert.match(modelHtml, /data-dealer=/);
+  assert.match(home, /data-placement="home-search"/);
 });

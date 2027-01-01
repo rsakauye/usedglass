@@ -227,6 +227,7 @@ export function initSaveButtons(myUrl = '/my/') {
     else {
       if (w.items.length >= MAX_ITEMS) { toast('Your wish list is full.'); return; }
       w.items.push(cleanItem({ k: b.dataset.k, n: b.dataset.n, m: b.dataset.m, c: defaultCat(b.dataset.cat, b.dataset.m, b.dataset.k) }));
+      try { window.ugTrack && window.ugTrack('mykit-save', 'wish-list'); } catch {}
       toast(`Saved to ${esc(w.name)}. <a href="${esc(myUrl)}">View my kit</a>`);
     }
     save(s); syncSaveButtons();

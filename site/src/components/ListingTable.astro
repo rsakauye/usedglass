@@ -5,7 +5,7 @@ import { money, asOf, modelUrl, shortDate } from '../lib/data.js';
 import ScoreBadge from './ScoreBadge.astro';
 import SaveButton from './SaveButton.astro';
 import EbayAffiliateNote from './EbayAffiliateNote.astro';
-const { rows = [], showModel = true, showScoreWhy = false, hideAfter = 0 } = Astro.props;
+const { rows = [], showModel = true, showScoreWhy = false, hideAfter = 0, placement = 'listings' } = Astro.props;
 ---
 <table class="ltable">
   <thead><tr><th>Item</th><th>Dealer</th><th>Condition</th><th class="price">Price (CAD)</th><th>As of</th></tr></thead>
@@ -13,7 +13,7 @@ const { rows = [], showModel = true, showScoreWhy = false, hideAfter = 0 } = Ast
     {rows.map((l, i) => (
       <tr data-s={l.deal_score ?? -1} data-p={l.price_cad} class={hideAfter && i >= hideAfter ? 'v-hide' : undefined}>
         <td class="c-item">
-          <a class="l-title" href={l.url} rel="nofollow noopener" target="_blank">{l.title}</a>
+          <a class="l-title" href={l.url} rel="nofollow noopener" target="_blank" data-dealer={l.dealer} data-model={l.model_key || ''} data-placement={placement}>{l.title}</a>
           <EbayAffiliateNote url={l.url} />
           <div class="m-only l-mid">
             <span class="l-meta">{l.dealer}{l.location && ` (${l.location})`} · {l.condition ?? 'Not graded'}{l.deal_score != null && <> <ScoreBadge score={l.deal_score} why={l.score_why} compact={true} /></>}</span>

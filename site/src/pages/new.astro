@@ -12,5 +12,5 @@ const rows = firstRun ? all.slice(0, 200) : all;
   <p class="muted">Used items that appeared at a dealer since the previous daily check ({changes.date}).</p>
   {firstRun && <p class="card">This is the first day of tracking, so every listing counts as new. Starting tomorrow this page shows only genuinely new arrivals. Showing the 200 most expensive for now.</p>}
   {rows.length > 0 && <EbayAffiliateNote page items={rows} />}
-  {rows.length ? <ListingTable rows={rows} /> : <p>No new listings today.</p>}
+  {rows.length ? <ListingTable rows={rows} placement="new" /> : <p>No new listings today.</p>}
 </Base>

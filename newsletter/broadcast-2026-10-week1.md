@@ -20,7 +20,7 @@ https://gosselinphoto.ca/products/fujifilm-usage-7-fujifilm-xf-23mm-f14-r-lm-wr-
 - **Olympus OM Zuiko 28mm f/3.5: $119.99** at McBain (median $250). https://www.mcbaincamera.com/productdetail.php?mcbain_id=U1905373
 - **Pentax-M 50mm f/2: $45.99** at McBain, Fair. A cheap first manual lens. https://www.mcbaincamera.com/productdetail.php?mcbain_id=U8907079
 
-All current deals: https://usedglass.ca/deals/
+All current deals: https://usedglass.ca/deals/?utm_campaign=weekly-1
 
 ## Rebates in Canada
 - **Canon Cashback Event:** up to $500 back, ends Oct 29, 2026. https://www.canoncreatorlab.ca/offers/cashback-event/
@@ -28,7 +28,7 @@ All current deals: https://usedglass.ca/deals/
 - **Nikon Canada rebate program:** https://en.nikon.ca/content/rebate-program
 - Sony and Fujifilm have no current Canadian offers that we've confirmed.
 
-Want a specific lens? Search all dealers at https://usedglass.ca.
+Want a specific lens? Search all dealers at https://usedglass.ca/?utm_campaign=weekly-1.
 
 Russell, UsedGlass.ca
 
