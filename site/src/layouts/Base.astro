@@ -1,5 +1,6 @@
 ---
 import NewsletterForm from '../components/NewsletterForm.astro';
+import Analytics from '../components/Analytics.astro';
 import { u, meta, asOf } from '../lib/data.js';
 import { AMAZON_DISCLOSURE } from '../lib/affiliate.js';
 const { title = 'UsedGlass.ca', description = 'Used camera and lens prices from Canadian dealers, updated daily.', noindex = false, breadcrumbs = null, jsonld = null, ogType = 'website', crumb = null } = Astro.props;
@@ -320,5 +321,6 @@ const ldJson = JSON.stringify(ld.length === 1 ? ld[0] : ld).replace(/</g, '\\u00
     import { initSaveButtons } from '../lib/mykit-core.js';
     initSaveButtons(import.meta.env.BASE_URL.replace(/\/?$/, '/') + 'my/');
   </script>
+  <Analytics />
 </body>
 </html>

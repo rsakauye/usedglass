@@ -202,6 +202,7 @@ const mounts = ['Canon EF', 'Canon RF', 'Canon EF-M', 'Canon FD', 'Nikon F', 'Ni
       const it = K.cleanItem(m ? { k: m.key, n: m.name, c: $('mk-cat').value, t: $('mk-t').value } : { n: q, c: $('mk-cat').value, m: $('mk-mount').value, t: $('mk-t').value });
       if (it && m && l.items.some((x: any) => x.k === it.k)) { $('mk-hint').textContent = 'Already in this list.'; return; }
       if (it) l.items.push(it);
+      try { window.ugTrack && window.ugTrack('mykit-save', l.kind === 'wish' ? 'wish-list' : 'kit'); } catch {}
       $('mk-q').value = ''; $('mk-t').value = ''; $('mk-mount').value = '';
       $('mk-hint').textContent = 'Added.'; commit();
     });

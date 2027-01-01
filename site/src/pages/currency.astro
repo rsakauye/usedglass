@@ -50,7 +50,7 @@ const fmtRate = (code, v) => (v == null ? '—' : code === 'JPY' ? v.toFixed(5) 
     <table>
       <thead><tr><th>Model (new)</th><th>Dealer</th><th class="price">Price (CAD)</th><th>Unchanged since</th></tr></thead>
       <tbody>{rm.items.slice(0, 60).map((i) => (
-        <tr><td><a href={modelUrl(i.model_key)}>{i.model_name}</a></td><td><a href={i.url} rel="nofollow noopener" target="_blank">{i.dealer}</a><EbayAffiliateNote url={i.url} /></td><td class="price">{money(i.price)}</td><td class="muted">{i.unchanged_since}</td></tr>
+        <tr><td><a href={modelUrl(i.model_key)}>{i.model_name}</a></td><td><a href={i.url} rel="nofollow noopener" target="_blank" data-dealer={i.dealer} data-model={i.model_key} data-placement="currency">{i.dealer}</a><EbayAffiliateNote url={i.url} /></td><td class="price">{money(i.price)}</td><td class="muted">{i.unchanged_since}</td></tr>
       ))}</tbody>
     </table>
   )}
@@ -63,9 +63,9 @@ const fmtRate = (code, v) => (v == null ? '—' : code === 'JPY' ? v.toFixed(5) 
       <tbody>{flagged.map((g) => (
         <tr>
           <td><a href={modelUrl(g.model_key)}>{g.model_name}</a> <span class="pill">{g.condition}</span></td>
-          <td><a href={g.url} rel="nofollow noopener" target="_blank">{g.seller}</a><EbayAffiliateNote url={g.url} /><div class="muted">US${g.price.toLocaleString('en-CA')} × {g.rate} + ship {money(g.ship_cad)} + brokerage {money(g.brokerage_cad)} + GST {money(g.tax_cad)}</div></td>
+          <td><a href={g.url} rel="nofollow noopener" target="_blank" data-dealer={g.seller} data-model={g.model_key} data-placement="currency">{g.seller}</a><EbayAffiliateNote url={g.url} /><div class="muted">US${g.price.toLocaleString('en-CA')} × {g.rate} + ship {money(g.ship_cad)} + brokerage {money(g.brokerage_cad)} + GST {money(g.tax_cad)}</div></td>
           <td class="price">{money(g.landed_cad)}</td>
-          <td class="price"><a href={g.ca_url} rel="nofollow noopener" target="_blank">{money(g.ca_price)}</a><div class="muted">{g.ca_where}</div></td>
+          <td class="price"><a href={g.ca_url} rel="nofollow noopener" target="_blank" data-dealer={g.ca_where} data-model={g.model_key} data-placement="currency">{money(g.ca_price)}</a><div class="muted">{g.ca_where}</div></td>
           <td class="price">{money(g.saving_cad)} ({Math.round(g.saving_pct * 100)}%)</td>
         </tr>
       ))}</tbody>

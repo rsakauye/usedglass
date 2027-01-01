@@ -17,7 +17,7 @@ const pastDotd = dotdHistory.slice(0, -1).reverse().slice(0, 30);
   {rest.length ? <div class="grid">{rest.map((d) => <DealCard d={d} />)}</div> : <p>No other deals flagged today.</p>}
   {dotdHistory.length > 1 && (<>
     <h2>Past deals of the day</h2>
-    <ul>{pastDotd.map((d) => <li>{d.date}: <a href={d.url} rel="nofollow noopener">{d.title}</a><EbayAffiliateNote url={d.url} /> ({d.dealer})</li>)}</ul>
+    <ul>{pastDotd.map((d) => <li>{d.date}: <a href={d.url} rel="nofollow noopener" data-dealer={d.dealer} data-placement="deals">{d.title}</a><EbayAffiliateNote url={d.url} /> ({d.dealer})</li>)}</ul>
   </>)}
   <p class="muted">Automatic flags can be wrong: a "deal" may be a different version, missing accessories, or a worse condition than the comparables. Check the listing.</p>
 </Base>

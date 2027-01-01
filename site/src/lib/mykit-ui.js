@@ -30,8 +30,8 @@ export function itemsHtml(items, cat, { base = '/', editable = false, lists = []
         ${st ? `<div class="mk-note mk-${st[0]}">${esc(c.note.charAt(0).toUpperCase() + c.note.slice(1))}${c.body ? ` (with ${esc(nameOf(cat, c.body))})` : ''}.</div>` : ''}
       </div>
       <div class="mk-price">
-        ${m && m.used != null ? `<div class="mk-used"><b>${money(m.used)}</b> <span class="muted">used at ${m.usedUrl ? `<a href="${esc(m.usedUrl)}" rel="nofollow noopener" target="_blank">${esc(m.usedDealer)}</a>${ebayNoteHtml(m.usedUrl)}` : esc(m.usedDealer)}</span></div>` : `<div class="muted">${m ? 'No used listing today' : 'Not tracked yet'}</div>`}
-        ${m && m.newPrice != null ? `<div class="muted">New ${money(m.newPrice)}${m.newDealer ? ` at ${m.newUrl ? `<a href="${esc(m.newUrl)}" rel="nofollow noopener" target="_blank">${esc(m.newDealer)}</a>` : esc(m.newDealer)}` : ''}</div>` : ''}
+        ${m && m.used != null ? `<div class="mk-used"><b>${money(m.used)}</b> <span class="muted">used at ${m.usedUrl ? `<a href="${esc(m.usedUrl)}" rel="nofollow noopener" target="_blank" data-dealer="${esc(m.usedDealer)}" data-model="${esc(m.key)}" data-placement="my-kit">${esc(m.usedDealer)}</a>${ebayNoteHtml(m.usedUrl)}` : esc(m.usedDealer)}</span></div>` : `<div class="muted">${m ? 'No used listing today' : 'Not tracked yet'}</div>`}
+        ${m && m.newPrice != null ? `<div class="muted">New ${money(m.newPrice)}${m.newDealer ? ` at ${m.newUrl ? `<a href="${esc(m.newUrl)}" rel="nofollow noopener" target="_blank" data-dealer="${esc(m.newDealer)}" data-model="${esc(m.key)}" data-placement="my-kit">${esc(m.newDealer)}</a>` : esc(m.newDealer)}` : ''}</div>` : ''}
         ${m && m.score != null ? `<a class="pill score ${scoreCls(m.score)}" href="${base}about/deal-score/" title="Best Deal Score among today's listings">Deal Score ${m.score} · ${scoreLabel(m.score)}</a>` : ''}
       </div>
       ${editable ? `<div class="mk-edit">

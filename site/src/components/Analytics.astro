@@ -1,0 +1,12 @@
+---
+const code = String(import.meta.env.PUBLIC_GOATCOUNTER_CODE || '').trim();
+---
+{code && (
+  <script>
+    import { initAnalytics } from '../lib/analytics.js';
+    initAnalytics({
+      code: import.meta.env.PUBLIC_GOATCOUNTER_CODE,
+      scriptSrc: import.meta.env.BASE_URL.replace(/\/?$/, '/') + 'analytics-goatcounter.js',
+    });
+  </script>
+)}

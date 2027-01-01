@@ -11,5 +11,5 @@ const rows = drops.map((d) => ({ ...byId[d.id], prev_price: d.old, _badge: `-${M
   <p class="muted">Listings whose price went down since the previous daily check ({changes.date}).</p>
   <p class="muted">Biggest drops of the last seven days, as a feed: <a href={u('feeds/biggest-drops.json')}>JSON</a> or <a href={u('feeds/biggest-drops.xml')}>RSS</a>.</p>
   {rows.length > 0 && <EbayAffiliateNote page items={rows} />}
-  {rows.length ? <ListingTable rows={rows} /> : <p class="card">No price drops yet. Drops show up after at least two daily checks.</p>}
+  {rows.length ? <ListingTable rows={rows} placement="drops" /> : <p class="card">No price drops yet. Drops show up after at least two daily checks.</p>}
 </Base>

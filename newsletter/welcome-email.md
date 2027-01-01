@@ -14,7 +14,7 @@ Every Friday you'll get:
 - **Price drops:** gear that dealers have marked down this week.
 - **Manufacturer rebates:** current Canon, Nikon, Sony and Fujifilm offers in Canada.
 
-Want something specific? Search by mount, brand, condition or price at https://usedglass.ca, or check today's pick at https://usedglass.ca/deals/.
+Want something specific? Search by mount, brand, condition or price at https://usedglass.ca/?utm_campaign=welcome, or check today's pick at https://usedglass.ca/deals/?utm_campaign=welcome.
 
 Happy shooting,
 
