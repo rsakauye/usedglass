@@ -16,6 +16,7 @@ GitHub Actions (daily 12:00 UTC ≈ 6 a.m. Mountain)
        ├─ eBay Browse API (scraper/ebay.py)      → skipped unless keys are set
        ├─ normalize.py: brand, mount, category, condition grade, model key (heuristic, no AI)
        ├─ history/state: data/history/YYYY-MM-DD.json, data/state.json (first seen, price changes)
+       ├─ model-history.json (permanent daily per-model median/min/max/quartiles; never pruned) and listing-model-map.json
        ├─ models.json (grouped models, medians), model-seen.json (last price/date; page stays 90 days after listings stop), changes.json (new today, price drops)
        ├─ deals.json + deal-of-the-day.json (steep discounts vs comparable median, drops, new rebates)
        ├─ rebates.json (Canon / Fujifilm / Nikon Canada promo pages)
@@ -42,6 +43,13 @@ is kept on a separate `data` branch instead (`scraper/databranch.py`).
 - **The scraper's files on `main`** (`listings.json`, `state.json`, `history/` and the others listed in
   `GENERATED` in `scraper/databranch.py`) are a seed. They start the `data` branch on the first run and are not
   updated after that. For current data, read the `data` branch.
+- **Permanent price history.** `data/state.json` drops listings unseen for 120 days, and daily snapshots store
+  listing IDs without model keys. `data/model-history.json` keeps one compact row per model per day (median, min,
+  max, p25, p75, listing count, dealer count as a compact array) and is never pruned. `data/listing-model-map.json` keeps the
+  listing-to-model map after state entries expire. Both files live on the `data` branch. A generated backfill
+  seed is committed on `main` under `data-seed/` (`model-history-backfill.json` and `listing-model-map.json`);
+  the daily job merges that seed idempotently. Paused dealers are left out of new daily summaries. Rebuild the
+  seed with `python -m scraper.modelhistory backfill --data DIR --out-dir data-seed`.
 
 To work with current data locally, run `python -m scraper.databranch restore`. It overwrites the seed files in
 your working tree, so leave them out of pull requests (`git checkout -- data` puts the seed back).

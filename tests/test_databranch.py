@@ -25,6 +25,10 @@ class GeneratedListTests(unittest.TestCase):
         for name in ("events.json", "model-meta.json", "listing-overrides.json", "us-offers.json", "firmware.json"):
             self.assertNotIn(name, databranch.GENERATED)
 
+    def test_permanent_history_files_are_listed(self):
+        self.assertIn("model-history.json", databranch.GENERATED)
+        self.assertIn("listing-model-map.json", databranch.GENERATED)
+
 
 class DataBranchTests(unittest.TestCase):
     """Runs restore/publish against a throwaway origin, the way two daily runs in a row would."""
