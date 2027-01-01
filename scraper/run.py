@@ -23,7 +23,7 @@ import traceback
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import currency, dealscore, dropsfeed, newprices
+from . import currency, dealscore, dropsfeed, modelhistory, newprices
 from .dealers import ADAPTERS, DEALERS, PAUSED_DEALERS, dealer_info, paused_meta
 from .ebay import ebay
 from .http import DealerStop, RobotsSkip
@@ -589,10 +589,6 @@ def main(argv: list[str]) -> int:
         x["prev_price"] = s["p"][-2][1] if len(s["p"]) > 1 else None
         x["lowest_seen"] = min(v for _, v in s["p"])
         hist[x["id"]] = p
-    # prune state entries unseen for > HISTORY_DAYS
-    cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=HISTORY_DAYS)).isoformat()
-    state = {k: v for k, v in state.items()
-             if v.get("ls", today) >= cutoff and dealer_id_from_listing_id(k) not in PAUSED_DEALERS}
     save(DATA / "history" / f"{today}.json", {"date": today, "run_at": now, "prices": hist}, compact=True)
 
     # ---- models
@@ -600,6 +596,20 @@ def main(argv: list[str]) -> int:
     # the title matcher mistook for the body (a case, a grip). Keep it searchable, just off the model page.
     # Lenses are not floored: cheap third-party or worn copies are real and are often the best deals.
     floor_cheap_cameras(listings, state)
+    # Permanent model summaries and listing-to-model map. Written before the state prune and
+    # before paused dealers are removed from state, so a listing unseen for HISTORY_DAYS still
+    # keeps its model key and its past daily prices. A corrupt permanent file fails the run.
+    try:
+        history_out, listing_map_out = modelhistory.apply_daily(DATA, listings, state, today)
+    except modelhistory.HistoryFileError as exc:
+        print(f"permanent history error: {exc}", file=sys.stderr)
+        return 1
+    save(DATA / "model-history.json", modelhistory.pack_history(history_out), compact=True)
+    save(DATA / "listing-model-map.json", listing_map_out, compact=True)
+    # prune state entries unseen for > HISTORY_DAYS, and drop paused dealers from state
+    cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=HISTORY_DAYS)).isoformat()
+    state = {k: v for k, v in state.items()
+             if v.get("ls", today) >= cutoff and dealer_id_from_listing_id(k) not in PAUSED_DEALERS}
     current_ids = {x["id"] for x in listings}
     models: dict[str, dict] = {}
     for x in listings:
