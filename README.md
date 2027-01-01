@@ -48,7 +48,9 @@ is kept on a separate `data` branch instead (`scraper/databranch.py`).
   max, p25, p75, listing count, dealer count as a compact array) and is never pruned. `data/listing-model-map.json` keeps the
   listing-to-model map after state entries expire. Both files live on the `data` branch. A generated backfill
   seed is committed on `main` under `data-seed/` (`model-history-backfill.json` and `listing-model-map.json`);
-  the daily job merges that seed idempotently. Paused dealers are left out of new daily summaries. Rebuild the
+  the daily job merges that seed idempotently, then summarizes any snapshot days after the last stored date.
+  If a permanent history file exists but cannot be read, the daily job fails and leaves the file unchanged.
+  Paused dealers are left out of the seed and of new daily summaries. Rebuild the
   seed with `python -m scraper.modelhistory backfill --data DIR --out-dir data-seed`.
 
 To work with current data locally, run `python -m scraper.databranch restore`. It overwrites the seed files in

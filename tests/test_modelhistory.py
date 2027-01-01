@@ -5,10 +5,12 @@ from pathlib import Path
 
 from scraper.dealers import PAUSED_DEALERS
 from scraper.modelhistory import (
+    HistoryFileError,
     apply_daily,
     backfill,
     merge_history,
     merge_listing_map,
+    pack_history,
     summarize_observations,
     summarize_prices,
 )
@@ -109,24 +111,28 @@ class PausedDealerTests(unittest.TestCase):
         self.assertEqual(row["max"], 1400)
         self.assertEqual(row["dealer_count"], 2)
 
-    def test_backfill_keeps_paused_dealers_that_were_listed_then(self):
+    def test_backfill_excludes_paused_dealers(self):
         paused = next(iter(PAUSED_DEALERS))
+        paused_id = f"{paused}-bbbbbbbbbb"
         with tempfile.TemporaryDirectory() as tmp:
             data = Path(tmp)
             (data / "history").mkdir()
             (data / "history" / "2026-10-17.json").write_text(json.dumps({
                 "date": "2026-10-17",
-                "prices": {f"{paused}-bbbbbbbbbb": 800, "mcbain-aaaaaaaaaa": 1200},
+                "prices": {paused_id: 800, "mcbain-aaaaaaaaaa": 1200},
             }))
             (data / "state.json").write_text(json.dumps({
-                f"{paused}-bbbbbbbbbb": {"mk": "camera-sony-a7-iii", "ls": "2026-10-17"},
+                paused_id: {"mk": "camera-sony-a7-iii", "ls": "2026-10-17"},
                 "mcbain-aaaaaaaaaa": {"mk": "camera-sony-a7-iii", "ls": "2026-10-17"},
             }))
             result = backfill(data)
         row = result["history"]["days"]["2026-10-17"]["camera-sony-a7-iii"]
-        self.assertEqual(row["listing_count"], 2)
-        self.assertEqual(row["min"], 800)
-        self.assertEqual(row["dealer_count"], 2)
+        self.assertEqual(row["listing_count"], 1)
+        self.assertEqual(row["min"], 1200)
+        self.assertEqual(row["dealer_count"], 1)
+        self.assertEqual(result["history"]["paused_dealers_excluded"], sorted(PAUSED_DEALERS))
+        self.assertNotIn(paused_id, result["map"]["listings"])
+        self.assertIn("mcbain-aaaaaaaaaa", result["map"]["listings"])
 
 
 class PruneSafetyTests(unittest.TestCase):
@@ -195,6 +201,99 @@ class PruneSafetyTests(unittest.TestCase):
             h2, m2 = apply_daily(data, listings, state, "2027-01-01", seed_dir=seed)
             self.assertEqual(h1["days"], h2["days"])
             self.assertEqual(m1["listings"], m2["listings"])
+
+
+class GapFillTests(unittest.TestCase):
+    def test_catch_up_summarizes_snapshot_days_after_the_last_stored_date(self):
+        paused = next(iter(PAUSED_DEALERS))
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            seed = data / "seed"
+            hist = data / "history"
+            seed.mkdir()
+            hist.mkdir()
+            (seed / "model-history-backfill.json").write_text(json.dumps({
+                "days": {"2026-12-31": {"camera-sony-a7-iii": {
+                    "median": 1000, "min": 1000, "max": 1000, "p25": 1000, "p75": 1000,
+                    "listing_count": 1, "dealer_count": 1,
+                }}},
+            }))
+            (seed / "listing-model-map.json").write_text(json.dumps({
+                "listings": {
+                    "mcbain-aaaaaaaaaa": "camera-sony-a7-iii",
+                    "ebay-bbbbbbbbbb": "camera-sony-a7-iii",
+                    f"{paused}-cccccccccc": "camera-sony-a7-iii",
+                },
+            }))
+            (hist / "2027-01-01.json").write_text(json.dumps({
+                "date": "2027-01-01",
+                "prices": {
+                    "mcbain-aaaaaaaaaa": 1100,
+                    "ebay-bbbbbbbbbb": 1300,
+                    f"{paused}-cccccccccc": 100,
+                },
+            }))
+            (hist / "2027-01-02.json").write_text(json.dumps({
+                "date": "2027-01-02",
+                "prices": {"mcbain-aaaaaaaaaa": 1200, "ebay-bbbbbbbbbb": 1400},
+            }))
+            listings = [listing("ebay-bbbbbbbbbb", "ebay", "camera-sony-a7-iii", 1500)]
+            state = {
+                "mcbain-aaaaaaaaaa": {"mk": "camera-sony-a7-iii", "ls": "2027-01-02"},
+                "ebay-bbbbbbbbbb": {"mk": "camera-sony-a7-iii", "ls": "2027-01-03"},
+            }
+            history, _mapping = apply_daily(data, listings, state, "2027-01-03", seed_dir=seed)
+            self.assertIn("2026-12-31", history["days"])
+            self.assertEqual(history["days"]["2027-01-01"]["camera-sony-a7-iii"]["median"], 1200)
+            self.assertEqual(history["days"]["2027-01-01"]["camera-sony-a7-iii"]["listing_count"], 2)
+            self.assertEqual(history["days"]["2027-01-01"]["camera-sony-a7-iii"]["min"], 1100)
+            self.assertEqual(history["days"]["2027-01-02"]["camera-sony-a7-iii"]["median"], 1300)
+            self.assertEqual(history["days"]["2027-01-03"]["camera-sony-a7-iii"]["median"], 1500)
+
+            (data / "model-history.json").write_text(json.dumps(pack_history(history)))
+            history2, _mapping2 = apply_daily(data, listings, state, "2027-01-03", seed_dir=seed)
+            self.assertEqual(history["days"], history2["days"])
+
+
+class UnreadableFileTests(unittest.TestCase):
+    def test_corrupt_permanent_history_fails_and_is_not_overwritten(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            path = data / "model-history.json"
+            path.write_text("{not json\n")
+            before = path.read_text()
+            with self.assertRaises(HistoryFileError) as ctx:
+                apply_daily(data, [], {}, "2027-01-01", seed_dir=data / "no-seed")
+            self.assertIn("cannot be read or parsed", str(ctx.exception))
+            self.assertEqual(path.read_text(), before)
+
+    def test_corrupt_listing_map_fails_and_is_not_overwritten(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            path = data / "listing-model-map.json"
+            path.write_text("[]\n")
+            before = path.read_text()
+            with self.assertRaises(HistoryFileError) as ctx:
+                apply_daily(data, [], {}, "2027-01-01", seed_dir=data / "no-seed")
+            self.assertIn("not a JSON object", str(ctx.exception))
+            self.assertEqual(path.read_text(), before)
+
+    def test_missing_permanent_files_are_treated_as_empty(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp)
+            history, mapping = apply_daily(data, [], {}, "2027-01-01", seed_dir=data / "no-seed")
+            self.assertEqual(history["days"]["2027-01-01"], {})
+            self.assertEqual(mapping["listings"], {})
+
+
+class WriteOrderTests(unittest.TestCase):
+    def test_permanent_history_is_written_before_state_prune(self):
+        src = Path(__file__).resolve().parent.parent.joinpath("scraper", "run.py").read_text()
+        history_at = src.index('save(DATA / "model-history.json"')
+        map_at = src.index('save(DATA / "listing-model-map.json"')
+        prune_at = src.index("prune state entries unseen for > HISTORY_DAYS")
+        self.assertLess(history_at, prune_at)
+        self.assertLess(map_at, prune_at)
 
 
 if __name__ == "__main__":

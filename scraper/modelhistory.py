@@ -10,7 +10,9 @@ This module writes two generated files that are never pruned:
 
 A seed backfill lives on main under data-seed/ because the mapping expires and because
 another change may alter paused-dealer handling. The daily job merges that seed
-idempotently: a date already present in model-history.json is left unchanged.
+idempotently: a date already present in model-history.json is left unchanged. After the
+merge it also summarizes any snapshot days after the last stored date, so a gap between
+the seed and the first post-merge run is not lost.
 
 Usage:
     python -m scraper.modelhistory backfill --data DIR --out-dir data-seed
@@ -48,22 +50,50 @@ MAP_ABOUT = (
 SEED_HISTORY_ABOUT = (
     "GENERATED seed, do not edit by hand. Backfill of daily per-model price summaries from "
     "every snapshot then on the data branch, using state.json for the listing-to-model map. "
+    "Paused dealers from PAUSED_DEALERS are excluded. "
     "Each row is [median, min, max, p25, p75, listing_count, dealer_count]. "
     "The daily job merges this file into data/model-history.json and never overwrites a date "
     "already stored there."
 )
 SEED_MAP_ABOUT = (
-    "GENERATED seed, do not edit by hand. Listing id to model key for every snapshot listing "
-    "that had a model key in state.json when the backfill ran. The daily job merges this file "
-    "into data/listing-model-map.json and never deletes an id."
+    "GENERATED seed, do not edit by hand. Listing id to model key for snapshot listings "
+    "that had a model key in state.json when the backfill ran, excluding paused dealers. "
+    "The daily job merges this file into data/listing-model-map.json and never deletes an id."
 )
 
 
+class HistoryFileError(RuntimeError):
+    """A permanent history file exists but cannot be read or parsed."""
+
+
 def load(path: Path, default):
+    """Lenient loader for snapshots and state during backfill helpers.
+
+    Permanent history files must use load_permanent() so a corrupt file is never
+    treated as empty and overwritten.
+    """
     try:
         return json.loads(path.read_text())
     except Exception:
         return default
+
+
+def load_permanent(path: Path, default):
+    """Read a JSON object. Missing file returns default. Existing unreadable file fails."""
+    if not path.exists():
+        return default
+    try:
+        obj = json.loads(path.read_text())
+    except Exception as exc:
+        raise HistoryFileError(
+            f"{path} exists but cannot be read or parsed ({type(exc).__name__}: {exc}). "
+            "Refusing to overwrite permanent history."
+        ) from exc
+    if not isinstance(obj, dict):
+        raise HistoryFileError(
+            f"{path} exists but is not a JSON object. Refusing to overwrite permanent history."
+        )
+    return obj
 
 
 def save(path: Path, obj, compact: bool = False):
@@ -283,13 +313,17 @@ def _iso(value) -> str | None:
     return value
 
 
-def listing_map_from_state(state: dict, listing_ids: set[str] | None = None) -> dict:
-    """listing id -> model key from state.json. Optional id filter."""
+def listing_map_from_state(state: dict, listing_ids: set[str] | None = None,
+                          exclude_dealers: set[str] | None = None) -> dict:
+    """listing id -> model key from state.json. Optional id filter and paused-dealer skip."""
+    skip = exclude_dealers or set()
     out = {}
     for lid, row in (state or {}).items():
         if listing_ids is not None and lid not in listing_ids:
             continue
         if not isinstance(lid, str) or not isinstance(row, dict):
+            continue
+        if dealer_from_listing_id(lid) in skip:
             continue
         mk = row.get("mk")
         if model_key_ok(mk):
@@ -306,7 +340,7 @@ def snapshot_listing_ids(history_dir: Path) -> tuple[list[str], set[str]]:
         date = _iso(path.stem)
         if not date:
             continue
-        blob = load(path, {})
+        blob = load_permanent(path, {})
         prices = blob.get("prices") if isinstance(blob, dict) else None
         if not isinstance(prices, dict):
             continue
@@ -370,25 +404,35 @@ def observations_from_listings(listings: list[dict], exclude_dealers: set[str] |
 def backfill(data_dir: Path, exclude_dealers: set[str] | None = None) -> dict:
     """Build history + listing map from snapshots and state.json under data_dir.
 
-    exclude_dealers defaults to none: historical snapshots keep the dealers that were
-    listed that day. Going-forward daily rows pass PAUSED_DEALERS.
+    Paused dealers are excluded by default, using the same PAUSED_DEALERS set as the
+    daily scraper, so the public seed does not keep those dealers' prices or listing ids.
     """
+    if exclude_dealers is None:
+        exclude_dealers = set(PAUSED_DEALERS)
+    else:
+        exclude_dealers = set(exclude_dealers)
     history_dir = data_dir / "history"
-    state = load(data_dir / "state.json", {})
+    state = load_permanent(data_dir / "state.json", {})
     dates, snap_ids = snapshot_listing_ids(history_dir)
-    listing_map = listing_map_from_state(state, snap_ids)
+    listing_map = listing_map_from_state(state, snap_ids, exclude_dealers=exclude_dealers)
     days = {}
     mapped_rows = 0
     unmapped_rows = 0
+    paused_rows = 0
     models: set[str] = set()
     for date in dates:
-        blob = load(history_dir / f"{date}.json", {})
+        blob = load_permanent(history_dir / f"{date}.json", {})
         prices = blob.get("prices") if isinstance(blob, dict) else {}
         if not isinstance(prices, dict):
             prices = {}
-        rows = observations_from_snapshot(prices, listing_map)
+        kept_prices = {
+            lid: price for lid, price in prices.items()
+            if isinstance(lid, str) and dealer_from_listing_id(lid) not in exclude_dealers
+        }
+        paused_rows += max(0, len(prices) - len(kept_prices))
+        rows = observations_from_snapshot(kept_prices, listing_map)
         mapped_rows += len(rows)
-        unmapped_rows += max(0, len(prices) - len(rows))
+        unmapped_rows += max(0, len(kept_prices) - len(rows))
         summary = summarize_observations(rows, exclude_dealers=exclude_dealers)
         days[date] = summary
         models.update(summary)
@@ -404,9 +448,10 @@ def backfill(data_dir: Path, exclude_dealers: set[str] | None = None) -> dict:
         "rows": sum(len(v) for v in days.values()),
         "mapped_listing_rows": mapped_rows,
         "unmapped_listing_rows": unmapped_rows,
+        "paused_listing_rows_excluded": paused_rows,
         "listing_ids_in_snapshots": len(snap_ids),
         "listing_ids_mapped": len(listing_map),
-        "paused_dealers_excluded": sorted(exclude_dealers) if exclude_dealers else [],
+        "paused_dealers_excluded": sorted(exclude_dealers),
         "days": days,
     }
     mapping = {
@@ -432,18 +477,23 @@ def apply_daily(data_dir: Path, listings: list[dict], state: dict, today: str,
     seed_dir = seed_dir if seed_dir is not None else SEED_DIR
     paused = set(PAUSED_DEALERS) if paused is None else set(paused)
 
-    history = merge_history(unpack_history(load(data_dir / HISTORY_NAME, {})),
-                            unpack_history(load(seed_dir / SEED_HISTORY_NAME, {})))
-    listing_map = merge_listing_map(load(data_dir / MAP_NAME, {}), load(seed_dir / SEED_MAP_NAME, {}))
+    history = merge_history(unpack_history(load_permanent(data_dir / HISTORY_NAME, {})),
+                            unpack_history(load_permanent(seed_dir / SEED_HISTORY_NAME, {})))
+    listing_map = merge_listing_map(load_permanent(data_dir / MAP_NAME, {}),
+                                    load_permanent(seed_dir / SEED_MAP_NAME, {}))
 
     # Keep every mapping we still know, including listings that will be pruned from state later.
     live_map = listing_map_from_state(state)
     for x in listings or []:
         if isinstance(x, dict) and isinstance(x.get("id"), str) and model_key_ok(x.get("model_key")):
+            if x.get("dealer_id") in paused:
+                continue
             live_map[x["id"]] = x["model_key"]
     listing_map = merge_listing_map(listing_map, {"listings": live_map, "updated": today}, overwrite=True)
     listing_map["_about"] = MAP_ABOUT
     listing_map["updated"] = today
+
+    history = catch_up_snapshots(data_dir, history, listing_map, paused, today)
 
     today_rows = observations_from_listings(listings, exclude_dealers=paused)
     today_summary = summarize_observations(today_rows)
@@ -457,7 +507,43 @@ def apply_daily(data_dir: Path, listings: list[dict], state: dict, today: str,
         history.pop(key, None)
         listing_map.pop(key, None)
     listing_map.pop("generated", None)
+    listing_map.pop("paused_listing_rows_excluded", None)
     return history, listing_map
+
+
+def last_history_date(history: dict | None) -> str | None:
+    days = unpack_history(history)["days"]
+    return max(days) if days else None
+
+
+def catch_up_snapshots(data_dir: Path, history: dict, listing_map: dict, paused: set[str], today: str) -> dict:
+    """Summarize snapshot days after the last stored history date, excluding today.
+
+    Existing dates are left unchanged. Paused dealers are excluded, matching new daily rows.
+    """
+    last = last_history_date(history)
+    history_dir = data_dir / "history"
+    if not history_dir.is_dir():
+        return history
+    stored = set(unpack_history(history)["days"])
+    id_map = _listings(listing_map)
+    for path in sorted(history_dir.glob("????-??-??.json")):
+        date = _iso(path.stem)
+        if not date or date >= today:
+            continue
+        if last and date <= last:
+            continue
+        if date in stored:
+            continue
+        blob = load_permanent(path, {})
+        prices = blob.get("prices") if isinstance(blob, dict) else {}
+        if not isinstance(prices, dict):
+            prices = {}
+        rows = observations_from_snapshot(prices, id_map)
+        summary = summarize_observations(rows, exclude_dealers=paused)
+        history = merge_history(history, {"days": {date: summary}, "updated": date})
+        stored.add(date)
+    return history
 
 
 def write_backfill(data_dir: Path, out_dir: Path, source_note: str = "") -> dict:
@@ -494,6 +580,8 @@ def main(argv: list[str]) -> int:
             "mapped_listing_rows": h["mapped_listing_rows"],
             "unmapped_listing_rows": h["unmapped_listing_rows"],
             "listing_ids_mapped": h["listing_ids_mapped"],
+            "paused_listing_rows_excluded": h["paused_listing_rows_excluded"],
+            "paused_dealers_excluded": h["paused_dealers_excluded"],
         }, indent=1))
         return 0
     return 2

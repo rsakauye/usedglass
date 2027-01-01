@@ -10,12 +10,13 @@ this seed has to live on `main` even if later pull requests change paused-dealer
 - `model-history-backfill.json`: one row per model per snapshot day. Each row is
   `[median, min, max, p25, p75, listing_count, dealer_count]`.
 - `listing-model-map.json`: listing id to model key for snapshot listings that had a model key
-  in `state.json` at backfill time.
+  in `state.json` at backfill time, excluding paused dealers.
 
 The daily job (`scraper/run.py`) merges both files into `data/model-history.json` and
 `data/listing-model-map.json`. A date already stored in the permanent history is left unchanged.
-Paused dealers are excluded from new daily summaries going forward. The backfill keeps dealers
-that were present in the historical snapshots.
+After that merge, the job summarizes any snapshot days after the last stored date.
+Paused dealers from `PAUSED_DEALERS` are excluded from the seed and from new daily summaries.
+Regenerate this seed after rebasing onto a change that pauses more dealers.
 
 Rebuild:
 
