@@ -1,0 +1,36 @@
+{
+  "name": "usedglass-rate-limit",
+  "main": "src/index.js",
+  "compatibility_date": "2027-01-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true,
+    "traces": { "enabled": true }
+  },
+  // Pages Functions cannot bind Rate Limiting directly. This Worker holds the
+  // bindings and is called from Pages through a service binding.
+  // namespace_id values are local to this account and must stay unique.
+  "ratelimits": [
+    {
+      "name": "EVENT_LIMIT",
+      "namespace_id": "8201",
+      "simple": { "limit": 60, "period": 60 }
+    },
+    {
+      "name": "EVENT_GLOBAL_LIMIT",
+      "namespace_id": "8202",
+      "simple": { "limit": 240, "period": 60 }
+    },
+    {
+      "name": "WEBHOOK_LIMIT",
+      "namespace_id": "8203",
+      "simple": { "limit": 600, "period": 60 }
+    },
+    {
+      "name": "LOOKUP_LIMIT",
+      "namespace_id": "8204",
+      "simple": { "limit": 120, "period": 60 }
+    }
+  ]
+}
