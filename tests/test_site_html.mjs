@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { withAstroBuildLock } from './build-lock.mjs';
+import { withSiteBuildLock } from './helpers/site_build_lock.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = path.join(ROOT, 'site');
@@ -31,7 +31,7 @@ function ensureBuild() {
     || newestMtime(path.join(SITE, 'src')) > fs.statSync(sitemap).mtimeMs
     || newestMtime(path.join(ROOT, 'data')) > fs.statSync(sitemap).mtimeMs;
   if (!stale) return;
-  withAstroBuildLock(() => {
+  withSiteBuildLock(() => {
     const sitemapNow = path.join(DIST, 'sitemap.xml');
     const stillStale = !fs.existsSync(sitemapNow)
       || newestMtime(path.join(SITE, 'src')) > fs.statSync(sitemapNow).mtimeMs
@@ -163,7 +163,8 @@ test('default HTML build leaves GoatCounter off and updates the privacy page', (
   assert.match(privacy, /GoatCounter/);
   assert.match(privacy, /Finland and Germany/);
   assert.match(privacy, /Effective January 1, 2027/);
-  assert.match(privacy, /What you type isn't sent to us/);
+  assert.match(privacy, /Unmatched free text never leaves the browser/);
+  assert.match(privacy, /does not send the sharer's display name or the kit name/);
   assert.match(privacy, /Turn off visit counting in this browser/);
   assert.equal(countJs.includes('q: location.search'), false);
   assert.match(countJs, /ISC license/);

@@ -3,4 +3,5 @@ __pycache__/
 site/node_modules/
 site/dist/
 site/.astro/
+site/.site-build.lock
 .env

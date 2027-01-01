@@ -3,6 +3,7 @@
 // Vendored from https://github.com/arp242/goatcounter/blob/478f026eb9deacb9378a46b96db72e11e9f20557/public/count.js
 // UsedGlass changes: never send location.search. The homepage writes typed search text into ?q=.
 // q is only an allowlisted utm_campaign value, or empty. Path fallback uses pathname only.
+// Title fallback is a fixed public label, never document.title.
 ;(function() {
 	'use strict';
 
@@ -39,7 +40,7 @@
 		if (typeof(data.p) === 'function') pcb = data.p
 
 		if (is_empty(data.r)) data.r = document.referrer
-		if (is_empty(data.t)) data.t = document.title
+		if (is_empty(data.t)) data.t = 'UsedGlass.ca'
 		if (is_empty(data.p)) data.p = get_path()
 		if (vars.no_session) data.ns = (typeof(vars.no_session) === 'function' ? vars.no_session(false) : vars.no_session)
 
@@ -94,7 +95,8 @@
 	var campaign_query = function() {
 		try {
 			var m = /(?:^|[?&])utm_campaign=([A-Za-z0-9][A-Za-z0-9_-]{0,40})(?:&|$)/.exec(location.search)
-			return m ? ('utm_campaign=' + m[1]) : ''
+			if (!m) return ''
+			return (m[1] === 'welcome' || m[1] === 'weekly-1') ? ('utm_campaign=' + m[1]) : ''
 		} catch (e) { return '' }
 	}
 

@@ -14,7 +14,7 @@ import path from 'node:path';
 import http from 'node:http';
 import { execFileSync, execFile, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { withAstroBuildLock } from './build-lock.mjs';
+import { withSiteBuildLock } from './helpers/site_build_lock.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = path.join(ROOT, 'site');
@@ -62,7 +62,7 @@ function ensureBuild() {
     || newestMtime(path.join(SITE, 'src')) > fs.statSync(BUILT).mtimeMs
     || newestMtime(path.join(ROOT, 'data')) > fs.statSync(BUILT).mtimeMs;
   if (!stale) return;
-  withAstroBuildLock(() => {
+  withSiteBuildLock(() => {
     const stillStale = !fs.existsSync(BUILT)
       || newestMtime(path.join(SITE, 'src')) > fs.statSync(BUILT).mtimeMs
       || newestMtime(path.join(ROOT, 'data')) > fs.statSync(BUILT).mtimeMs;

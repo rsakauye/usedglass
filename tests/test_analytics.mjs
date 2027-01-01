@@ -14,9 +14,11 @@ import {
   searchEventDetail,
   matchCatalog,
   eventPath,
+  publicTitle,
   initAnalytics,
   SEARCH_DEBOUNCE_MS,
 } from '../site/src/lib/analytics.js';
+import { withSiteBuildLock } from './helpers/site_build_lock.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = path.join(ROOT, 'site');
@@ -177,6 +179,9 @@ test('vendored count.js keeps the ISC licence and never sends location.search', 
   assert.equal(JSON.stringify(campaign).includes('typed-text'), false);
   const bad = loadCountJs({ search: '?utm_campaign=weekly 1&q=nope' }).gc.get_data({});
   assert.equal(bad.q, '');
+  const unknown = loadCountJs({ search: '?utm_campaign=spring-sale' }).gc.get_data({ title: undefined });
+  assert.equal(unknown.q, '');
+  assert.equal(unknown.t, 'UsedGlass.ca');
 });
 
 test('count.js path fallback uses pathname only', () => {
@@ -210,7 +215,9 @@ test('referrers drop paths and fragments; campaigns use an allowlisted value', (
   assert.equal(cleanReferrer('https://news.example/story?id=9#comments', 'usedglass.ca'), 'https://news.example');
   assert.equal(cleanReferrer('https://usedglass.ca/model/sony-a7/?q=typed#x', 'usedglass.ca'), '/model/sony-a7/');
   assert.equal(campaignReferrer('?utm_campaign=weekly-1&q=typed'), 'newsletter:weekly-1');
+  assert.equal(campaignReferrer('?utm_campaign=welcome'), 'newsletter:welcome');
   assert.equal(campaignReferrer('?utm_campaign=weekly 1'), '');
+  assert.equal(campaignReferrer('?utm_campaign=spring-sale'), '');
   assert.equal(campaignReferrer('?q=typed'), '');
 });
 
@@ -290,6 +297,7 @@ test('enabled tracker queues one event per click and strips private fields', asy
   result.flush();
   assert.equal(counts.length, 1);
   assert.equal(counts[0].path, '/');
+  assert.equal(counts[0].title, publicTitle('/'));
   assert.equal(counts[0].referrer, 'newsletter:weekly-1');
   assert.equal(JSON.stringify(counts[0]).includes('typed-secret'), false);
 
@@ -356,17 +364,46 @@ test('workflow enables GoatCounter only on the Cloudflare Pages build', () => {
   assert.match(DAILY, /tests\/test_analytics\.mjs/);
 });
 
+test('shared kit view sends a fixed public title and no sharer or kit name', () => {
+  const { win, doc } = makeDom({ hostname: 'usedglass.ca', pathname: '/kit/' });
+  doc.title = "Russ's Wedding kit · UsedGlass.ca";
+  const counts = [];
+  const result = initAnalytics({ win, doc, code: 'usedglass', scriptSrc: '/analytics-goatcounter.js' });
+  win.goatcounter = { count: (vars) => counts.push(vars) };
+  result.flush();
+  assert.equal(counts.length, 1);
+  assert.equal(counts[0].path, '/kit/');
+  assert.equal(counts[0].title, 'Shared camera kit · UsedGlass.ca');
+  const blob = JSON.stringify(counts[0]);
+  assert.equal(blob.includes('Russ'), false);
+  assert.equal(blob.includes('Wedding'), false);
+  assert.equal(publicTitle('/kit/'), 'Shared camera kit · UsedGlass.ca');
+  assert.equal(fs.readFileSync(path.join(SITE, 'src', 'lib', 'analytics.js'), 'utf8').includes('doc.title'), false);
+});
+
 test('privacy page source describes GoatCounter and keeps the search promise', () => {
   const privacy = fs.readFileSync(path.join(SITE, 'src', 'pages', 'privacy.astro'), 'utf8');
   assert.equal(privacy.includes('Cloudflare Web Analytics'), false);
   assert.match(privacy, /GoatCounter/);
   assert.match(privacy, /Finland and Germany/);
   assert.match(privacy, /Effective January 1, 2027/);
-  assert.match(privacy, /What you type isn't sent to us/);
+  assert.match(privacy, /Unmatched free text never leaves the browser/);
+  assert.match(privacy, /exactly match a known catalog item/);
+  assert.match(privacy, /does not send the sharer's display name or the kit name/);
+  assert.equal(privacy.includes("What you type isn't sent to us"), false);
   assert.match(privacy, /never includes the email address/);
   assert.match(privacy, /skipgc/);
   assert.match(privacy, /ug-analytics-optout/);
   assert.equal(privacy.includes('\u2014'), false);
+});
+
+test('site build lock is per checkout and clears a stale pid', () => {
+  const lock = path.join(SITE, '.site-build.lock');
+  fs.writeFileSync(lock, '999999 1');
+  let ran = false;
+  withSiteBuildLock(() => { ran = true; });
+  assert.equal(ran, true);
+  assert.equal(fs.existsSync(lock), false);
 });
 
 test('analytics component loads only when the site code is set', () => {

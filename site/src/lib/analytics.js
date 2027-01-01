@@ -5,7 +5,7 @@ import { AMAZON_TAG, isEbayAffiliateUrl } from './affiliate.js';
 
 export const QUEUE_LIMIT = 20;
 export const SEARCH_DEBOUNCE_MS = 1500;
-export const CAMPAIGN_RE = /^[A-Za-z0-9][A-Za-z0-9_-]{0,40}$/;
+export const CAMPAIGN_ALLOWLIST = new Set(['welcome', 'weekly-1']);
 export const ENDPOINT_HOST_SUFFIX = '.goatcounter.com';
 
 export function slug(value, max = 48) {
@@ -56,7 +56,7 @@ export function campaignFromSearch(search) {
     const raw = String(search || '');
     const params = new URLSearchParams(raw.startsWith('?') ? raw.slice(1) : raw);
     const c = params.get('utm_campaign') || '';
-    return CAMPAIGN_RE.test(c) ? c : '';
+    return CAMPAIGN_ALLOWLIST.has(c) ? c : '';
   } catch {
     return '';
   }
@@ -149,6 +149,31 @@ export function eventPath(name, detail) {
   return parts.length ? n + '/' + parts.join('/') : n;
 }
 
+export function publicTitle(pathname) {
+  const p = String(pathname || '/');
+  if (p === '/' || p === '') return 'UsedGlass.ca: used camera and lens prices in Canada';
+  if (p.startsWith('/kit')) return 'Shared camera kit · UsedGlass.ca';
+  if (p.startsWith('/my')) return 'My kit · UsedGlass.ca';
+  if (p.startsWith('/model/')) return 'Model page · UsedGlass.ca';
+  if (p.startsWith('/models')) return 'Model index · UsedGlass.ca';
+  if (p.startsWith('/deals')) return 'Deals · UsedGlass.ca';
+  if (p.startsWith('/new')) return 'New listings · UsedGlass.ca';
+  if (p.startsWith('/drops')) return 'Price drops · UsedGlass.ca';
+  if (p.startsWith('/vintage')) return 'Vintage finds · UsedGlass.ca';
+  if (p.startsWith('/adapt')) return 'Adapter checker · UsedGlass.ca';
+  if (p.startsWith('/compare')) return 'Compare bodies · UsedGlass.ca';
+  if (p.startsWith('/currency')) return 'Currency watch · UsedGlass.ca';
+  if (p.startsWith('/dealers')) return 'Dealers · UsedGlass.ca';
+  if (p.startsWith('/rebates')) return 'Rebates · UsedGlass.ca';
+  if (p.startsWith('/events')) return 'Events · UsedGlass.ca';
+  if (p.startsWith('/reports')) return 'Price reports · UsedGlass.ca';
+  if (p.startsWith('/newsletter')) return 'Newsletter · UsedGlass.ca';
+  if (p.startsWith('/privacy')) return 'Privacy policy · UsedGlass.ca';
+  if (p.startsWith('/terms')) return 'Terms of use · UsedGlass.ca';
+  if (p.startsWith('/about')) return 'About · UsedGlass.ca';
+  return 'UsedGlass.ca';
+}
+
 export function outboundPayloadSafe(payload, secrets) {
   const s = typeof payload === 'string' ? payload : JSON.stringify(payload);
   return !(secrets || []).some((item) => item && s.includes(item));
@@ -205,7 +230,7 @@ export function initAnalytics(opts = {}) {
       state.pageSent = true;
       send({
         path: loc.pathname || '/',
-        title: doc.title || 'UsedGlass.ca',
+        title: publicTitle(loc.pathname),
         referrer: initialCampaign || cleanReferrer(doc.referrer, loc.hostname),
       });
     }
