@@ -157,6 +157,7 @@ export function publicTitle(pathname) {
   if (p.startsWith('/model/')) return 'Model page · UsedGlass.ca';
   if (p.startsWith('/models')) return 'Model index · UsedGlass.ca';
   if (p.startsWith('/deals')) return 'Deals · UsedGlass.ca';
+  if (p.startsWith('/newsletter')) return 'Newsletter · UsedGlass.ca';
   if (p.startsWith('/new')) return 'New listings · UsedGlass.ca';
   if (p.startsWith('/drops')) return 'Price drops · UsedGlass.ca';
   if (p.startsWith('/vintage')) return 'Vintage finds · UsedGlass.ca';
@@ -167,7 +168,6 @@ export function publicTitle(pathname) {
   if (p.startsWith('/rebates')) return 'Rebates · UsedGlass.ca';
   if (p.startsWith('/events')) return 'Events · UsedGlass.ca';
   if (p.startsWith('/reports')) return 'Price reports · UsedGlass.ca';
-  if (p.startsWith('/newsletter')) return 'Newsletter · UsedGlass.ca';
   if (p.startsWith('/privacy')) return 'Privacy policy · UsedGlass.ca';
   if (p.startsWith('/terms')) return 'Terms of use · UsedGlass.ca';
   if (p.startsWith('/about')) return 'About · UsedGlass.ca';

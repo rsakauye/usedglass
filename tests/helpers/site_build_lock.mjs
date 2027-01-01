@@ -3,8 +3,6 @@
 // write to different output folders.
 // The lock lives in this checkout (site/.site-build.lock), not in a shared temp
 // folder, so two clones on one machine do not block each other.
-// usedglass #36 adds the same helper path and lock file. After both merge, keep
-// this one copy.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';

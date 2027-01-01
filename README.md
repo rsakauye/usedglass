@@ -101,7 +101,7 @@ Models without metadata use history only and say so. Deals are sorted by Deal Sc
 
 ```bash
 python -m unittest tests.test_normalize tests.test_alert tests.test_currency tests.test_builders tests.test_dealers tests.test_dropsfeed
-node --test tests/test_mykit.mjs tests/test_vintage.mjs tests/test_ebay_account_deletion.mjs
+node --test tests/test_mykit.mjs tests/test_vintage.mjs tests/test_ebay_account_deletion.mjs tests/test_rate_limit.mjs
 python -m scraper.run                 # all dealers; or: python -m scraper.run mcbain camtec
 cd site && npm ci && npm run dev      # reads ../data
 ```
@@ -129,6 +129,8 @@ on the Pages project (Workers & Pages → usedglass → Custom domains).
 
 Pages Function `site/functions/ebay/account-deletion.js` serves `https://usedglass.ca/ebay/account-deletion`
 (route included in `site/public/_routes.json`). eBay's docs: [Marketplace Account Deletion](https://developer.ebay.com/marketplace-account-deletion).
+`site/functions/ebay/_middleware.js` applies a generous rate limit before the handler runs. The webhook is not
+challenged. Signature verification is unchanged.
 
 GET with `?challenge_code=` returns `200` and `{"challengeResponse":"<sha256 hex>"}`. The hash is SHA-256 of
 `challengeCode + verificationToken + endpoint` in that order. POST is answered with `204` immediately. Signature
@@ -163,9 +165,34 @@ After the variables are saved and this branch is merged (the daily workflow depl
 ## Event submissions (/events/#submit)
 The form posts to the Pages Function `site/functions/api/event.js`, which verifies Cloudflare Turnstile on the server,
 rate-limits to 5 per hour per hashed IP, and stores each entry in the KV namespace `UG_EVENTS` under `pending:<time>:<id>`.
-Nothing is published automatically: copy approved events into `data/events.json` by hand, then delete the KV entry.
-Entries expire on their own 90 days after the event (privacy policy). Pages project bindings: `UG_EVENTS` (KV) and
-`TURNSTILE_SECRET` (encrypted). The Turnstile site key (public) is in `site/src/pages/events.astro`.
+`site/functions/api/_middleware.js` also rate-limits `/api/*` before Turnstile or KV, so automated traffic cannot
+burn KV writes. Allowances are generous: 60 form requests per minute per hashed IP, and 240 per minute across the
+site in each Cloudflare location. Nothing is published automatically: copy approved events into `data/events.json` by
+hand, then delete the KV entry. Entries expire on their own 90 days after the event (privacy policy). Pages project
+bindings: `UG_EVENTS` (KV), `TURNSTILE_SECRET` (encrypted), and `UG_RATE_LIMIT` (service binding to the
+`usedglass-rate-limit` Worker). The Turnstile site key (public) is in `site/src/pages/events.astro`.
+
+## Rate limiting for reliability
+Pages Functions cannot attach a Workers Rate Limiting binding. The Worker in `workers/rate-limit/` holds those
+bindings. Pages Functions call it through the `UG_RATE_LIMIT` service binding. Limits:
+
+| Route | Allowance |
+|---|---|
+| `POST /api/event` | 60 per minute per hashed IP, and 240 per minute site-wide in each Cloudflare location |
+| `/ebay/account-deletion` | 600 per minute for the webhook as a whole, so eBay retries and test notices still get through |
+| Other `/api/*` and `/ebay/*` | 120 per minute per hashed IP, for any later lookup endpoint |
+
+`robots.txt`, `sitemap.xml`, and the rest of the static site are outside `_routes.json`, so crawlers never hit
+these checks. If the service binding is missing, the functions fail open and keep serving.
+
+Deploy needs two extra steps after this change is merged. This repo does not create them:
+
+1. Deploy the Worker: `npx wrangler deploy --config workers/rate-limit/wrangler.jsonc`. The daily workflow token
+   is documented as Pages edit; Worker deploy needs Workers Scripts edit as well.
+2. On the Pages project `usedglass`, add a service binding named `UG_RATE_LIMIT` to the `usedglass-rate-limit`
+   Worker, for production. Then redeploy Pages.
+
+The Worker is not published on `workers.dev`.
 
 Review: `scripts/events-pending.sh` lists pending entries; `scripts/events-pending.sh delete <key>` removes one
 (needs `npx wrangler login` or a `CLOUDFLARE_API_TOKEN` with Workers KV Storage edit).

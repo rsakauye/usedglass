@@ -1,5 +1,6 @@
 // POST /api/event: event submissions from /events/. Verifies Turnstile on the server, rate-limits by a
 // hashed IP (hash only, kept 1 hour), and stores the entry in KV under "pending:" for manual review.
+// A separate request-rate check in api/_middleware.js runs first, before Turnstile or KV.
 // Nothing is ever published automatically. Entries expire 90 days after the event (privacy policy).
 const LIM = { org: 100, email: 200, title: 140, when: 60, venue: 140, city: 80, url: 500, desc: 2000 };
 const MAX_PER_HOUR = 5;

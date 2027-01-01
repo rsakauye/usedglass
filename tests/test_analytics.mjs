@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import vm from 'node:vm';
+import { spawn } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import {
   shouldSkip,
@@ -378,6 +379,8 @@ test('shared kit view sends a fixed public title and no sharer or kit name', () 
   assert.equal(blob.includes('Russ'), false);
   assert.equal(blob.includes('Wedding'), false);
   assert.equal(publicTitle('/kit/'), 'Shared camera kit · UsedGlass.ca');
+  assert.equal(publicTitle('/newsletter/'), 'Newsletter · UsedGlass.ca');
+  assert.equal(publicTitle('/new/'), 'New listings · UsedGlass.ca');
   assert.equal(fs.readFileSync(path.join(SITE, 'src', 'lib', 'analytics.js'), 'utf8').includes('doc.title'), false);
 });
 
@@ -405,6 +408,26 @@ test('site build lock is per checkout and clears a stale pid', () => {
   assert.equal(ran, true);
   assert.equal(fs.existsSync(lock), false);
   assert.equal(fs.readFileSync(path.join(ROOT, 'tests', 'helpers', 'site_build_lock.mjs'), 'utf8').includes("site', '.site-build.lock'"), true);
+});
+
+test('site build lock waits on an unreadable holder', async () => {
+  const lock = path.join(SITE, '.site-build-lock-unreadable');
+  fs.writeFileSync(lock, '');
+  const helper = path.join(ROOT, 'tests', 'helpers', 'site_build_lock.mjs');
+  const child = spawn(process.execPath, ['--input-type=module', '-e', `
+    import { withSiteBuildLock } from ${JSON.stringify(helper)};
+    withSiteBuildLock(() => {}, ${JSON.stringify(lock)});
+  `], { stdio: 'ignore' });
+  const exited = new Promise((resolve, reject) => {
+    child.on('exit', resolve);
+    child.on('error', reject);
+  });
+  await new Promise((resolve) => setTimeout(resolve, 500));
+  assert.equal(child.exitCode, null, 'waiter should still be blocked on an unreadable lock');
+  assert.equal(fs.existsSync(lock), true);
+  fs.unlinkSync(lock);
+  assert.equal(await exited, 0);
+  assert.equal(fs.existsSync(lock), false);
 });
 
 test('analytics component loads only when the site code is set', () => {
