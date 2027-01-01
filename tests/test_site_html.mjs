@@ -37,7 +37,7 @@ function ensureBuild() {
       || newestMtime(path.join(SITE, 'src')) > fs.statSync(sitemapNow).mtimeMs
       || newestMtime(path.join(ROOT, 'data')) > fs.statSync(sitemapNow).mtimeMs;
     if (!stillStale) return;
-    if (!fs.existsSync(path.join(SITE, 'node_modules', 'astro'))) {
+    if (!fs.existsSync(path.join(SITE, 'node_modules', '.bin', 'astro'))) {
       execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
     }
     execFileSync('npm', ['run', 'build'], {

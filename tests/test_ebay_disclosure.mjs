@@ -67,9 +67,10 @@ function ensureBuild() {
       || newestMtime(path.join(SITE, 'src')) > fs.statSync(BUILT).mtimeMs
       || newestMtime(path.join(ROOT, 'data')) > fs.statSync(BUILT).mtimeMs;
     if (!stillStale) return;
-    if (!fs.existsSync(path.join(SITE, 'node_modules', 'astro'))) execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
+    const astroBin = path.join(SITE, 'node_modules', '.bin', 'astro');
+    if (!fs.existsSync(astroBin)) execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
     fs.rmSync(OUT, { recursive: true, force: true });
-    execFileSync(path.join(SITE, 'node_modules', '.bin', 'astro'), ['build', '--outDir', OUT], {
+    execFileSync(astroBin, ['build', '--outDir', OUT], {
       cwd: SITE,
       stdio: 'inherit',
       env: { ...process.env, SITE_URL: ORIGIN, BASE_PATH: '/', PUBLIC_AMAZON_TAG: process.env.PUBLIC_AMAZON_TAG || 'usedglass-20' },

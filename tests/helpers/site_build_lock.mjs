@@ -10,7 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
-const LOCK = path.join(ROOT, 'site', '.site-build.lock');
+export const SITE_BUILD_LOCK = path.join(ROOT, 'site', '.site-build.lock');
 const WAIT_MS = 120000;
 const STALE_MS = 180000;
 
@@ -24,37 +24,40 @@ function pidAlive(pid) {
   }
 }
 
-function readLock() {
+function readLock(lockPath) {
   try {
-    const raw = fs.readFileSync(LOCK, 'utf8').trim();
+    const raw = fs.readFileSync(lockPath, 'utf8').trim();
+    if (!raw) return null;
     const [pidText, tsText] = raw.split(/\s+/);
-    return { pid: Number(pidText), ts: Number(tsText) || 0 };
+    const pid = Number(pidText);
+    if (!Number.isInteger(pid) || pid <= 0) return null;
+    return { pid, ts: Number(tsText) || 0 };
   } catch {
     return null;
   }
 }
 
-function lockIsStale() {
-  const info = readLock();
-  if (!info) return true;
+function lockIsStale(lockPath) {
+  if (!fs.existsSync(lockPath)) return false;
+  const info = readLock(lockPath);
+  // An unreadable or half-written lock is not stale. Deleting it would let two builds run.
+  if (!info) return false;
   if (info.ts && Date.now() - info.ts > STALE_MS) return true;
-  if (!pidAlive(info.pid)) return true;
-  return false;
+  return !pidAlive(info.pid);
 }
 
-function clearStaleLock() {
-  if (!fs.existsSync(LOCK)) return;
-  if (!lockIsStale()) return;
-  try { fs.unlinkSync(LOCK); } catch { /* another waiter may have cleared it */ }
+function clearStaleLock(lockPath) {
+  if (!lockIsStale(lockPath)) return;
+  try { fs.unlinkSync(lockPath); } catch { /* another waiter may have cleared it */ }
 }
 
-export function withSiteBuildLock(fn) {
+export function withSiteBuildLock(fn, lockPath = SITE_BUILD_LOCK) {
   const start = Date.now();
   for (;;) {
-    clearStaleLock();
+    clearStaleLock(lockPath);
     try {
-      fs.mkdirSync(path.dirname(LOCK), { recursive: true });
-      fs.writeFileSync(LOCK, process.pid + ' ' + Date.now(), { flag: 'wx' });
+      fs.mkdirSync(path.dirname(lockPath), { recursive: true });
+      fs.writeFileSync(lockPath, process.pid + ' ' + Date.now(), { flag: 'wx' });
       break;
     } catch (err) {
       if (err.code !== 'EEXIST') throw err;
@@ -66,8 +69,8 @@ export function withSiteBuildLock(fn) {
     return fn();
   } finally {
     try {
-      const info = readLock();
-      if (!info || info.pid === process.pid) fs.unlinkSync(LOCK);
+      const info = readLock(lockPath);
+      if (info && info.pid === process.pid) fs.unlinkSync(lockPath);
     } catch { /* the next waiter can recreate it */ }
   }
 }

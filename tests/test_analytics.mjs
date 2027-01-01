@@ -398,12 +398,13 @@ test('privacy page source describes GoatCounter and keeps the search promise', (
 });
 
 test('site build lock is per checkout and clears a stale pid', () => {
-  const lock = path.join(SITE, '.site-build.lock');
+  const lock = path.join(SITE, '.site-build-lock-test');
   fs.writeFileSync(lock, '999999 1');
   let ran = false;
-  withSiteBuildLock(() => { ran = true; });
+  withSiteBuildLock(() => { ran = true; }, lock);
   assert.equal(ran, true);
   assert.equal(fs.existsSync(lock), false);
+  assert.equal(fs.readFileSync(path.join(ROOT, 'tests', 'helpers', 'site_build_lock.mjs'), 'utf8').includes("site', '.site-build.lock'"), true);
 });
 
 test('analytics component loads only when the site code is set', () => {
