@@ -150,9 +150,35 @@ function addDealerName(names, dealerId, name) {
   names.add(name || dealerName(dealerId));
 }
 
+function monthBounds(ym) {
+  const start = `${ym}-01`;
+  const endDate = new Date(`${ym}-01T12:00:00Z`);
+  endDate.setUTCMonth(endDate.getUTCMonth() + 1);
+  endDate.setUTCDate(0);
+  return { start, end: endDate.toISOString().slice(0, 10) };
+}
+
+function dayStamp(value) {
+  if (typeof value !== 'string' || value.length < 10) return null;
+  const day = value.slice(0, 10);
+  return ISO_DAY.test(day) ? day : null;
+}
+
+// A current listing counts for a month when its observed dates overlap that month.
+function listingOverlapsMonth(listing, ym) {
+  if (!listing) return false;
+  const { start, end } = monthBounds(ym);
+  const first = dayStamp(listing.first_seen) || dayStamp(listing.fetched_at) || dayStamp(listing.last_ok_fetch);
+  const last = dayStamp(listing.last_ok_fetch) || dayStamp(listing.fetched_at) || dayStamp(meta.date) || first;
+  if (!first || !last) return false;
+  return first <= end && last >= start;
+}
+
 // Dealers with a mapped listing for these models on a snapshot day in this month.
 // Snapshot files are used only to name dealers, never as the price source.
-// If this checkout has no snapshot files for the month, fall back to the permanent listing map.
+// If this checkout has no snapshot files for the month, keep only dealers whose
+// current listing for those models overlaps the month. Mapped ids with no dated
+// listing are left out, so an active dealer with no listing that month is not named.
 function dealersForMonth(ym, keys) {
   const { listingMap, byId } = load();
   const wanted = new Set(keys);
@@ -176,14 +202,25 @@ function dealersForMonth(ym, keys) {
     return names;
   }
   for (const listing of listings) {
-    if (wanted.has(listing.model_key)) addDealerName(names, listing.dealer_id || dealerIdFromListingId(listing.id), listing.dealer);
+    const mk = listing.model_key || listingMap[listing.id];
+    if (!wanted.has(mk) || !listingOverlapsMonth(listing, ym)) continue;
+    addDealerName(names, listing.dealer_id || dealerIdFromListingId(listing.id), listing.dealer);
   }
-  for (const [id, mk] of Object.entries(listingMap)) {
-    if (!wanted.has(mk)) continue;
-    const dealerId = dealerIdFromListingId(id);
-    addDealerName(names, dealerId, byId[id]?.dealer || dealerName(dealerId));
-  }
+  names.scopedToMonth = true;
   return names;
+}
+
+function peakDailyListings(byModel, inMonth) {
+  let peak = 0;
+  for (const date of inMonth) {
+    let total = 0;
+    for (const series of byModel.values()) {
+      const hit = series.find((d) => d.date === date);
+      if (hit) total += hit.stats.listing_count;
+    }
+    if (total > peak) peak = total;
+  }
+  return peak;
 }
 
 function build(ym, topic) {
@@ -241,7 +278,7 @@ function build(ym, topic) {
     from: inMonth[0], to: lastDay, fromLabel: dayLabel(inMonth[0]), toLabel: dayLabel(lastDay), daysCount: inMonth.length,
     complete: ym < (Object.keys(days).sort().at(-1) || lastDay).slice(0, 7),
     totals: {
-      listings: rows.reduce((s, r) => s + r.listings, 0),
+      listings: peakDailyListings(byModel, inMonth),
       models: rows.length,
       dealers: dealerNames.length,
       onSaleNow: rows.reduce((s, r) => s + r.onSaleNow, 0),

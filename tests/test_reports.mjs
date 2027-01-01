@@ -32,6 +32,7 @@ function dealerInfo() {
   return {
     beauphoto: { name: 'Beau Photo' },
     camtec: { name: 'Camtec Photo' },
+    thecamerastore: { name: 'The Camera Store' },
     ebay: { name: 'eBay (Canadian sellers)' },
     mcbain: { name: 'McBain Camera', paused: 'paused (site unavailable)' },
     plotcamera: { name: 'Plot Camera', paused: 'paused (source paused)' },
@@ -79,6 +80,8 @@ function makeFixture({ liveHistory, seedHistory, snapshots, state, listings, lis
       model_name: 'Fujifilm X-T5',
       price_cad: 2100,
       url: 'https://example.test/xt5',
+      first_seen: metaDate || '2027-01-01',
+      last_ok_fetch: `${metaDate || '2027-01-01'}T12:00:00+00:00`,
     },
   ]);
   writeJson(path.join(data, 'state.json'), state || {
@@ -466,6 +469,114 @@ test('dealer lists only include dealers with mapped listings in that month', () 
   assert.equal(byMonth['2026-11'].dealers.includes('Camtec Photo'), false);
   assert.equal(byMonth['2026-12'].dealers.includes('Beau Photo'), false);
   assert.equal(JSON.stringify(reports).includes('McBain Camera'), false);
+});
+
+test('report total listings is the highest daily total, not the sum of model peaks', () => {
+  const fx = makeFixture({
+    liveHistory: {
+      days: {
+        '2026-12-10': {
+          'camera-fujifilm-xt5': historyRow(1800, 1700, 1900, 3, 1),
+          'camera-fujifilm-xt4': historyRow(1500, 1400, 1600, 1, 1),
+        },
+        '2026-12-11': {
+          'camera-fujifilm-xt5': historyRow(1800, 1700, 1900, 1, 1),
+          'camera-fujifilm-xt4': historyRow(1500, 1400, 1600, 3, 1),
+        },
+      },
+    },
+    listingMap: {
+      listings: {
+        'beauphoto-aaaaaaaaaa': 'camera-fujifilm-xt5',
+        'camtec-eeeeeeeeee': 'camera-fujifilm-xt4',
+      },
+    },
+    metaDate: '2026-12-11',
+  });
+  writeJson(path.join(fx.data, 'models.json'), {
+    'camera-fujifilm-xt5': { key: 'camera-fujifilm-xt5', name: 'Fujifilm X-T5', listing_ids: ['beauphoto-aaaaaaaaaa'] },
+    'camera-fujifilm-xt4': { key: 'camera-fujifilm-xt4', name: 'Fujifilm X-T4', listing_ids: ['camtec-eeeeeeeeee'] },
+  });
+  const reports = loadReports(fx.data, fx.seed);
+  assert.equal(reports.length, 1);
+  const r = reports[0];
+  const peakSum = r.rows.reduce((sum, row) => sum + row.listings, 0);
+  assert.equal(peakSum, 6);
+  assert.equal(r.totals.listings, 4);
+  assert.notEqual(r.totals.listings, peakSum);
+});
+
+test('when monthly snapshots are missing, dealer fallback keeps only dealers with a listing that month', () => {
+  const fx = makeFixture({
+    listings: [
+      {
+        id: 'beauphoto-aaaaaaaaaa',
+        dealer_id: 'beauphoto',
+        dealer: 'Beau Photo',
+        title: 'Fujifilm X-T5 body',
+        model_key: 'camera-fujifilm-xt5',
+        model_name: 'Fujifilm X-T5',
+        price_cad: 1800,
+        first_seen: '2026-12-04',
+        last_ok_fetch: '2026-12-20T12:00:00+00:00',
+      },
+      {
+        id: 'camtec-eeeeeeeeee',
+        dealer_id: 'camtec',
+        dealer: 'Camtec Photo',
+        title: 'Fujifilm X-T5 body',
+        model_key: 'camera-fujifilm-xt5',
+        model_name: 'Fujifilm X-T5',
+        price_cad: 1750,
+        first_seen: '2026-11-02',
+        last_ok_fetch: '2026-11-28T12:00:00+00:00',
+      },
+      {
+        id: 'thecamerastore-dddddddddd',
+        dealer_id: 'thecamerastore',
+        dealer: 'The Camera Store',
+        title: 'Fujifilm X-T4 body',
+        model_key: 'camera-fujifilm-xt4',
+        model_name: 'Fujifilm X-T4',
+        price_cad: 1500,
+        first_seen: '2026-12-08',
+        last_ok_fetch: '2026-12-20T12:00:00+00:00',
+      },
+      {
+        id: 'mcbain-bbbbbbbbbb',
+        dealer_id: 'mcbain',
+        dealer: 'McBain Camera',
+        title: 'Fujifilm X-T5 body',
+        model_key: 'camera-fujifilm-xt5',
+        model_name: 'Fujifilm X-T5',
+        price_cad: 900,
+        first_seen: '2026-12-04',
+        last_ok_fetch: '2026-12-20T12:00:00+00:00',
+      },
+    ],
+    liveHistory: {
+      days: {
+        '2026-12-20': { 'camera-fujifilm-xt5': historyRow(1800, 1700, 1900, 2, 1) },
+      },
+    },
+    listingMap: {
+      listings: {
+        'beauphoto-aaaaaaaaaa': 'camera-fujifilm-xt5',
+        'camtec-eeeeeeeeee': 'camera-fujifilm-xt5',
+        'thecamerastore-dddddddddd': 'camera-fujifilm-xt4',
+        'mcbain-bbbbbbbbbb': 'camera-fujifilm-xt5',
+        'ebay-ffffffffff': 'camera-fujifilm-xt5',
+      },
+    },
+    metaDate: '2026-12-20',
+  });
+  const reports = loadReports(fx.data, fx.seed);
+  assert.equal(reports.length, 1);
+  assert.deepEqual(reports[0].dealers, ['Beau Photo']);
+  assert.equal(reports[0].dealers.includes('Camtec Photo'), false);
+  assert.equal(reports[0].dealers.includes('The Camera Store'), false);
+  assert.equal(reports[0].dealers.includes('eBay (Canadian sellers)'), false);
+  assert.equal(JSON.stringify(reports[0]).includes('McBain Camera'), false);
 });
 
 test('report methodology describes peak daily listing counts and removed outlier filters', () => {

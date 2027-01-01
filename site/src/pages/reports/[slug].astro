@@ -9,13 +9,13 @@ const { r } = Astro.props;
 const top = r.rows.filter((x) => x.listings >= 2).slice(0, 3);
 const pct = (v) => Math.round(v * -100) + '%';
 const dealerSites = Object.values(meta.dealer_info || {}).filter((d) => r.dealers.includes(d.name));
-const description = `What used ${r.topic.noun} cost at Canadian dealers in ${r.month}: median, low and high prices for ${r.totals.models} models across ${r.totals.listings} listings, plus the biggest price drops.`;
+const description = `What used ${r.topic.noun} cost at Canadian dealers in ${r.month}: median, low and high prices for ${r.totals.models} models, with a peak of ${r.totals.listings} listings on one day, plus the biggest price drops.`;
 ---
 <Base title={r.title} crumb={`${r.topic.brand} ${r.month}`} breadcrumbs={[['Price reports', 'reports/']]} ogType="article"
   description={description} jsonld={reportJsonLd(r, description)}>
   <p class="muted kicker"><a href={u('reports/')}>Price reports</a> › {r.month}</p>
   <h1>{r.title}</h1>
-  <p class="lede">Across <b>{r.totals.models}</b> models, the highest single-day count of used {r.topic.noun} was <b>{r.totals.listings}</b>, at <b>{r.totals.dealers}</b> Canadian dealers between {r.fromLabel} and {r.toLabel}. {r.totals.onSaleNow} were still for sale on {r.toLabel}.</p>
+  <p class="lede">Across <b>{r.totals.models}</b> models, the highest single-day count of used {r.topic.noun} was <b>{r.totals.listings}</b>{r.totals.dealers ? <>, at <b>{r.totals.dealers}</b> Canadian dealers</> : ''} between {r.fromLabel} and {r.toLabel}. {r.totals.onSaleNow} were still for sale on {r.toLabel}.</p>
   {!r.complete && <p class="card note">📅 <b>Month in progress.</b> This report updates every day until the end of {r.month}. It covers {r.daysCount} day{r.daysCount === 1 ? '' : 's'} of tracking so far, so treat early numbers as a snapshot rather than a trend.</p>}
 
   {top.length > 0 && (
@@ -55,7 +55,7 @@ const description = `What used ${r.topic.noun} cost at Canadian dealers in ${r.m
   <h2>How we made this report</h2>
   <ul class="method">
     <li>Data window: {r.fromLabel} to {r.toLabel} ({r.daysCount} daily check{r.daysCount === 1 ? '' : 's'}).</li>
-    <li>Sources: {r.dealersScopedToMonth ? "dealers with a mapped listing for these models on a recorded day in this month" : "dealers mapped to these models in the permanent listing map"}: {r.dealers.join(', ')}. Paused dealers are left out.</li>
+    <li>Sources: {r.dealers.length ? `dealers with a mapped listing for these models on a recorded day in this month: ${r.dealers.join(', ')}` : 'dealer names are listed when a dated listing for these models is available for this month'}. Paused dealers are left out.</li>
     <li>Prices are in Canadian dollars, before tax and shipping, as the dealer listed them. Each figure is a daily per-model summary: median, low, high, and listing count.</li>
     <li>Bodies only. Kits with a lens are included under the body model, which can raise the high price.</li>
     <li>We skip a model on a day when its median is under $150. The older listing-level filters for mismatched titles and prices under 30% of the model's median are no longer applied, because this report now reads daily per-model summaries rather than individual listings.</li>
