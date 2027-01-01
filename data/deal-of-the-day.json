@@ -1838,29 +1838,21 @@
   "date": "2026-12-31"
  },
  {
-  "type": "listing",
-  "id": "ebay-d4697141a9",
-  "title": "Nikon FM 35mm Film SLR Body Chrome Parts/ Repair Ship From Canada",
-  "dealer": "eBay (Canadian sellers)",
-  "url": "https://www.ebay.ca/itm/128281283287?hash=item1dde290ad7%3Ag%3ABvYAAeSwX81rN%7EZ3&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-  "price_cad": 125.0,
-  "comp_median": 237.0,
-  "comps": 10,
-  "model_key": "camera-nikon-fm",
-  "model_name": "Nikon FM",
-  "condition": null,
+  "type": "currency_gap",
+  "id": "gap-camera-leica-q3-eBay US seller",
+  "title": "Leica Q3 from eBay US seller (US)",
+  "dealer": "eBay US seller",
+  "url": "https://www.ebay.com/itm/800387827859?_skw=Leica+Q3&hash=itemba5ad50893:g:P-MAAeSwmaVqYIll",
+  "price_cad": 81.02,
+  "model_key": "camera-leica-q3",
+  "model_name": "Leica Q3",
   "reasons": [
-   "47% below the median of 10 comparable listings"
+   "estimated landed cost $81 vs $10,365 at The Camera Store (estimate: shipping, brokerage and GST included; HST provinces pay more)"
   ],
-  "score": 65.3,
-  "is_new": true,
-  "deal_score": 100,
-  "score_why": [
-   "47% below the median of 10 comparable listings",
-   "no release-date or successor data for this model yet, so the score uses price history only"
-  ],
-  "score_basis": "history only (no model metadata yet)",
-  "fetched_at": "2027-01-01T19:07:04+00:00",
+  "score": 0,
+  "deal_score": null,
+  "is_new": false,
+  "fetched_at": "2027-01-01T19:13:07+00:00",
   "date": "2027-01-01"
  }
 ]

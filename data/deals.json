@@ -1,30 +1,22 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T19:07:04+00:00",
+ "generated_at": "2027-01-01T19:13:07+00:00",
  "deal_of_the_day": {
-  "type": "listing",
-  "id": "ebay-d4697141a9",
-  "title": "Nikon FM 35mm Film SLR Body Chrome Parts/ Repair Ship From Canada",
-  "dealer": "eBay (Canadian sellers)",
-  "url": "https://www.ebay.ca/itm/128281283287?hash=item1dde290ad7%3Ag%3ABvYAAeSwX81rN%7EZ3&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-  "price_cad": 125.0,
-  "comp_median": 237.0,
-  "comps": 10,
-  "model_key": "camera-nikon-fm",
-  "model_name": "Nikon FM",
-  "condition": null,
+  "type": "currency_gap",
+  "id": "gap-camera-leica-q3-eBay US seller",
+  "title": "Leica Q3 from eBay US seller (US)",
+  "dealer": "eBay US seller",
+  "url": "https://www.ebay.com/itm/800387827859?_skw=Leica+Q3&hash=itemba5ad50893:g:P-MAAeSwmaVqYIll",
+  "price_cad": 81.02,
+  "model_key": "camera-leica-q3",
+  "model_name": "Leica Q3",
   "reasons": [
-   "47% below the median of 10 comparable listings"
+   "estimated landed cost $81 vs $10,365 at The Camera Store (estimate: shipping, brokerage and GST included; HST provinces pay more)"
   ],
-  "score": 65.3,
-  "is_new": true,
-  "deal_score": 100,
-  "score_why": [
-   "47% below the median of 10 comparable listings",
-   "no release-date or successor data for this model yet, so the score uses price history only"
-  ],
-  "score_basis": "history only (no model metadata yet)",
-  "fetched_at": "2027-01-01T19:07:04+00:00"
+  "score": 0,
+  "deal_score": null,
+  "is_new": false,
+  "fetched_at": "2027-01-01T19:13:07+00:00"
  },
  "deals": [
   {
@@ -42,7 +34,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -59,7 +51,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -76,7 +68,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -93,7 +85,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -110,7 +102,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -127,7 +119,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -144,7 +136,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -161,7 +153,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -178,7 +170,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "currency_gap",
@@ -195,7 +187,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -220,7 +212,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -245,7 +237,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -270,7 +262,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -295,7 +287,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -320,7 +312,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -345,32 +337,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-d4697141a9",
-   "title": "Nikon FM 35mm Film SLR Body Chrome Parts/ Repair Ship From Canada",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/128281283287?hash=item1dde290ad7%3Ag%3ABvYAAeSwX81rN%7EZ3&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 125.0,
-   "comp_median": 237.0,
-   "comps": 10,
-   "model_key": "camera-nikon-fm",
-   "model_name": "Nikon FM",
-   "condition": null,
-   "reasons": [
-    "47% below the median of 10 comparable listings"
-   ],
-   "score": 65.3,
-   "is_new": true,
-   "deal_score": 100,
-   "score_why": [
-    "47% below the median of 10 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -395,7 +362,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -420,7 +387,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -446,7 +413,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -471,7 +438,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -496,7 +463,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -521,7 +488,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -546,7 +513,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -571,7 +538,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -596,7 +563,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -621,7 +588,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -647,7 +614,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -672,7 +639,32 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-d4697141a9",
+   "title": "Nikon FM 35mm Film SLR Body Chrome Parts/ Repair Ship From Canada",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/128281283287?hash=item1dde290ad7%3Ag%3ABvYAAeSwX81rN%7EZ3&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 125.0,
+   "comp_median": 237.0,
+   "comps": 10,
+   "model_key": "camera-nikon-fm",
+   "model_name": "Nikon FM",
+   "condition": null,
+   "reasons": [
+    "47% below the median of 10 comparable listings"
+   ],
+   "score": 57.3,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "47% below the median of 10 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -697,7 +689,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -722,7 +714,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -747,7 +739,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -772,32 +764,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-0ae4a35523",
-   "title": "Nikon FM 35mm Film SLR Body Black Parts/ Repair Ship From Canada",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/128281280473?hash=item1dde28ffd9%3Ag%3A7-YAAeSwwKRrN%7EWR&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 149.0,
-   "comp_median": 237.0,
-   "comps": 10,
-   "model_key": "camera-nikon-fm",
-   "model_name": "Nikon FM",
-   "condition": null,
-   "reasons": [
-    "37% below the median of 10 comparable listings"
-   ],
-   "score": 55.1,
-   "is_new": true,
-   "deal_score": 100,
-   "score_why": [
-    "37% below the median of 10 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -822,7 +789,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -847,7 +814,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -872,7 +839,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -897,7 +864,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -922,7 +889,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -947,7 +914,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -972,7 +939,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -997,7 +964,32 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-0ae4a35523",
+   "title": "Nikon FM 35mm Film SLR Body Black Parts/ Repair Ship From Canada",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/128281280473?hash=item1dde28ffd9%3Ag%3A7-YAAeSwwKRrN%7EWR&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 149.0,
+   "comp_median": 237.0,
+   "comps": 10,
+   "model_key": "camera-nikon-fm",
+   "model_name": "Nikon FM",
+   "condition": null,
+   "reasons": [
+    "37% below the median of 10 comparable listings"
+   ],
+   "score": 47.1,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "37% below the median of 10 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1022,7 +1014,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1047,7 +1039,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1072,7 +1064,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1097,7 +1089,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1122,7 +1114,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1147,7 +1139,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1172,7 +1164,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1197,7 +1189,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1222,7 +1214,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1247,7 +1239,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1272,7 +1264,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1298,7 +1290,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1323,7 +1315,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1348,7 +1340,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1373,32 +1365,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-c77b50f8e3",
-   "title": "Canon PowerShot SD300 Digital ELPH Silver Compact Camera",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/206804382000?hash=item3026807130%3Ag%3AnVEAAeSwV-JrN6Vc&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 130.53,
-   "comp_median": 189.0,
-   "comps": 3,
-   "model_key": "camera-canon-powershotsd300",
-   "model_name": "Canon POWERSHOTSD300",
-   "condition": null,
-   "reasons": [
-    "31% below the median of 3 comparable listings"
-   ],
-   "score": 41.9,
-   "is_new": true,
-   "deal_score": 100,
-   "score_why": [
-    "31% below the median of 3 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1423,7 +1390,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1448,7 +1415,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1473,7 +1440,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1499,7 +1466,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1524,7 +1491,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1549,7 +1516,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1574,7 +1541,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1599,7 +1566,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1624,7 +1591,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1650,7 +1617,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1675,7 +1642,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1700,7 +1667,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1725,7 +1692,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1750,7 +1717,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1775,7 +1742,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1800,7 +1767,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1825,7 +1792,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1850,7 +1817,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1875,7 +1842,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1900,7 +1867,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1926,7 +1893,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1951,7 +1918,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -1976,7 +1943,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2001,7 +1968,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2026,7 +1993,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2051,7 +2018,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2076,7 +2043,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2101,7 +2068,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2126,7 +2093,32 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-c77b50f8e3",
+   "title": "Canon PowerShot SD300 Digital ELPH Silver Compact Camera",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/206804382000?hash=item3026807130%3Ag%3AnVEAAeSwV-JrN6Vc&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 130.53,
+   "comp_median": 189.0,
+   "comps": 3,
+   "model_key": "camera-canon-powershotsd300",
+   "model_name": "Canon POWERSHOTSD300",
+   "condition": null,
+   "reasons": [
+    "31% below the median of 3 comparable listings"
+   ],
+   "score": 33.9,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "31% below the median of 3 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2151,7 +2143,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2176,7 +2168,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2201,7 +2193,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2227,7 +2219,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2252,7 +2244,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2277,7 +2269,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2302,7 +2294,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2329,7 +2321,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2356,7 +2348,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2382,7 +2374,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2409,7 +2401,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2434,7 +2426,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   },
   {
    "type": "listing",
@@ -2461,7 +2453,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T19:07:04+00:00"
+   "fetched_at": "2027-01-01T19:13:07+00:00"
   }
  ],
  "rules": {
