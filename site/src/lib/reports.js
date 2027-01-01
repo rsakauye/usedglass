@@ -14,6 +14,29 @@ const DATA_DIR = process.env.DATA_DIR || path.resolve(process.cwd(), '..', 'data
 const SEED_DIR = process.env.SEED_DIR || path.resolve(DATA_DIR, '..', 'data-seed');
 const readJson = (f, fb) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return fb; } };
 
+class ReportDataError extends Error {}
+
+// Live permanent files: missing is OK (seed fallback). Present but unreadable or malformed fails the build.
+function readLiveObject(file, label) {
+  if (!fs.existsSync(file)) return null;
+  let raw;
+  try {
+    raw = fs.readFileSync(file, 'utf8');
+  } catch (err) {
+    throw new ReportDataError(`${label} exists but cannot be read (${err.message}). Refusing to fall back to the seed.`);
+  }
+  let obj;
+  try {
+    obj = JSON.parse(raw);
+  } catch (err) {
+    throw new ReportDataError(`${label} exists but is not valid JSON (${err.message}). Refusing to fall back to the seed.`);
+  }
+  if (!obj || typeof obj !== 'object' || Array.isArray(obj)) {
+    throw new ReportDataError(`${label} exists but is not a JSON object. Refusing to fall back to the seed.`);
+  }
+  return obj;
+}
+
 // Which reports to publish each month. Add a line to add a report.
 export const REPORT_TOPICS = [
   { brand: 'Fujifilm', category: 'camera', slug: 'used-fujifilm-camera-prices', title: 'Used Fujifilm camera prices in Canada', noun: 'Fujifilm camera bodies' },
@@ -72,22 +95,30 @@ function daysFromBlob(blob) {
   return out;
 }
 
-// Seed first, then live permanent history. A date already in the live file wins, matching
-// the daily merge. Missing files are treated as empty so a first build still publishes reports.
+// Use the live permanent file when it exists. Fall back to the seed only when the live file is absent.
 function loadHistoryDays() {
-  const seed = daysFromBlob(readJson(path.join(SEED_DIR, 'model-history-backfill.json'), null));
-  const live = daysFromBlob(readJson(path.join(DATA_DIR, 'model-history.json'), null));
-  return { ...seed, ...live };
+  const livePath = path.join(DATA_DIR, 'model-history.json');
+  const live = readLiveObject(livePath, livePath);
+  if (live) {
+    if (!live.days || typeof live.days !== 'object' || Array.isArray(live.days)) {
+      throw new ReportDataError(`${livePath} exists but is missing a valid days object. Refusing to fall back to the seed.`);
+    }
+    return daysFromBlob(live);
+  }
+  return daysFromBlob(readJson(path.join(SEED_DIR, 'model-history-backfill.json'), null));
 }
 
 function loadListingMap() {
-  const live = readJson(path.join(DATA_DIR, 'listing-model-map.json'), null);
+  const livePath = path.join(DATA_DIR, 'listing-model-map.json');
+  const live = readLiveObject(livePath, livePath);
+  if (live) {
+    if (!live.listings || typeof live.listings !== 'object' || Array.isArray(live.listings)) {
+      throw new ReportDataError(`${livePath} exists but is missing a valid listings object. Refusing to fall back to the seed.`);
+    }
+    return live.listings;
+  }
   const seed = readJson(path.join(SEED_DIR, 'listing-model-map.json'), null);
-  const listingsMap = {
-    ...((seed && seed.listings) || {}),
-    ...((live && live.listings) || {}),
-  };
-  return listingsMap && typeof listingsMap === 'object' ? listingsMap : {};
+  return seed && seed.listings && typeof seed.listings === 'object' && !Array.isArray(seed.listings) ? seed.listings : {};
 }
 
 let cache = null;
@@ -114,44 +145,45 @@ function modelName(key, prefix, topic) {
   return pretty ? `${topic.brand} ${pretty}` : key;
 }
 
-function dealersForModels(keys) {
+function addDealerName(names, dealerId, name) {
+  if (!dealerId || isPausedDealer(dealerId, name)) return;
+  names.add(name || dealerName(dealerId));
+}
+
+// Dealers with a mapped listing for these models on a snapshot day in this month.
+// Snapshot files are used only to name dealers, never as the price source.
+// If this checkout has no snapshot files for the month, fall back to the permanent listing map.
+function dealersForMonth(ym, keys) {
   const { listingMap, byId } = load();
   const wanted = new Set(keys);
   const names = new Set();
-  const add = (dealerId, name) => {
-    if (!dealerId || isPausedDealer(dealerId, name)) return;
-    names.add(name || dealerName(dealerId));
-  };
+  const histDir = path.join(DATA_DIR, 'history');
+  let files = [];
+  try {
+    files = fs.readdirSync(histDir).filter((f) => f.startsWith(ym) && /^\d{4}-\d{2}-\d{2}\.json$/.test(f));
+  } catch {}
+  if (files.length) {
+    for (const file of files) {
+      const prices = (readJson(path.join(histDir, file), {}).prices) || {};
+      for (const id of Object.keys(prices)) {
+        const mk = listingMap[id] || byId[id]?.model_key;
+        if (!wanted.has(mk)) continue;
+        const dealerId = dealerIdFromListingId(id);
+        addDealerName(names, dealerId, byId[id]?.dealer || dealerName(dealerId));
+      }
+    }
+    names.scopedToMonth = true;
+    return names;
+  }
   for (const listing of listings) {
-    if (wanted.has(listing.model_key)) add(listing.dealer_id || dealerIdFromListingId(listing.id), listing.dealer);
+    if (wanted.has(listing.model_key)) addDealerName(names, listing.dealer_id || dealerIdFromListingId(listing.id), listing.dealer);
   }
   for (const [id, mk] of Object.entries(listingMap)) {
     if (!wanted.has(mk)) continue;
     const dealerId = dealerIdFromListingId(id);
-    add(dealerId, byId[id]?.dealer || dealerName(dealerId));
+    addDealerName(names, dealerId, byId[id]?.dealer || dealerName(dealerId));
   }
   return names;
-}
-
-function dealerForModel(key) {
-  const { listingMap, byId } = load();
-  for (const listing of listings) {
-    if (listing.model_key !== key) continue;
-    const dealerId = listing.dealer_id || dealerIdFromListingId(listing.id);
-    if (!isPausedDealer(dealerId, listing.dealer)) return listing.dealer || dealerName(dealerId);
-  }
-  for (const [id, mk] of Object.entries(listingMap)) {
-    if (mk !== key) continue;
-    const dealerId = dealerIdFromListingId(id);
-    const name = byId[id]?.dealer || dealerName(dealerId);
-    if (!isPausedDealer(dealerId, name)) return name;
-  }
-  return null;
-}
-
-function urlForModel(key) {
-  const hit = listings.find((l) => l.model_key === key && !isPausedDealer(l.dealer_id || dealerIdFromListingId(l.id), l.dealer));
-  return hit?.url || null;
 }
 
 function build(ym, topic) {
@@ -190,20 +222,19 @@ function build(ym, topic) {
       median: round(last.stats.median), low: round(low), high: round(high),
     });
     if (last.stats.median < first.stats.median) {
-      const dealer = dealerForModel(key);
-      if (dealer && !pausedNames.has(dealer)) {
-        drops.push({
-          key, name, hasPage: !!m, dealer,
-          from: first.stats.median, to: last.stats.median,
-          pct: (last.stats.median - first.stats.median) / first.stats.median,
-          onSale: last.date === lastDay, url: urlForModel(key),
-        });
-      }
+      drops.push({
+        key, name, hasPage: !!m,
+        from: first.stats.median, to: last.stats.median,
+        pct: (last.stats.median - first.stats.median) / first.stats.median,
+        onSale: last.date === lastDay,
+      });
     }
   }
   rows.sort((a, b) => b.listings - a.listings || (b.median || 0) - (a.median || 0) || a.name.localeCompare(b.name));
   drops.sort((a, b) => a.pct - b.pct);
-  const dealerNames = [...dealersForModels(rows.map((r) => r.key))].sort();
+  const dealerSet = dealersForMonth(ym, rows.map((r) => r.key));
+  const dealerNames = [...dealerSet].sort();
+  const dealersScopedToMonth = dealerSet.scopedToMonth === true;
   return {
     slug: `${ym}-${topic.slug}`, ym, month: monthLabel(ym), topic,
     title: `${topic.title}, ${monthLabel(ym)}`,
@@ -216,7 +247,7 @@ function build(ym, topic) {
       onSaleNow: rows.reduce((s, r) => s + r.onSaleNow, 0),
       excluded: 0,
     },
-    dealers: dealerNames, rows, drops: drops.slice(0, 10),
+    dealers: dealerNames, dealersScopedToMonth, rows, drops: drops.slice(0, 10),
   };
 }
 

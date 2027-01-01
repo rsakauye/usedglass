@@ -15,21 +15,21 @@ const description = `What used ${r.topic.noun} cost at Canadian dealers in ${r.m
   description={description} jsonld={reportJsonLd(r, description)}>
   <p class="muted kicker"><a href={u('reports/')}>Price reports</a> › {r.month}</p>
   <h1>{r.title}</h1>
-  <p class="lede">We tracked <b>{r.totals.listings}</b> used {r.topic.noun} across <b>{r.totals.models}</b> models at <b>{r.totals.dealers}</b> Canadian dealers between {r.fromLabel} and {r.toLabel}. {r.totals.onSaleNow} were still for sale on {r.toLabel}.</p>
+  <p class="lede">Across <b>{r.totals.models}</b> models, the highest single-day count of used {r.topic.noun} was <b>{r.totals.listings}</b>, at <b>{r.totals.dealers}</b> Canadian dealers between {r.fromLabel} and {r.toLabel}. {r.totals.onSaleNow} were still for sale on {r.toLabel}.</p>
   {!r.complete && <p class="card note">📅 <b>Month in progress.</b> This report updates every day until the end of {r.month}. It covers {r.daysCount} day{r.daysCount === 1 ? '' : 's'} of tracking so far, so treat early numbers as a snapshot rather than a trend.</p>}
 
   {top.length > 0 && (
     <>
       <h2>At a glance</h2>
       <ul class="glance">
-        {top.map((x) => <li><b>{x.name}</b>: median {money(x.median)} across {x.listings} listings (low {money(x.low)}, high {money(x.high)})</li>)}
-        {r.drops[0] && <li><b>Biggest drop</b>: a {r.drops[0].name} at {r.drops[0].dealer}, down {pct(r.drops[0].pct)} from {money(r.drops[0].from)} to {money(r.drops[0].to)}</li>}
+        {top.map((x) => <li><b>{x.name}</b>: median {money(x.median)} with a peak of {x.listings} listings on one day (low {money(x.low)}, high {money(x.high)})</li>)}
+        {r.drops[0] && <li><b>Biggest drop</b>: the {r.drops[0].name} median, down {pct(r.drops[0].pct)} from {money(r.drops[0].from)} to {money(r.drops[0].to)}</li>}
       </ul>
     </>
   )}
 
   <h2>Prices by model</h2>
-  <p class="muted">Median is the middle of each listing's latest price. Low and high are the lowest and highest prices any listing showed during the month. Condition varies, so check each listing.</p>
+  <p class="muted">Median is the model's median asking price on the last recorded day of the month. Low and high are the lowest and highest prices in the daily summaries. Listing counts are the peak number seen on a single day. Condition varies, so check each listing.</p>
   <div class="rgrid">
     {r.rows.map((x) => (
       <article class="card mrow">
@@ -38,7 +38,7 @@ const description = `What used ${r.topic.noun} cost at Canadian dealers in ${r.m
           <div><dt>Median</dt><dd>{money(x.median)}</dd></div>
           <div><dt>Low</dt><dd>{money(x.low)}</dd></div>
           <div><dt>High</dt><dd>{money(x.high)}</dd></div>
-          <div><dt>Listings</dt><dd>{x.listings}{x.onSaleNow !== x.listings ? ` (${x.onSaleNow} still for sale)` : ''}</dd></div>
+          <div><dt>Peak listings</dt><dd>{x.listings}{x.onSaleNow !== x.listings ? ` (${x.onSaleNow} still for sale)` : ''}</dd></div>
         </dl>
         {x.hasPage && x.onSaleNow > 0 && <p class="mlink"><a href={modelUrl(x.key)}>See today's listings →</a></p>}
       </article>
@@ -48,17 +48,17 @@ const description = `What used ${r.topic.noun} cost at Canadian dealers in ${r.m
   <h2 id="drops">Notable price drops</h2>
   {r.drops.length ? (
     <ul class="drops">
-      {r.drops.map((d) => <li>{d.hasPage ? <a href={modelUrl(d.key)}>{d.name}</a> : d.name} at {d.dealer}: {money(d.from)} → <b>{money(d.to)}</b> (down {pct(d.pct)}){d.onSale ? '' : ', since sold or removed'}</li>)}
+      {r.drops.map((d) => <li>{d.hasPage ? <a href={modelUrl(d.key)}>{d.name}</a> : d.name} median: {money(d.from)} → <b>{money(d.to)}</b> (down {pct(d.pct)}){d.onSale ? '' : ', no listings on the last recorded day'}</li>)}
     </ul>
-  ) : <p class="muted">No price drops yet this month. Dealers usually trim prices on listings that sit for a few weeks.</p>}
+  ) : <p class="muted">No model median drops yet this month.</p>}
 
   <h2>How we made this report</h2>
   <ul class="method">
     <li>Data window: {r.fromLabel} to {r.toLabel} ({r.daysCount} daily check{r.daysCount === 1 ? '' : 's'}).</li>
-    <li>Sources: the used listings on each dealer's own website, checked once a day: {r.dealers.join(', ')}.</li>
-    <li>Prices are in Canadian dollars, before tax and shipping, as the dealer listed them.</li>
+    <li>Sources: {r.dealersScopedToMonth ? "dealers with a mapped listing for these models on a recorded day in this month" : "dealers mapped to these models in the permanent listing map"}: {r.dealers.join(', ')}. Paused dealers are left out.</li>
+    <li>Prices are in Canadian dollars, before tax and shipping, as the dealer listed them. Each figure is a daily per-model summary: median, low, high, and listing count.</li>
     <li>Bodies only. Kits with a lens are included under the body model, which can raise the high price.</li>
-    <li>We leave out listings that look mismatched: lenses or accessories filed under a body name, anything under $150, and anything under 30% of the model's median.</li>
+    <li>We skip a model on a day when its median is under $150. The older listing-level filters for mismatched titles and prices under 30% of the model's median are no longer applied, because this report now reads daily per-model summaries rather than individual listings.</li>
     <li>We started tracking on October 17, 2026, so there's no month-over-month comparison yet.</li>
   </ul>
   <p class="muted">Prices change daily, so always confirm on the dealer's site. Shopping for a body? Check the <a href={u('deals/')}>flagged deals</a>, the <a href={u('drops/')}>latest price drops</a> or <a href={u('compare/')}>compare bodies</a>.</p>

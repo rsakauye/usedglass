@@ -95,18 +95,22 @@ function makeFixture({ liveHistory, seedHistory, snapshots, state, listings, lis
   return { dir, data, seed };
 }
 
-function loadReports(dataDir, seedDir) {
+function runReports(dataDir, seedDir) {
   const script = `
     process.env.DATA_DIR = ${JSON.stringify(dataDir)};
     process.env.SEED_DIR = ${JSON.stringify(seedDir)};
     const { getReports } = await import(${JSON.stringify(REPORTS)});
     process.stdout.write(JSON.stringify(getReports()));
   `;
-  const run = spawnSync(process.execPath, ['--input-type=module', '-e', script], {
+  return spawnSync(process.execPath, ['--input-type=module', '-e', script], {
     cwd: SITE,
     encoding: 'utf8',
     env: { ...process.env, DATA_DIR: dataDir, SEED_DIR: seedDir },
   });
+}
+
+function loadReports(dataDir, seedDir) {
+  const run = runReports(dataDir, seedDir);
   if (run.status !== 0) {
     throw new Error(`getReports failed (${run.status}): ${run.stderr || run.stdout}`);
   }
@@ -153,7 +157,7 @@ test('monthly reports read permanent per-model history, not pruned snapshots or 
   const src = fs.readFileSync(REPORTS, 'utf8');
   assert.match(src, /model-history\.json/);
   assert.equal(src.includes('state.json'), false, 'reports must not read pruned state.json');
-  assert.equal(/data\/history|HIST\b/.test(src), false, 'reports must not read short-lived daily snapshots');
+  assert.equal(src.includes('data/history'), false, 'reports must not price from short-lived daily snapshots');
 });
 
 test('paused dealers never appear in monthly report output', () => {
@@ -250,9 +254,18 @@ test('a month spanning the seed-to-live boundary around Dec 31 2026 and Jan 1 20
     listingMap: { listings: { 'beauphoto-aaaaaaaaaa': 'camera-fujifilm-xt5' } },
     metaDate: '2027-01-01',
   });
+  // Live file is present, so the report reads the live history only. Seed still
+  // supplies December days here because this fixture writes them into the live file too.
+  writeJson(path.join(fx.data, 'model-history.json'), {
+    days: {
+      '2026-12-30': { 'camera-fujifilm-xt5': historyRow(2000, 1900, 2100, 2, 1) },
+      '2026-12-31': { 'camera-fujifilm-xt5': historyRow(1950, 1850, 2050, 2, 1) },
+      '2027-01-01': { 'camera-fujifilm-xt5': historyRow(1880, 1800, 1960, 3, 2) },
+    },
+  });
   const reports = loadReports(fx.data, fx.seed);
   const byMonth = Object.fromEntries(reports.map((r) => [r.ym, r]));
-  assert.ok(byMonth['2026-12'], 'December report is built from seed days');
+  assert.ok(byMonth['2026-12'], 'December report is built from history days');
   assert.ok(byMonth['2027-01'], 'January report is built from the live day');
   assert.equal(byMonth['2026-12'].from, '2026-12-30');
   assert.equal(byMonth['2026-12'].to, '2026-12-31');
@@ -323,4 +336,142 @@ test('seed history is used when the live permanent file is not present yet', () 
   assert.equal(reports.length, 1);
   assert.equal(reports[0].rows[0].median, 1400);
   assert.notEqual(reports[0].rows[0].median, 999);
+});
+
+test('a broken live model-history.json fails the build instead of falling back to the seed', () => {
+  const fx = makeFixture({
+    seedHistory: {
+      days: {
+        '2026-12-31': { 'camera-fujifilm-xt5': historyRow(1950, 1850, 2050, 2, 1) },
+      },
+    },
+    seedMap: { listings: { 'beauphoto-aaaaaaaaaa': 'camera-fujifilm-xt5' } },
+    metaDate: '2027-01-01',
+  });
+  fs.writeFileSync(path.join(fx.data, 'model-history.json'), '{not json\n');
+  const run = runReports(fx.data, fx.seed);
+  assert.notEqual(run.status, 0, 'broken live history must fail the build');
+  assert.match(`${run.stderr}\n${run.stdout}`, /model-history\.json/);
+  assert.equal(run.stdout.includes('2026-12'), false);
+});
+
+test('a live model-history.json without a days object fails the build', () => {
+  const fx = makeFixture({
+    seedHistory: {
+      days: {
+        '2026-12-31': { 'camera-fujifilm-xt5': historyRow(1950, 1850, 2050, 2, 1) },
+      },
+    },
+    metaDate: '2026-12-31',
+  });
+  writeJson(path.join(fx.data, 'model-history.json'), {});
+  const run = runReports(fx.data, fx.seed);
+  assert.notEqual(run.status, 0);
+  assert.match(`${run.stderr}\n${run.stdout}`, /days/);
+});
+
+test('a broken live listing-model-map.json fails the build instead of falling back to the seed', () => {
+  const fx = makeFixture({
+    liveHistory: {
+      days: {
+        '2026-12-15': { 'camera-fujifilm-xt5': historyRow(1800, 1700, 1900, 2, 1) },
+      },
+    },
+    seedMap: { listings: { 'beauphoto-aaaaaaaaaa': 'camera-fujifilm-xt5' } },
+    metaDate: '2026-12-15',
+  });
+  fs.writeFileSync(path.join(fx.data, 'listing-model-map.json'), '[]\n');
+  const run = runReports(fx.data, fx.seed);
+  assert.notEqual(run.status, 0, 'broken live listing map must fail the build');
+  assert.match(`${run.stderr}\n${run.stdout}`, /listing-model-map\.json/);
+});
+
+test('model median drops are not attributed to an arbitrary dealer', () => {
+  const fx = makeFixture({
+    listings: [
+      {
+        id: 'camtec-eeeeeeeeee',
+        dealer_id: 'camtec',
+        dealer: 'Camtec Photo',
+        title: 'Fujifilm X-E1 body',
+        model_key: 'camera-fujifilm-xe1',
+        model_name: 'Fujifilm X-E1',
+        price_cad: 479,
+        url: 'https://example.test/xe1',
+      },
+    ],
+    liveHistory: {
+      days: {
+        '2026-12-02': { 'camera-fujifilm-xe1': historyRow(479, 479, 479, 1, 1) },
+        '2026-12-31': { 'camera-fujifilm-xe1': historyRow(257, 257, 257, 1, 1) },
+      },
+    },
+    listingMap: {
+      listings: {
+        'camtec-eeeeeeeeee': 'camera-fujifilm-xe1',
+        'ebay-c486c44f52': 'camera-fujifilm-xe1',
+      },
+    },
+    metaDate: '2026-12-31',
+  });
+  writeJson(path.join(fx.data, 'models.json'), {
+    'camera-fujifilm-xe1': {
+      key: 'camera-fujifilm-xe1',
+      name: 'Fujifilm X-E1',
+      category: 'camera',
+      brand: 'Fujifilm',
+      listing_ids: ['camtec-eeeeeeeeee'],
+    },
+  });
+  const reports = loadReports(fx.data, fx.seed);
+  assert.equal(reports.length, 1);
+  assert.equal(reports[0].drops.length, 1);
+  const drop = reports[0].drops[0];
+  assert.equal(drop.key, 'camera-fujifilm-xe1');
+  assert.equal(drop.from, 479);
+  assert.equal(drop.to, 257);
+  assert.equal(drop.dealer, undefined);
+  assert.equal(JSON.stringify(drop).includes('Camtec Photo'), false);
+  const page = fs.readFileSync(path.join(SITE, 'src/pages/reports/[slug].astro'), 'utf8');
+  assert.equal(page.includes('at {r.drops[0].dealer}'), false);
+  assert.equal(page.includes('at {d.dealer}'), false);
+  assert.match(page, /median/);
+});
+
+test('dealer lists only include dealers with mapped listings in that month', () => {
+  const fx = makeFixture({
+    liveHistory: {
+      days: {
+        '2026-11-15': { 'camera-fujifilm-xt5': historyRow(1800, 1700, 1900, 1, 1) },
+        '2026-12-15': { 'camera-fujifilm-xt5': historyRow(1700, 1600, 1800, 1, 1) },
+      },
+    },
+    listingMap: {
+      listings: {
+        'beauphoto-aaaaaaaaaa': 'camera-fujifilm-xt5',
+        'camtec-eeeeeeeeee': 'camera-fujifilm-xt5',
+        'mcbain-bbbbbbbbbb': 'camera-fujifilm-xt5',
+      },
+    },
+    snapshots: {
+      '2026-11-15': { 'beauphoto-aaaaaaaaaa': 1800, 'mcbain-bbbbbbbbbb': 900 },
+      '2026-12-15': { 'camtec-eeeeeeeeee': 1700 },
+    },
+    metaDate: '2026-12-15',
+  });
+  const reports = loadReports(fx.data, fx.seed);
+  const byMonth = Object.fromEntries(reports.map((r) => [r.ym, r]));
+  assert.deepEqual(byMonth['2026-11'].dealers, ['Beau Photo']);
+  assert.deepEqual(byMonth['2026-12'].dealers, ['Camtec Photo']);
+  assert.equal(byMonth['2026-11'].dealers.includes('Camtec Photo'), false);
+  assert.equal(byMonth['2026-12'].dealers.includes('Beau Photo'), false);
+  assert.equal(JSON.stringify(reports).includes('McBain Camera'), false);
+});
+
+test('report methodology describes peak daily listing counts and removed outlier filters', () => {
+  const page = fs.readFileSync(path.join(SITE, 'src/pages/reports/[slug].astro'), 'utf8');
+  assert.match(page, /single day|one day|peak/i);
+  assert.match(page, /30%/);
+  assert.match(page, /no longer|not applied|removed/i);
+  assert.equal(page.includes("each listing's latest price"), false);
 });
