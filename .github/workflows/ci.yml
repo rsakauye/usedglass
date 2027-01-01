@@ -40,6 +40,10 @@ jobs:
           cache: npm
           cache-dependency-path: site/package-lock.json
 
+      - name: Install site dependencies
+        working-directory: site
+        run: npm ci
+
       # Every tests/*.mjs file.
       - name: JS tests
         run: |
@@ -58,6 +62,4 @@ jobs:
           SITE_URL: https://usedglass.ca
           BASE_PATH: /
           PUBLIC_AMAZON_TAG: usedglass-20
-        run: |
-          npm ci
-          npm run build
+        run: npm run build
