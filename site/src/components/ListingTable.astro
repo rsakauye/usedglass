@@ -26,14 +26,14 @@ const { rows = [], showModel = true, showScoreWhy = false, hideAfter = 0 } = Ast
             {l._badge && <span class="pill good">{l._badge}</span>}
             {l.deal_score != null && <span class="d-only"><ScoreBadge score={l.deal_score} why={l.score_why} compact={!showScoreWhy} /></span>}
             {l.stale && <span class="pill warn m-only">older data</span>}
-            <time class="m-only l-time" datetime={l.fetched_at} title={asOf(l.fetched_at)} data-rel>{shortDate(l.fetched_at)}</time>
+            <time class="m-only l-time" datetime={l.last_ok_fetch || l.fetched_at} title={asOf(l.last_ok_fetch || l.fetched_at)} data-rel>{shortDate(l.last_ok_fetch || l.fetched_at)}</time>
           </div>
           {showScoreWhy && l.score_why && <div class="m-only muted l-why">{l.score_why.join('; ')}.</div>}
         </td>
         <td class="d-cell">{l.dealer}{l.location && <div class="muted">{l.location}</div>}</td>
         <td class="d-cell">{l.condition ?? <span class="muted">Not graded</span>}</td>
         <td class="d-cell price">{money(l.price_cad)}{l.prev_price && l.prev_price > l.price_cad && <div class="muted"><s>{money(l.prev_price)}</s></div>}</td>
-        <td class="d-cell muted">{asOf(l.fetched_at)}{l.stale && <div class="pill warn">dealer fetch failed, older data</div>}</td>
+        <td class="d-cell muted">{asOf(l.last_ok_fetch || l.fetched_at)}{l.stale && <div class="pill warn">older data, last successful fetch shown</div>}</td>
       </tr>
     ))}
   </tbody>

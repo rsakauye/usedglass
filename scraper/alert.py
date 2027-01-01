@@ -22,7 +22,7 @@ TITLE = "Scraper alert: dealer feed failing"
 def problems(meta: dict) -> list[dict]:
     """Dealers that errored, returned 0 listings, or collapsed vs. the previous run.
 
-    Skipped feeds (no API keys) and paused feeds (ToS) are not failures.
+    Skipped feeds (no API keys) and paused feeds are not failures.
     """
     out = []
     for k, d in (meta.get("dealers") or {}).items():

@@ -1,0 +1,170 @@
+{
+ "thecamerastore-robots": {
+  "url": "https://thecamerastore.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "41c060a68d80ce63ad4af5b85797f5154c6e8929c4f85be1c7a9dfaba0779cec"
+ },
+ "thecamerastore-terms": {
+  "url": "https://thecamerastore.com/policies/terms-of-service",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "3ccfbd65e32ad6f115fb26b7476b88e26955151979dcb215d923f6a85003460a"
+ },
+ "mcbain-robots": {
+  "url": "https://www.mcbaincamera.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1001)>",
+  "sha256": "0490c72989012d3fcc2bf928393143a1807e1eac78d56cf76efe948ab79a383c"
+ },
+ "mcbain-terms": {
+  "url": "https://www.mcbaincamera.com/terms.php",
+  "fetched": "2027-01-01",
+  "status": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1001)>",
+  "sha256": "0490c72989012d3fcc2bf928393143a1807e1eac78d56cf76efe948ab79a383c"
+ },
+ "beauphoto-robots": {
+  "url": "https://www.beauphoto.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "a373b9d7a12ba0e00c28966e5caf4ce1f6572e25b3528801f24d2e82b7ac74c8"
+ },
+ "beauphoto-terms": {
+  "url": "https://www.beauphoto.com/terms-and-conditions/",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "c3a0094d8cb2ec465b9dd2eb6ec2e13ba81aea8b211f1384001ddd26832d81e8"
+ },
+ "downtowncamera-robots": {
+  "url": "https://downtowncamera.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "f1c7d3486ba3b7f592d058e981bd20760aa5ecd24aaa481e5f1c131455795a68"
+ },
+ "downtowncamera-terms": {
+  "url": "https://downtowncamera.com/terms-conditions",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "af610837d43e2b74eecbbcd0d1c029994193aba44f279bfcfde68a7315de9f64"
+ },
+ "gosselin-robots": {
+  "url": "https://gosselinphoto.ca/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "1b846ae70764b991a7d6ce537046e93b5a00ef822f2d40ab8687d7876cc55c06"
+ },
+ "gosselin-terms": {
+  "url": "https://gosselinphoto.ca/policies/terms-of-service",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "911b580690c8d968325182d8f26b92bdd9b4195bf72f4b0d0020432c6eedefcf"
+ },
+ "camtec-robots": {
+  "url": "https://www.camtecphoto.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "3bcbcb226fa2ba23129726245b270b58faf94d0b81837ddc6426edbb3d7df75c"
+ },
+ "camtec-terms": {
+  "url": "https://www.camtecphoto.com/en/privacy-policy",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "dd3ffbe69709f992cd03c538a3cdba78070ed8071036aa05d93664dc36069c3c"
+ },
+ "plotcamera-robots": {
+  "url": "https://www.plotcamera.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "8b78c78c7897e8f6cb623a8b1ead92160843e7872b7ebffc2a4851a9676ce483"
+ },
+ "plotcamera-terms": {
+  "url": "https://www.plotcamera.com/policies/terms-of-service",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "770920720253c8fcc0ba8d3ba8ee87f4e9d03a628e852e5e975d71e9c9a23ba1"
+ },
+ "cameratraders-robots": {
+  "url": "https://www.camera-traders.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "31fb19d9099c15594bcfae54af80e7e98f89f3184da083077e7d91ce88afe226"
+ },
+ "cameratraders-terms": {
+  "url": "https://www.camera-traders.com/policies/terms-of-service",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "fc8c18fee615e7b94b9a448f4578ce89919cbad7a45fff8fef0c1a61f6f396b6"
+ },
+ "maplecamera-robots": {
+  "url": "https://maplecameraco.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "01665bac1d428ad17d8a418b8ef9fcff1d03482e4568a3a0c040c4110d164703"
+ },
+ "maplecamera-terms": {
+  "url": "https://maplecameraco.com/policies/terms-of-service",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "04583c487b7033a3a4c66fb1e3932148177844d9d6a3c90b57993fbeb255c977"
+ },
+ "cameratrading-robots": {
+  "url": "https://cameratradingcompany.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "67ea0859e1d32131a21b407f29c0fff522edb0644fded7c4ae40725484603f39"
+ },
+ "cameratrading-terms": {
+  "url": "https://cameratradingcompany.com/pages/terms-of-use",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "80d28ce315e6581d443fc45e23217b62fd774aeb0e035a406f6f83f36bb60a2d"
+ },
+ "cameracanada-robots": {
+  "url": "https://www.cameracanada.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "df9ecc4717d771a3e19dfb8a8d972055fd8147e53bbfbcb4ce1c71e7d842d15b"
+ },
+ "cameracanada-terms": {
+  "url": "https://www.cameracanada.com/legal.aspx",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "83a9d5ed20504c989588b15fd9d62ef705a186457b4118a9e5a49f8c0a5b75f0"
+ },
+ "canon-promo-robots": {
+  "url": "https://www.canoncreatorlab.ca/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "http 403",
+  "sha256": "4e5f19314907ef182a3d85dca00ad9f5894a6c3053d742e883d72f8fb63e0160"
+ },
+ "canon-promo-terms": {
+  "url": "https://www.canoncreatorlab.ca/offers/",
+  "fetched": "2027-01-01",
+  "status": "http 403",
+  "sha256": "4e5f19314907ef182a3d85dca00ad9f5894a6c3053d742e883d72f8fb63e0160"
+ },
+ "fujifilm-promo-robots": {
+  "url": "https://www.fujifilm-x.com/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "http 403",
+  "sha256": "4e5f19314907ef182a3d85dca00ad9f5894a6c3053d742e883d72f8fb63e0160"
+ },
+ "fujifilm-promo-terms": {
+  "url": "https://www.fujifilm-x.com/en-ca/promotions/",
+  "fetched": "2027-01-01",
+  "status": "http 403",
+  "sha256": "4e5f19314907ef182a3d85dca00ad9f5894a6c3053d742e883d72f8fb63e0160"
+ },
+ "nikon-promo-robots": {
+  "url": "https://en.nikon.ca/robots.txt",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "d7072ec0a14bda0c70f4736061f12ade73391ca95751d0c5ceff1e455db6ab76"
+ },
+ "nikon-promo-terms": {
+  "url": "https://en.nikon.ca/content/rebate-program",
+  "fetched": "2027-01-01",
+  "status": "ok",
+  "sha256": "70d350dbcf44ab4d730cc968509c05c63c9006bc94e7442f4a59c8b2d11bc9df"
+ }
+}

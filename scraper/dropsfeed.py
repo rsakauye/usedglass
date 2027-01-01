@@ -8,6 +8,8 @@ from __future__ import annotations
 
 import datetime as dt
 
+from .dealers import PAUSED_DEALERS
+
 WINDOW_DAYS = 7
 MIN_PCT = 0.05     # keep a drop of at least 5% ...
 MIN_SAVED = 50.0   # ... or at least $50 CAD, so a big-ticket markdown counts when the percent is small
@@ -47,6 +49,8 @@ def build(listings: list[dict], state: dict, today: str, generated_at: str | Non
     items = []
     for x in listings:
         if x.get("stale") or x.get("condition") == "As Is":
+            continue
+        if str(x.get("dealer_id") or x.get("id") or "").split("-", 1)[0] in PAUSED_DEALERS:
             continue
         found = week_drop((state.get(x.get("id")) or {}).get("p") or [], week_start, today)
         if not found:

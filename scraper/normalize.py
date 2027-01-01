@@ -704,7 +704,11 @@ def make_listing(dealer_id: str, dealer: str, title: str, price, url: str, *, sk
         "title_raw": title,
         "brand": brand, "mount": mount, "category": category, "condition": condition,
         "model_key": model_key, "model_name": model_name, "price_cad": parse_price(price), "url": url,
-        "in_stock": bool(in_stock), "image": image, "location": location, "fetched_at": fetched_at,
+        "in_stock": bool(in_stock),
+        # Dealer-hosted photos stay off the published listing. Marketplace images may remain.
+        "image": None if source == "dealer" else image,
+        "location": location, "fetched_at": fetched_at,
+        "last_ok_fetch": fetched_at,
     }
     if override.get("bundle", is_bundle(title, category)):
         out["bundle"] = True

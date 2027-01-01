@@ -4,7 +4,7 @@
 // The current month refreshes with each daily build; past months keep their numbers while the history exists.
 import fs from 'node:fs';
 import path from 'node:path';
-import { modelByKey, listings, meta } from './data.js';
+import { modelByKey, listings, meta, PAUSED_DEALER_IDS } from './data.js';
 
 const DATA_DIR = process.env.DATA_DIR || path.resolve(process.cwd(), '..', 'data');
 const HIST = path.join(DATA_DIR, 'history');
@@ -42,6 +42,7 @@ function build(ym, topic) {
   const seen = new Map(); // listing id -> {key, prices: [[date, price]]}
   for (const d of inMonth) {
     for (const [id, price] of Object.entries(d.prices)) {
+      if (PAUSED_DEALER_IDS.has(String(id).split('-')[0])) continue;
       const key = state[id]?.mk || byId[id]?.model_key;
       if (!key || !key.startsWith(prefix) || !(price > 0)) continue;
       const title = byId[id]?.title || '';
@@ -72,7 +73,9 @@ function build(ym, topic) {
     const m = modelByKey[key];
     const name = m?.name || byId[keep[0].id]?.model_name || key.slice(prefix.length).replace(/-/g, ' ');
     for (const l of keep) {
-      const dealer = byId[l.id]?.dealer || meta.dealer_info?.[l.id.split('-')[0]]?.name || l.id.split('-')[0];
+      const dealerId = l.id.split('-')[0];
+      if (PAUSED_DEALER_IDS.has(dealerId) || meta.dealer_info?.[dealerId]?.paused) continue;
+      const dealer = byId[l.id]?.dealer || meta.dealer_info?.[dealerId]?.name || dealerId;
       dealersUsed.add(dealer);
       const first = l.prices[0][1], now = l.prices.at(-1)[1];
       if (now < first) drops.push({ key, name, hasPage: !!m, dealer, from: first, to: now, pct: (now - first) / first, onSale: l.prices.at(-1)[0] === lastDay, url: byId[l.id]?.url || null });

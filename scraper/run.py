@@ -24,8 +24,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from . import currency, dealscore, dropsfeed, newprices
-from .dealers import ADAPTERS, dealer_info, paused_meta
+from .dealers import ADAPTERS, DEALERS, PAUSED_DEALERS, dealer_info, paused_meta
 from .ebay import ebay
+from .http import DealerStop, RobotsSkip
 from .normalize import listing_overrides, make_listing
 from .rebates import rebates
 
@@ -42,6 +43,11 @@ RETAIN_DAYS = 90            # keep a model page this many days after its last ma
 PRICE_FLOOR_RATIO = 0.25
 DROP_ALERT_RATIO = 0.4      # warn when a dealer returns <40% of yesterday's listings (partial layout break)
 DROP_ALERT_MIN_PREV = 25
+STALE_FETCH_DAYS = 3        # hide retained listings this many days after the last successful fetch
+COUNT_WARN_RATIO = 0.25     # warn when a dealer count falls more than 25% versus 14 days earlier
+COUNT_WARN_DAYS = 14
+COUNT_WARN_MIN_PREV = 25
+NEWSLETTER_DROP_KEYS = ("description", "body", "body_html", "dealer_description", "condition_hint")
 
 
 def load(path: Path, default):
@@ -83,6 +89,57 @@ def price_stats(xs: list[dict]) -> dict:
 
 def iso_minus(day: str, days: int) -> str:
     return (dt.date.fromisoformat(day) - dt.timedelta(days=days)).isoformat()
+
+
+def listing_ok_day(listing: dict, state_row: dict | None = None) -> str | None:
+    """Calendar day of the last successful fetch, kept separately from state['ls']."""
+    if state_row:
+        ok = _iso_date(state_row.get("ok"))
+        if ok:
+            return ok
+    for key in ("last_ok_fetch", "fetched_at"):
+        raw = listing.get(key)
+        if isinstance(raw, str) and len(raw) >= 10 and _iso_date(raw[:10]):
+            return raw[:10]
+    return None
+
+
+def retain_listing(listing: dict, today: str, state_row: dict | None = None) -> bool:
+    """Keep a retained listing only while its last successful fetch is within STALE_FETCH_DAYS."""
+    ok = listing_ok_day(listing, state_row)
+    if not ok:
+        return False
+    return ok >= iso_minus(today, STALE_FETCH_DAYS)
+
+
+def strip_dealer_media(listing: dict) -> dict:
+    """Published dealer rows never carry a dealer-hosted photo."""
+    if listing.get("source") == "dealer" or listing.get("dealer_id") != "ebay":
+        listing["image"] = None
+    return listing
+
+
+def drop_paused_listings(listings: list[dict]) -> list[dict]:
+    return [x for x in listings if x.get("dealer_id") not in PAUSED_DEALERS]
+
+
+def newsletter_safe(row: dict) -> dict:
+    """Newsletter and blog inputs get listing facts only, never dealer descriptions."""
+    return {k: v for k, v in row.items() if k not in NEWSLETTER_DROP_KEYS}
+
+
+def dealer_id_from_listing_id(lid: str) -> str:
+    return lid.split("-", 1)[0]
+
+
+def history_dealer_counts(day: str) -> dict[str, int]:
+    path = DATA / "history" / f"{day}.json"
+    prices = (load(path, {}) or {}).get("prices") or {}
+    counts: dict[str, int] = {}
+    for lid in prices:
+        dealer_id = dealer_id_from_listing_id(str(lid))
+        counts[dealer_id] = counts.get(dealer_id, 0) + 1
+    return counts
 
 
 def model_key_ok(key) -> bool:
@@ -437,17 +494,50 @@ def main(argv: list[str]) -> int:
                 continue
             if not rows:
                 raise RuntimeError("0 listings parsed (layout change?)")
+            for x in rows:
+                strip_dealer_media(x)
+                x["last_ok_fetch"] = now
+                x["stale"] = False
             listings += rows
             meta["dealers"][k] = {"count": len(rows), "status": "ok", "seconds": round(time.time() - t0, 1)}
             prev = (prev_meta.get("dealers") or {}).get(k) or {}
             if prev.get("status") == "ok" and prev.get("count", 0) >= DROP_ALERT_MIN_PREV \
                     and len(rows) < prev["count"] * DROP_ALERT_RATIO:
                 meta["dealers"][k]["warning"] = f"listing count fell from {prev['count']} to {len(rows)}"
+            earlier = history_dealer_counts(iso_minus(today, COUNT_WARN_DAYS)).get(k, 0)
+            if earlier >= COUNT_WARN_MIN_PREV and len(rows) < earlier * (1 - COUNT_WARN_RATIO):
+                warn = f"listing count fell from {earlier} fourteen days earlier to {len(rows)}"
+                prev_warn = meta["dealers"][k].get("warning")
+                meta["dealers"][k]["warning"] = f"{prev_warn}; {warn}" if prev_warn else warn
+        except (RobotsSkip, DealerStop) as e:
+            traceback.print_exc()
+            stale = []
+            for x in prev_listings.values():
+                if x["dealer_id"] != k:
+                    continue
+                row = dict(x)
+                row["stale"] = True
+                strip_dealer_media(row)
+                if retain_listing(row, today, state.get(row["id"])):
+                    stale.append(row)
+            listings += stale
+            kind = "skipped (robots unavailable)" if isinstance(e, RobotsSkip) else "stopped"
+            if isinstance(e, RobotsSkip):
+                meta["dealers"][k] = {"count": len(stale), "status": kind}
+            else:
+                meta["errors"][k] = f"{type(e).__name__}: {e}"
+                meta["dealers"][k] = {"count": len(stale), "status": f"error - {kind}"}
         except Exception as e:
             traceback.print_exc()
-            stale = [x for x in prev_listings.values() if x["dealer_id"] == k]
-            for x in stale:
-                x["stale"] = True
+            stale = []
+            for x in prev_listings.values():
+                if x["dealer_id"] != k:
+                    continue
+                row = dict(x)
+                row["stale"] = True
+                strip_dealer_media(row)
+                if retain_listing(row, today, state.get(row["id"])):
+                    stale.append(row)
             listings += stale
             meta["errors"][k] = f"{type(e).__name__}: {e}"
             meta["dealers"][k] = {"count": len(stale), "status": "error - kept previous listings"}
@@ -458,7 +548,17 @@ def main(argv: list[str]) -> int:
     for x in listings:
         if x.get("price_cad") and x["price_cad"] >= 10:
             uniq[x["id"]] = x
-    listings = list(uniq.values())
+    listings = drop_paused_listings(list(uniq.values()))
+    kept = []
+    for x in listings:
+        strip_dealer_media(x)
+        if x.get("stale") and not retain_listing(x, today, state.get(x["id"])):
+            continue
+        ok_day = listing_ok_day(x, state.get(x["id"]))
+        if ok_day:
+            x["last_ok_fetch"] = x.get("last_ok_fetch") or x.get("fetched_at")
+        kept.append(x)
+    listings = kept
 
     # ---- state + history
     hist = {}
@@ -477,6 +577,12 @@ def main(argv: list[str]) -> int:
                 if p < last * (1 - 0.001):
                     dropped.append({"id": x["id"], "old": last, "new": p, "pct": round(1 - p / last, 3)})
         s["ls"] = today
+        if not x.get("stale"):
+            s["ok"] = today
+        elif "ok" not in s:
+            ok_day = listing_ok_day(x, s)
+            if ok_day:
+                s["ok"] = ok_day
         s["mk"] = x.get("model_key")
         state[x["id"]] = s
         x["first_seen"] = s["fs"]
@@ -485,7 +591,8 @@ def main(argv: list[str]) -> int:
         hist[x["id"]] = p
     # prune state entries unseen for > HISTORY_DAYS
     cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=HISTORY_DAYS)).isoformat()
-    state = {k: v for k, v in state.items() if v.get("ls", today) >= cutoff}
+    state = {k: v for k, v in state.items()
+             if v.get("ls", today) >= cutoff and dealer_id_from_listing_id(k) not in PAUSED_DEALERS}
     save(DATA / "history" / f"{today}.json", {"date": today, "run_at": now, "prices": hist}, compact=True)
 
     # ---- models
@@ -631,6 +738,9 @@ def main(argv: list[str]) -> int:
                       "score_basis": x.get("score_basis"), "fetched_at": x["fetched_at"]})
     # sorted by Deal Score (0-100, see scraper/dealscore.py); the older flag score breaks ties / covers unscored
     deals.sort(key=lambda d: (-(d["deal_score"] if d.get("deal_score") is not None else -1), -d["score"]))
+    paused_names = {DEALERS[i]["name"] for i in PAUSED_DEALERS}
+    deals = [d for d in deals if d.get("dealer") not in paused_names
+             and dealer_id_from_listing_id(str(d.get("id") or "")) not in PAUSED_DEALERS]
 
     # ---- rebates (new rebate pages become deals too)
     prev_reb = load(DATA / "rebates.json", {"items": []})
@@ -675,7 +785,8 @@ def main(argv: list[str]) -> int:
         deals.insert(0, currency.gap_deal(g, now))
 
     # ---- deal of the day (prefer something new/dropped today, avoid repeats in last 14 days)
-    dotd_hist = load(DATA / "deal-of-the-day.json", [])
+    paused_names = {DEALERS[i]["name"] for i in PAUSED_DEALERS}
+    dotd_hist = [h for h in load(DATA / "deal-of-the-day.json", []) if h.get("dealer") not in paused_names]
     recent = {h["id"] for h in dotd_hist[-14:]}
     fresh = [d for d in deals if d["id"] not in recent]
     pick = next((d for d in fresh if d.get("is_new") or d["id"] in dropped_by_id), fresh[0] if fresh else None)
@@ -695,8 +806,9 @@ def main(argv: list[str]) -> int:
         "fx": {c: {k: v.get(k) for k in ("date", "rate", "chg_7d", "chg_30d", "text_30d")} for c, v in (fx.get("latest") or {}).items()},
         "fx_headline": fx_usd.get("text_30d"), "rate_moved": {k: moved[k] for k in ("status", "direction")} | {"items": moved["items"][:5]},
         "currency_gaps": [g for g in gaps if g["flagged"]][:5],
-        "top_scored_deals": [{k: d.get(k) for k in ("title", "dealer", "url", "price_cad", "deal_score", "score_why", "model_name")}
-                             for d in deals if d.get("deal_score") is not None][:10],
+        "top_scored_deals": [newsletter_safe({k: d.get(k) for k in ("title", "dealer", "url", "price_cad", "deal_score", "score_why", "model_name")})
+                             for d in deals if d.get("deal_score") is not None
+                             and dealer_id_from_listing_id(str(d.get("id") or "")) not in PAUSED_DEALERS][:10],
     })
     save(DATA / "changes.json", {"date": today, "new_today": new_ids, "price_dropped": dropped, "removed": len(removed)})
     # Weekly rollup for /feeds/biggest-drops.json and .xml (changes.json above is day-over-day only).
