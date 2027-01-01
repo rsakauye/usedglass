@@ -483,13 +483,18 @@ def apply_daily(data_dir: Path, listings: list[dict], state: dict, today: str,
                                     load_permanent(seed_dir / SEED_MAP_NAME, {}))
 
     # Keep every mapping we still know, including listings that will be pruned from state later.
-    live_map = listing_map_from_state(state)
+    # Paused dealers are dropped from state after this write, so do not copy them into the public map.
+    live_map = listing_map_from_state(state, exclude_dealers=paused)
     for x in listings or []:
         if isinstance(x, dict) and isinstance(x.get("id"), str) and model_key_ok(x.get("model_key")):
             if x.get("dealer_id") in paused:
                 continue
             live_map[x["id"]] = x["model_key"]
     listing_map = merge_listing_map(listing_map, {"listings": live_map, "updated": today}, overwrite=True)
+    listing_map["listings"] = {
+        lid: mk for lid, mk in listing_map["listings"].items()
+        if dealer_from_listing_id(lid) not in paused
+    }
     listing_map["_about"] = MAP_ABOUT
     listing_map["updated"] = today
 

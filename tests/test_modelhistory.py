@@ -98,7 +98,7 @@ class PausedDealerTests(unittest.TestCase):
     def test_going_forward_summaries_exclude_paused_dealers(self):
         paused = next(iter(PAUSED_DEALERS))
         listings = [
-            listing("mcbain-aaaaaaaaaa", "mcbain", "camera-sony-a7-iii", 1200),
+            listing("beauphoto-aaaaaaaaaa", "beauphoto", "camera-sony-a7-iii", 1200),
             listing(f"{paused}-bbbbbbbbbb", paused, "camera-sony-a7-iii", 100),
             listing("ebay-cccccccccc", "ebay", "camera-sony-a7-iii", 1400),
         ]
@@ -119,11 +119,11 @@ class PausedDealerTests(unittest.TestCase):
             (data / "history").mkdir()
             (data / "history" / "2026-10-17.json").write_text(json.dumps({
                 "date": "2026-10-17",
-                "prices": {paused_id: 800, "mcbain-aaaaaaaaaa": 1200},
+                "prices": {paused_id: 800, "beauphoto-aaaaaaaaaa": 1200},
             }))
             (data / "state.json").write_text(json.dumps({
                 paused_id: {"mk": "camera-sony-a7-iii", "ls": "2026-10-17"},
-                "mcbain-aaaaaaaaaa": {"mk": "camera-sony-a7-iii", "ls": "2026-10-17"},
+                "beauphoto-aaaaaaaaaa": {"mk": "camera-sony-a7-iii", "ls": "2026-10-17"},
             }))
             result = backfill(data)
         row = result["history"]["days"]["2026-10-17"]["camera-sony-a7-iii"]
@@ -132,12 +132,12 @@ class PausedDealerTests(unittest.TestCase):
         self.assertEqual(row["dealer_count"], 1)
         self.assertEqual(result["history"]["paused_dealers_excluded"], sorted(PAUSED_DEALERS))
         self.assertNotIn(paused_id, result["map"]["listings"])
-        self.assertIn("mcbain-aaaaaaaaaa", result["map"]["listings"])
+        self.assertIn("beauphoto-aaaaaaaaaa", result["map"]["listings"])
 
 
 class PruneSafetyTests(unittest.TestCase):
     def test_pruning_state_does_not_lose_history_or_mapping(self):
-        old_id = "mcbain-oldoldoldo"
+        old_id = "beauphoto-oldoldold"
         live_id = "ebay-livelyyyyy"
         state = {
             old_id: {"fs": "2026-08-01", "ls": "2026-08-01", "mk": "camera-sony-a7-iii", "p": [["2026-08-01", 1100]]},
@@ -220,7 +220,7 @@ class GapFillTests(unittest.TestCase):
             }))
             (seed / "listing-model-map.json").write_text(json.dumps({
                 "listings": {
-                    "mcbain-aaaaaaaaaa": "camera-sony-a7-iii",
+                    "beauphoto-aaaaaaaaaa": "camera-sony-a7-iii",
                     "ebay-bbbbbbbbbb": "camera-sony-a7-iii",
                     f"{paused}-cccccccccc": "camera-sony-a7-iii",
                 },
@@ -228,21 +228,22 @@ class GapFillTests(unittest.TestCase):
             (hist / "2027-01-01.json").write_text(json.dumps({
                 "date": "2027-01-01",
                 "prices": {
-                    "mcbain-aaaaaaaaaa": 1100,
+                    "beauphoto-aaaaaaaaaa": 1100,
                     "ebay-bbbbbbbbbb": 1300,
                     f"{paused}-cccccccccc": 100,
                 },
             }))
             (hist / "2027-01-02.json").write_text(json.dumps({
                 "date": "2027-01-02",
-                "prices": {"mcbain-aaaaaaaaaa": 1200, "ebay-bbbbbbbbbb": 1400},
+                "prices": {"beauphoto-aaaaaaaaaa": 1200, "ebay-bbbbbbbbbb": 1400},
             }))
             listings = [listing("ebay-bbbbbbbbbb", "ebay", "camera-sony-a7-iii", 1500)]
             state = {
-                "mcbain-aaaaaaaaaa": {"mk": "camera-sony-a7-iii", "ls": "2027-01-02"},
+                "beauphoto-aaaaaaaaaa": {"mk": "camera-sony-a7-iii", "ls": "2027-01-02"},
                 "ebay-bbbbbbbbbb": {"mk": "camera-sony-a7-iii", "ls": "2027-01-03"},
             }
-            history, _mapping = apply_daily(data, listings, state, "2027-01-03", seed_dir=seed)
+            history, mapping = apply_daily(data, listings, state, "2027-01-03", seed_dir=seed)
+            self.assertNotIn(f"{paused}-cccccccccc", mapping["listings"])
             self.assertIn("2026-12-31", history["days"])
             self.assertEqual(history["days"]["2027-01-01"]["camera-sony-a7-iii"]["median"], 1200)
             self.assertEqual(history["days"]["2027-01-01"]["camera-sony-a7-iii"]["listing_count"], 2)

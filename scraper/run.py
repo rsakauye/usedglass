@@ -596,9 +596,9 @@ def main(argv: list[str]) -> int:
     # the title matcher mistook for the body (a case, a grip). Keep it searchable, just off the model page.
     # Lenses are not floored: cheap third-party or worn copies are real and are often the best deals.
     floor_cheap_cameras(listings, state)
-    # Permanent model summaries and listing-to-model map. Written before the state prune, and
-    # before any later paused-dealer removal, so a listing unseen for HISTORY_DAYS still keeps
-    # its model key and its past daily prices. A corrupt permanent file fails the run.
+    # Permanent model summaries and listing-to-model map. Written before the state prune and
+    # before paused dealers are removed from state, so a listing unseen for HISTORY_DAYS still
+    # keeps its model key and its past daily prices. A corrupt permanent file fails the run.
     try:
         history_out, listing_map_out = modelhistory.apply_daily(DATA, listings, state, today)
     except modelhistory.HistoryFileError as exc:
