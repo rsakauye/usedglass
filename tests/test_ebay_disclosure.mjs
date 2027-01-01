@@ -69,7 +69,7 @@ function ensureBuild() {
     if (!stillStale) return;
     if (!fs.existsSync(path.join(SITE, 'node_modules', 'astro'))) execFileSync('npm', ['ci'], { cwd: SITE, stdio: 'inherit' });
     fs.rmSync(OUT, { recursive: true, force: true });
-    execFileSync('npx', ['astro', 'build', '--outDir', OUT], {
+    execFileSync(path.join(SITE, 'node_modules', '.bin', 'astro'), ['build', '--outDir', OUT], {
       cwd: SITE,
       stdio: 'inherit',
       env: { ...process.env, SITE_URL: ORIGIN, BASE_PATH: '/', PUBLIC_AMAZON_TAG: process.env.PUBLIC_AMAZON_TAG || 'usedglass-20' },
