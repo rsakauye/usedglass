@@ -1836,5 +1836,31 @@
   "score_basis": "history only (no model metadata yet)",
   "fetched_at": "2026-12-31T19:10:09+00:00",
   "date": "2026-12-31"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-d4697141a9",
+  "title": "Nikon FM 35mm Film SLR Body Chrome Parts/ Repair Ship From Canada",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/128281283287?hash=item1dde290ad7%3Ag%3ABvYAAeSwX81rN%7EZ3&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 125.0,
+  "comp_median": 237.0,
+  "comps": 10,
+  "model_key": "camera-nikon-fm",
+  "model_name": "Nikon FM",
+  "condition": null,
+  "reasons": [
+   "47% below the median of 10 comparable listings"
+  ],
+  "score": 65.3,
+  "is_new": true,
+  "deal_score": 100,
+  "score_why": [
+   "47% below the median of 10 comparable listings",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2027-01-01T19:07:04+00:00",
+  "date": "2027-01-01"
  }
 ]

@@ -1,7 +1,7 @@
 {
- "week_start": "2026-12-24",
- "week_end": "2026-12-31",
- "generated_at": "2026-12-31T19:10:09+00:00",
+ "week_start": "2026-12-25",
+ "week_end": "2027-01-01",
+ "generated_at": "2027-01-01T19:07:04+00:00",
  "count": 25,
  "items": [
   {
@@ -108,6 +108,21 @@
    "saved_cad": 35,
    "drop_date": "2026-12-31",
    "model_path": "/model/lens-nikon-nikon-f-43-86mm-f3_5/"
+  },
+  {
+   "id": "beauphoto-7d95f94aa6",
+   "title": "Used Sigma APO 70-200mm f/2.8 II w/ 2X Tele converter",
+   "dealer": "Beau Photo",
+   "url": "https://www.beauphoto.com/product/used-sigma-apo-70-200mm-f-2-8-ii-w-tele-converter/",
+   "model_key": "lens-sigma-70-200mm-f2_8-ii",
+   "model_name": "Sigma 70-200mm f/2.8 II",
+   "category": "lens",
+   "old_price": 450,
+   "new_price": 300,
+   "pct": 0.333,
+   "saved_cad": 150,
+   "drop_date": "2027-01-01",
+   "model_path": "/model/lens-sigma-70-200mm-f2_8-ii/"
   },
   {
    "id": "ebay-5d0be5fc61",
@@ -245,6 +260,21 @@
    "model_path": null
   },
   {
+   "id": "ebay-90f26ee684",
+   "title": "Ricoh AF Rikenon 50mm f/2 Autofocus Lens Pentax K Mount - Tested & Working",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/860267486079?hash=itemc84bf01b7f%3Ag%3AoHoAAeSwqrxrMBfq&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-ricoh-pentax-k-50mm-f2",
+   "model_name": "Ricoh 50mm f/2 (Pentax K)",
+   "category": "lens",
+   "old_price": 100,
+   "new_price": 70,
+   "pct": 0.3,
+   "saved_cad": 30,
+   "drop_date": "2027-01-01",
+   "model_path": "/model/lens-ricoh-pentax-k-50mm-f2/"
+  },
+  {
    "id": "ebay-b93825d636",
    "title": "Sony 75-300mm f/4.5-5.6 SAL75300 Telephoto Zoom Lens A-Mount Autofocus Tested",
    "dealer": "eBay (Canadian sellers)",
@@ -305,6 +335,21 @@
    "model_path": "/model/camera-nikon-fe/"
   },
   {
+   "id": "ebay-9bb873e486",
+   "title": "Digital Camera Canon PowerShot A3100 IS, Compact Camera 12.1 MP",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/327519688570?hash=item4c41b1d77a%3Ag%3AmLgAAeSw3sNrNzIQ&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-canon-powershota3100",
+   "model_name": "Canon POWERSHOTA3100",
+   "category": "camera",
+   "old_price": 235,
+   "new_price": 175,
+   "pct": 0.255,
+   "saved_cad": 60,
+   "drop_date": "2027-01-01",
+   "model_path": "/model/camera-canon-powershota3100/"
+  },
+  {
    "id": "ebay-34c1748ff7",
    "title": "ISO 1000 Nikon L35 AF PIKAICHI 35mm Film Camera - JAPAN",
    "dealer": "eBay (Canadian sellers)",
@@ -333,51 +378,6 @@
    "saved_cad": 100,
    "drop_date": "2026-12-31",
    "model_path": "/model/lens-rodenstock-50mm-f0_7/"
-  },
-  {
-   "id": "ebay-cdd77b2887",
-   "title": "Schneider-Kreuznach Arriflex-Cine-Xenon 25mm f/1.4 Arri-S Mount Lens 9951698",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/287820783588?hash=item4303749fe4%3Ag%3AeZMAAeSw3EFrMzhf&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": "lens-schneider-25mm-f1_4",
-   "model_name": "Schneider 25mm f/1.4",
-   "category": "lens",
-   "old_price": 399.99,
-   "new_price": 299.99,
-   "pct": 0.25,
-   "saved_cad": 100,
-   "drop_date": "2026-12-31",
-   "model_path": "/model/lens-schneider-25mm-f1_4/"
-  },
-  {
-   "id": "ebay-c66e672097",
-   "title": "Minolta Maxxum HTsi Plus 35mm Film SLR Camera AF 28-80mm Lens Kit Bag Tested",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/257914907347?hash=item3c0ced2ad3%3Ag%3A%7ENwAAeSwzmFqZo-v&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "accessory",
-   "old_price": 119.99,
-   "new_price": 89.99,
-   "pct": 0.25,
-   "saved_cad": 30,
-   "drop_date": "2026-12-30",
-   "model_path": null
-  },
-  {
-   "id": "ebay-350f8eb192",
-   "title": "Pentax PZ-10 35mm SLR Film Camera + Takumar-A 28-80mm Zoom & Camera Film,Working",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/960285072339?hash=itemdf95735bd3%3Ag%3AEzsAAeSwgHtrFyH2&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 79.99,
-   "new_price": 60,
-   "pct": 0.25,
-   "saved_cad": 19.99,
-   "drop_date": "2026-12-28",
-   "model_path": null
   }
  ]
 }
