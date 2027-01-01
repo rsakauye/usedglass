@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T20:20:14+00:00",
+ "run_at": "2027-01-01T20:26:45+00:00",
  "date": "2027-01-01",
  "dealers": {
   "mcbain": {
@@ -17,17 +17,16 @@
   "beauphoto": {
    "count": 365,
    "status": "ok",
-   "seconds": 18.9
+   "seconds": 78.3
   },
   "thecamerastore": {
    "count": 67,
-   "status": "ok",
-   "seconds": 0.4
+   "status": "error - kept previous listings"
   },
   "camtec": {
    "count": 139,
    "status": "ok",
-   "seconds": 3.8
+   "seconds": 3.7
   },
   "plotcamera": {
    "count": 0,
@@ -48,20 +47,22 @@
   "cameracanada": {
    "count": 181,
    "status": "ok",
-   "seconds": 42.7
+   "seconds": 36.9
   },
   "ebay": {
    "count": 3000,
    "status": "ok",
-   "seconds": 38.4
+   "seconds": 40.4
   }
  },
- "errors": {},
+ "errors": {
+  "thecamerastore": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
  "total": 3745,
- "models": 1117,
- "new_today": 45,
- "price_dropped": 11,
- "deals": 148,
+ "models": 1118,
+ "new_today": 3,
+ "price_dropped": 0,
+ "deals": 132,
  "dealer_info": {
   "thecamerastore": {
    "name": "The Camera Store",
@@ -134,8 +135,7 @@
  "feeds": {
   "newprices": {
    "count": 911,
-   "status": "ok",
-   "seconds": 14.4
+   "status": "error - kept previous (HTTPError: HTTP Error 429: Too Many Requests)"
   },
   "fx": {
    "status": "ok",
