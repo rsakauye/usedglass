@@ -1,5 +1,5 @@
 {
- "run_at": "2027-01-01T20:26:45+00:00",
+ "run_at": "2027-01-01T20:47:16+00:00",
  "date": "2027-01-01",
  "dealers": {
   "mcbain": {
@@ -17,7 +17,7 @@
   "beauphoto": {
    "count": 365,
    "status": "ok",
-   "seconds": 78.3
+   "seconds": 20.0
   },
   "thecamerastore": {
    "count": 67,
@@ -47,12 +47,12 @@
   "cameracanada": {
    "count": 181,
    "status": "ok",
-   "seconds": 36.9
+   "seconds": 40.3
   },
   "ebay": {
    "count": 3000,
    "status": "ok",
-   "seconds": 40.4
+   "seconds": 37.5
   }
  },
  "errors": {
@@ -60,7 +60,7 @@
  },
  "total": 3745,
  "models": 1118,
- "new_today": 3,
+ "new_today": 0,
  "price_dropped": 0,
  "deals": 132,
  "dealer_info": {
