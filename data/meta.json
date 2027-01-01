@@ -1,72 +1,67 @@
 {
- "run_at": "2027-01-01T19:13:07+00:00",
+ "run_at": "2027-01-01T20:20:14+00:00",
  "date": "2027-01-01",
  "dealers": {
   "mcbain": {
-   "count": 943,
-   "status": "error - kept previous listings"
+   "count": 0,
+   "status": "paused (site unavailable)"
   },
   "downtowncamera": {
-   "count": 869,
-   "status": "ok",
-   "seconds": 1.0
+   "count": 0,
+   "status": "paused (permission pending)"
   },
   "gosselin": {
-   "count": 346,
-   "status": "ok",
-   "seconds": 3.0
+   "count": 0,
+   "status": "paused (permission pending)"
   },
   "beauphoto": {
    "count": 365,
    "status": "ok",
-   "seconds": 20.7
+   "seconds": 18.9
   },
   "thecamerastore": {
    "count": 67,
    "status": "ok",
-   "seconds": 0.7
+   "seconds": 0.4
   },
   "camtec": {
    "count": 139,
    "status": "ok",
-   "seconds": 3.2
+   "seconds": 3.8
   },
   "plotcamera": {
    "count": 0,
-   "status": "paused (ToS: scrape ban)"
+   "status": "paused (source paused)"
   },
   "cameratraders": {
    "count": 0,
-   "status": "paused (ToS: scrape ban)"
+   "status": "paused (source paused)"
   },
   "maplecamera": {
    "count": 0,
-   "status": "paused (ToS: scrape ban)"
+   "status": "paused (source paused)"
   },
   "cameratrading": {
-   "count": 49,
-   "status": "ok",
-   "seconds": 0.6
+   "count": 0,
+   "status": "paused (permission pending)"
   },
   "cameracanada": {
-   "count": 180,
+   "count": 181,
    "status": "ok",
-   "seconds": 37.0
+   "seconds": 42.7
   },
   "ebay": {
    "count": 3000,
    "status": "ok",
-   "seconds": 39.1
+   "seconds": 38.4
   }
  },
- "errors": {
-  "mcbain": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
- },
- "total": 5948,
- "models": 1855,
- "new_today": 0,
- "price_dropped": 0,
- "deals": 176,
+ "errors": {},
+ "total": 3745,
+ "models": 1117,
+ "new_today": 45,
+ "price_dropped": 11,
+ "deals": 148,
  "dealer_info": {
   "thecamerastore": {
    "name": "The Camera Store",
@@ -76,7 +71,8 @@
   "mcbain": {
    "name": "McBain Camera",
    "city": "Edmonton, AB",
-   "site": "https://www.mcbaincamera.com"
+   "site": "https://www.mcbaincamera.com",
+   "paused": "paused (site unavailable)"
   },
   "beauphoto": {
    "name": "Beau Photo",
@@ -86,12 +82,14 @@
   "downtowncamera": {
    "name": "Downtown Camera",
    "city": "Toronto, ON",
-   "site": "https://downtowncamera.com"
+   "site": "https://downtowncamera.com",
+   "paused": "paused (permission pending)"
   },
   "gosselin": {
    "name": "Gosselin Photo",
    "city": "Quebec",
-   "site": "https://gosselinphoto.ca"
+   "site": "https://gosselinphoto.ca",
+   "paused": "paused (permission pending)"
   },
   "camtec": {
    "name": "Camtec Photo",
@@ -102,24 +100,25 @@
    "name": "Plot Camera",
    "city": "Vancouver, BC",
    "site": "https://www.plotcamera.com",
-   "paused": "paused (ToS: scrape ban)"
+   "paused": "paused (source paused)"
   },
   "cameratraders": {
    "name": "Camera Traders",
    "city": "Victoria, BC",
    "site": "https://www.camera-traders.com",
-   "paused": "paused (ToS: scrape ban)"
+   "paused": "paused (source paused)"
   },
   "maplecamera": {
    "name": "Maple Camera Co.",
    "city": "Scarborough, ON",
    "site": "https://maplecameraco.com",
-   "paused": "paused (ToS: scrape ban)"
+   "paused": "paused (source paused)"
   },
   "cameratrading": {
    "name": "Camera Trading Company",
    "city": "Perth, ON",
-   "site": "https://cameratradingcompany.com"
+   "site": "https://cameratradingcompany.com",
+   "paused": "paused (permission pending)"
   },
   "cameracanada": {
    "name": "Camera Canada",
@@ -136,7 +135,7 @@
   "newprices": {
    "count": 911,
    "status": "ok",
-   "seconds": 20.0
+   "seconds": 14.4
   },
   "fx": {
    "status": "ok",

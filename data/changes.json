@@ -1,6 +1,119 @@
 {
  "date": "2027-01-01",
- "new_today": [],
- "price_dropped": [],
- "removed": 1
+ "new_today": [
+  "ebay-78c61efed4",
+  "ebay-17a87a1d25",
+  "ebay-78703be489",
+  "ebay-8adeaa9457",
+  "ebay-becac1a9d4",
+  "ebay-678ede244b",
+  "ebay-c6c47d4c13",
+  "ebay-771cad9ee1",
+  "ebay-f9cdacefae",
+  "ebay-f4e20fc8d1",
+  "ebay-942f792a47",
+  "ebay-115fb0bb97",
+  "ebay-cc237883cd",
+  "ebay-fb3eb5018b",
+  "ebay-93e883a508",
+  "ebay-16d4a10dd9",
+  "ebay-8ce91aa8e9",
+  "ebay-f140dd39c6",
+  "ebay-9ca965c12b",
+  "ebay-8ed5de7fa6",
+  "ebay-8aa148b352",
+  "ebay-f1f03766dd",
+  "ebay-9d0c823aca",
+  "ebay-ec7e60eb43",
+  "ebay-2e0f378052",
+  "ebay-ba42fe0248",
+  "ebay-42888e7dd2",
+  "ebay-930c8e4edd",
+  "ebay-686a15be0d",
+  "ebay-bae64b5e08",
+  "ebay-ab526a354b",
+  "ebay-772fde22e3",
+  "ebay-581ca7494a",
+  "ebay-2ac2efc446",
+  "ebay-2beb37fe1a",
+  "ebay-09e1bbe807",
+  "ebay-e9201f771c",
+  "ebay-2f250278cc",
+  "ebay-57ed12b233",
+  "ebay-2f6421e32a",
+  "ebay-a33b9de479",
+  "ebay-022ed7c685",
+  "ebay-9922f2a327",
+  "ebay-584aeec5ad",
+  "ebay-702651bdfa"
+ ],
+ "price_dropped": [
+  {
+   "id": "ebay-b150e6bce3",
+   "old": 94.0,
+   "new": 75.2,
+   "pct": 0.2
+  },
+  {
+   "id": "ebay-a282dc7012",
+   "old": 81.0,
+   "new": 64.8,
+   "pct": 0.2
+  },
+  {
+   "id": "ebay-d5e6cd6823",
+   "old": 903.76,
+   "new": 769.89,
+   "pct": 0.148
+  },
+  {
+   "id": "ebay-31c2215bb3",
+   "old": 129.0,
+   "new": 103.2,
+   "pct": 0.2
+  },
+  {
+   "id": "ebay-eb7885c04d",
+   "old": 134.0,
+   "new": 107.2,
+   "pct": 0.2
+  },
+  {
+   "id": "ebay-7640960a36",
+   "old": 235.0,
+   "new": 188.0,
+   "pct": 0.2
+  },
+  {
+   "id": "ebay-251f6ee8d3",
+   "old": 244.0,
+   "new": 195.2,
+   "pct": 0.2
+  },
+  {
+   "id": "ebay-b859b8a331",
+   "old": 168.0,
+   "new": 134.4,
+   "pct": 0.2
+  },
+  {
+   "id": "ebay-bce89c4ad2",
+   "old": 188.99,
+   "new": 169.99,
+   "pct": 0.101
+  },
+  {
+   "id": "ebay-d80f9b89bf",
+   "old": 199.99,
+   "new": 179.99,
+   "pct": 0.1
+  },
+  {
+   "id": "ebay-ae559e9489",
+   "old": 181.99,
+   "new": 162.99,
+   "pct": 0.104
+  }
+ ],
+ "removed": 2255
 }
