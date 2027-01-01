@@ -21,6 +21,14 @@ class NormalizeTests(unittest.TestCase):
         x = L("FUJI X-T10 W/16-50 SILVER")
         self.assertEqual((x["category"], x["model_key"]), ("camera", "camera-fujifilm-xt10"))
 
+    def test_dealer_listing_clears_hosted_photo(self):
+        x = L("Nikon D3200", image="https://dealer.example/photo.jpg")
+        self.assertIsNone(x["image"])
+        y = make_listing("ebay", "eBay", "Nikon D3200", 100, "https://www.ebay.ca/itm/1",
+                         fetched_at="2026-01-01T00:00:00+00:00", source="marketplace",
+                         image="https://i.ebayimg.com/photo.jpg")
+        self.assertEqual(y["image"], "https://i.ebayimg.com/photo.jpg")
+
     def test_lens_basic(self):
         x = L("Nikon NIKKOR Z 24-70mm f/4 S Used Lens")
         self.assertEqual((x["category"], x["brand"], x["mount"]), ("lens", "Nikon", "Nikon Z"))

@@ -1,0 +1,12 @@
+Sitemap: https://www.camtecphoto.com/sitemap.xml
+
+User-agent: SEOkicks
+Disallow: /
+
+User-agent: *
+Disallow: /admin/
+Disallow: /fr/account/
+Disallow: /en/account/
+Disallow: /fr/login
+Disallow: /en/login
+Crawl-delay: 10

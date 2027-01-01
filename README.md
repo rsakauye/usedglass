@@ -50,20 +50,20 @@ your working tree, so leave them out of pull requests (`git checkout -- data` pu
 
 | Dealer | Method | Notes |
 |---|---|---|
-| McBain Camera (Edmonton) | HTML search POST | ~990 items |
-| Downtown Camera (Toronto) | Public Google Sheet CSV linked from their site | ~850 items |
-| Gosselin (Québec) | Shopify `products.json` | ~450 items |
+| McBain Camera (Edmonton) | HTML search POST | **Paused** (site unavailable). Adapter kept. Recheck robots.txt and terms.php before resuming. |
+| Downtown Camera (Toronto) | Public Google Sheet CSV linked from their site | **Paused** (permission pending). Adapter kept. |
+| Gosselin (Québec) | Shopify `products.json` | **Paused** (permission pending). Adapter kept. |
 | Beau Photo (Vancouver) | WooCommerce Store API | ~390 items |
-| Camtec (Montréal) | HTML, honours `Crawl-delay: 10` | ~130 items |
+| Camtec (Montréal) | HTML, 10 s between requests | ~130 items |
 | The Camera Store (Calgary) | Shopify `products.json` | ~90 items |
-| Camera Traders (Victoria) | Shopify `products.json` (`used-equipment`), brand/mount tags used as hints | **Paused** (ToS scrape ban). Adapter kept. |
-| Camera Canada (online, ON) | Server-rendered ASP.NET catalogue: used + open box | ~180 items |
-| Maple Camera Co. (Scarborough) | Shopify `products.json`, used only | **Paused** (ToS scrape ban). Adapter kept. |
-| Camera Trading Company (Perth, ON) | Shopify `products.json`, used/consignment only (new film, chemistry and books skipped) | ~55 items |
-| Plot Camera (Vancouver) | Shopify `products.json`, used only, grade tags | **Paused** (ToS scrape ban). Adapter kept. |
+| Camera Traders (Victoria) | Shopify `products.json` (`used-equipment`), brand/mount tags used as hints | **Paused**. Adapter kept. |
+| Camera Canada (online, ON) | Server-rendered ASP.NET catalogue: used + open box | ~180 items. Paging stops when a page adds no new product IDs. |
+| Maple Camera Co. (Scarborough) | Shopify `products.json`, used only | **Paused**. Adapter kept. |
+| Camera Trading Company (Perth, ON) | Shopify `products.json`, used/consignment only (new film, chemistry and books skipped) | **Paused** (permission pending). Adapter kept. |
+| Plot Camera (Vancouver) | Shopify `products.json`, used only, grade tags | **Paused**. Adapter kept. |
 | eBay (Canadian sellers) | Official Browse API | needs keys |
 
-Polite by design: robots.txt checked, ≥2 s between requests per host (or the site's crawl-delay), identifiable UA `UsedGlassBot`, one run per day, transient errors retried twice with backoff. If a dealer fails, yesterday's listings are kept and flagged stale. Plot Camera, Camera Traders, and Maple Camera Co. are paused in `PAUSED_DEALERS` (`scraper/dealers.py`): the daily run records `paused (ToS: scrape ban)` and does not fetch them or treat that as an error. Their names stay in the dealer registry for older listings. Remove an id from that set to fetch it again. Source notes for every non-eBay dealer are in `docs/dealer-sources.md`. Downtown Camera's Google Sheet is fetched with the robots check on.
+Polite by design: robots.txt checked, ≥2 s between requests per host (10 s for Camtec), identifiable UA `UsedGlassBot`, one run per day, transient errors retried twice with backoff. TLS verification stays on. If a dealer fails, yesterday's listings are kept only while the last successful fetch is within 3 days, and the site shows that date. Paused dealers in `PAUSED_DEALERS` (`scraper/dealers.py`) are recorded with a status that starts with `paused` and are not treated as scrape errors. Their names stay in the dealer registry, and a home-page link may remain. Remove an id from that set to fetch it again. Source notes for every non-eBay dealer are in `docs/dealer-sources.md`.
 
 Not scraped (checked Oct 2026): **Henry's** and **Kerrisdale Cameras** render used inventory client-side
 (Henry's Dynamics 365 Commerce, Kerrisdale's Dakis embed), so they would need a headless browser; **Vistek** and
@@ -71,7 +71,7 @@ Not scraped (checked Oct 2026): **Henry's** and **Kerrisdale Cameras** render us
 
 ### Scrape-failure alerts
 After every run, `python -m scraper.alert` reads `data/meta.json`. If any dealer errored, returned 0 listings, or
-fell below 40% of its previous count, it opens (or updates and comments on) a single issue labelled
+fell below 40% of its previous count, or fell more than 25% versus 14 days earlier, it opens (or updates and comments on) a single issue labelled
 `scrape-alert`; when every feed is healthy again it comments and closes that issue. Uses the workflow's
 `GITHUB_TOKEN` (`issues: write`); without a token it only prints the report.
 

@@ -1,0 +1,63 @@
+name: Monthly source check
+
+# Fetches only each dealer's public robots.txt and terms page, plus the Canon,
+# Fujifilm and Nikon promo pages and their robots.txt. Does not scrape listings.
+on:
+  schedule:
+    - cron: "0 15 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Compare robots.txt and terms pages with saved copies
+        id: check
+        env:
+          SOURCECHECK_OUT: sourcecheck.json
+        run: python -m scraper.sourcecheck
+        continue-on-error: true
+
+      - name: Open or update a review issue when pages change
+        if: steps.check.outcome == 'failure'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request
+          report = json.loads(open("sourcecheck.json").read())
+          repo = os.environ["GITHUB_REPOSITORY"]
+          token = os.environ["GITHUB_TOKEN"]
+          marker = "<!-- usedglass-sourcecheck -->"
+          title = "Monthly source check: robots.txt or terms page changed"
+          body = marker + "\n" + report["report"] + "\n\nThis issue is for review. The check fetched only robots.txt and the terms or promo page. Terms text is not stored in the repository."
+          def api(method, path, payload=None):
+              req = urllib.request.Request(
+                  "https://api.github.com" + path,
+                  data=None if payload is None else json.dumps(payload).encode(),
+                  method=method,
+                  headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json",
+                           "User-Agent": "usedglass-sourcecheck"},
+              )
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  raw = resp.read()
+                  return json.loads(raw) if raw else None
+          issues = api("GET", f"/repos/{repo}/issues?state=open&per_page=50") or []
+          existing = next((i for i in issues if marker in (i.get("body") or "") and "pull_request" not in i), None)
+          if existing:
+              api("PATCH", f"/repos/{repo}/issues/{existing['number']}", {"body": body, "title": title})
+              api("POST", f"/repos/{repo}/issues/{existing['number']}/comments", {"body": report["report"]})
+          else:
+              api("POST", f"/repos/{repo}/issues", {"title": title, "body": body})
+          PY

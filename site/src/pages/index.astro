@@ -84,7 +84,7 @@ const nDealers = dealers.length;
         <td class="d-cell">${esc(r[1])}${r[12] ? `<div class="muted">${esc(r[12])}</div>` : ''}</td>
         <td class="d-cell">${r[4] ? esc(r[4]) : '<span class="muted">Not graded</span>'}</td>
         <td class="d-cell price">${money(r[6])}${r[11] > r[6] ? `<div class="muted"><s>${money(r[11])}</s></div>` : ''}</td>
-        <td class="d-cell muted">${asOf(r[9])}</td></tr>`).join('');
+        <td class="d-cell muted">${asOf(r[9])}${r[14] ? ' · older data' : ''}</td></tr>`).join('');
       window.ugRel && window.ugRel($('results'));
       window.ugSaveSync && window.ugSaveSync($('results'));
       $('more').hidden = out.length <= shown;

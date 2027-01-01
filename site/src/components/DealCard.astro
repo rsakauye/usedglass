@@ -16,7 +16,7 @@ const { d, headline = false } = Astro.props;
     {d.deal_score != null && <div style="margin:.2rem 0"><ScoreBadge score={d.deal_score} why={d.score_why} basis={d.score_basis} /></div>}
     <div class="muted">
       {d.model_key && <a href={modelUrl(d.model_key)}>Compare all {d.model_name} listings</a>}
-      {d.model_key && ' · '}as of {asOf(d.fetched_at)}
+      {d.model_key && ' · '}as of {asOf(d.last_ok_fetch || d.fetched_at)}
     </div>
   </div>
 )}

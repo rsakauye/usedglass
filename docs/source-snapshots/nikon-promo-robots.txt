@@ -1,0 +1,13 @@
+User-Agent: *
+Disallow: /cart*
+Disallow: /account*
+Disallow: /checkout*
+Disallow: /thank-you*
+Disallow: /login-authentication
+Disallow: /login-callback
+Disallow: /content/terms-and-conditions-of-sale
+Disallow: /content/terms-of-use
+Disallow: */s/*
+Disallow: */learn-and-explore/s/*
+
+Sitemap: https://en.nikon.ca/google/sitemap.xml

@@ -24,14 +24,18 @@ DEALERS = {
     "cameracanada": {"name": "Camera Canada", "city": "Ontario (online)", "site": "https://www.cameracanada.com"},
     "ebay": {"name": "eBay (Canadian sellers)", "city": "Canada", "site": "https://www.ebay.ca"},
 }
-# Terms forbid scraping. Adapters and DEALERS entries stay: drop a line here to
-# resume the daily fetch, and historical listings still resolve a display name.
+# Adapters and DEALERS entries stay: drop a line here to resume the daily fetch,
+# and historical listings still resolve a display name. A plain home-page link may remain.
 # The status string is written to meta.json. It must start with "paused" so
 # scraper.alert does not treat the skip as a scrape failure.
 PAUSED_DEALERS = {
-    "plotcamera": "paused (ToS: scrape ban)",
-    "cameratraders": "paused (ToS: scrape ban)",
-    "maplecamera": "paused (ToS: scrape ban)",
+    "plotcamera": "paused (source paused)",
+    "cameratraders": "paused (source paused)",
+    "maplecamera": "paused (source paused)",
+    "gosselin": "paused (permission pending)",
+    "cameratrading": "paused (permission pending)",
+    "downtowncamera": "paused (permission pending)",
+    "mcbain": "paused (site unavailable)",
 }
 
 
@@ -73,7 +77,6 @@ def _shopify(dealer_id: str, base: str, collection: str | None, now: str, max_pa
                 continue
             v = (p.get("variants") or [{}])[0]
             body = re.sub(r"<[^>]+>", " ", p.get("body_html") or "")[:600]
-            img = (p.get("images") or [{}])[0].get("src") if p.get("images") else None
             tags = p.get("tags", [])
             if isinstance(tags, str):
                 tags = [t.strip() for t in tags.split(",")]
@@ -95,7 +98,7 @@ def _shopify(dealer_id: str, base: str, collection: str | None, now: str, max_pa
                 sku=str(v.get("id") or p["id"]), in_stock=v.get("available", True),
                 condition_hint=cond_tags + " " + (v.get("title") or "") + " " + body,
                 category_hint=p.get("product_type", "") if type_hint else "", brand_hint=brand_hint, mount_hint=mount_hint,
-                fetched_at=now, image=img))
+                fetched_at=now, image=None))
         if len(prods) < 250:
             break
     return out
@@ -148,6 +151,7 @@ def cameracanada(now: str) -> list[dict]:
         for page in range(1, 41):
             h = fetch(f"{base}/products/index.aspx?cat=263&sort=1&subcat={subcat}&whichpage={page}").decode("utf-8", "ignore")
             blocks = h.split("<div class='catalog-product-item'>")[1:]
+            new_ids = 0
             for b in blocks:
                 t = re.search(r'productTitle">([^<]+)', b)
                 href = re.search(r'href="(/products/productDetail\.aspx\?pid=[^"]+)"', b)
@@ -160,14 +164,15 @@ def cameracanada(now: str) -> list[dict]:
                 if not price or pid in seen:
                     continue
                 seen.add(pid)
+                new_ids += 1
                 title = re.sub(r"(?i)^cameracanada\s+", "", html.unescape(t.group(1)).strip())
                 brand = re.search(r'productBrand">([^<]+)', b)
-                img = re.search(r'class="xproduct-short-image" src="([^"]+)"', b)
                 out.append(make_listing("cameracanada", DEALERS["cameracanada"]["name"], title, price, base + href.group(1).replace(" ", "%20"),
                                         sku=pid, in_stock="out of stock" not in b, condition_hint=hint,
                                         brand_hint=brand.group(1).strip() if brand and brand.group(1).strip().lower() != "cameracanada" else "",
-                                        fetched_at=now, image=("https:" + img.group(1)) if img and img.group(1).startswith("//") else None))
-            if len(blocks) < 12:
+                                        fetched_at=now, image=None))
+            # Stop when a page adds no new product IDs (repeat or empty catalogue page).
+            if new_ids == 0 or len(blocks) < 12:
                 break
     return out
 
@@ -187,9 +192,8 @@ def mcbain(now: str) -> list[dict]:
         if sku in seen:
             continue
         seen.add(sku)
-        img = imgs.get(sku)
         out.append(make_listing("mcbain", DEALERS["mcbain"]["name"], m.group(3), m.group(4), base + m.group(1),
-                                sku=sku, fetched_at=now, image=(base + img) if img and not img.startswith("http") else img))
+                                sku=sku, fetched_at=now, image=None))
     return out
 
 
@@ -225,12 +229,11 @@ def beauphoto(now: str) -> list[dict]:
             pr = p.get("prices") or {}
             price = int(pr["price"]) / (10 ** pr.get("currency_minor_unit", 2)) if pr.get("price") else None
             desc = re.sub("<[^>]+>", " ", p.get("short_description") or "")[:400]  # long description has warranty boilerplate
-            img = (p.get("images") or [{}])[0].get("src") if p.get("images") else None
             out.append(make_listing("beauphoto", DEALERS["beauphoto"]["name"], html.unescape(p["name"]), price,
                                     p["permalink"], sku=str(p["id"]), in_stock=p.get("is_in_stock", True),
                                     condition_hint=desc,
                                     category_hint=" ".join(c["name"] for c in p.get("categories", [])),
-                                    fetched_at=now, image=img))
+                                    fetched_at=now, image=None))
         if len(prods) < 100:
             break
         page += 1
@@ -249,13 +252,12 @@ def camtec(now: str) -> list[dict]:
         prices = re.findall(r'<span class="bold">\$([\d,\.]+)</span>', block) or re.findall(r"\$([\d,]+\.\d\d)", block)
         if not prices:
             continue
-        img = re.search(r'<img src="([^"]+)"', block)
         desc = re.sub(r"<[^>]+>", " ", block)
         loc = re.search(r"Available at ([^<,]+)", block)
         sku = re.search(r'<p class="bold">([^<]+)</p>', block)
         out.append(make_listing("camtec", DEALERS["camtec"]["name"], m.group(2), prices[-1], m.group(1),
                                 sku=m.group(1), fetched_at=now, condition_hint=desc[:600],
-                                image=img.group(1) if img else None,
+                                image=None,
                                 location=loc.group(1).strip() if loc else None))
     return out
 
