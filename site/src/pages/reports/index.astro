@@ -12,7 +12,7 @@ const reports = getReports();
       {reports.map((r) => (
         <a class="card rcard" href={u(`reports/${r.slug}/`)}>
           <h2>{r.title}</h2>
-          <p class="muted">{r.totals.listings} listings · {r.totals.models} models · {r.totals.dealers} dealers</p>
+          <p class="muted">Peak {r.totals.listings} listings on one day · {r.totals.models} models{r.totals.dealers ? ` · ${r.totals.dealers} dealers` : ''}</p>
           <p class="muted">Data: {r.fromLabel} to {r.toLabel}{r.complete ? '' : ' (month in progress, updated daily)'}</p>
         </a>
       ))}
