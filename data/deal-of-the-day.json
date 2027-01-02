@@ -1520,5 +1520,33 @@
   "is_new": false,
   "fetched_at": "2027-01-01T20:47:16+00:00",
   "date": "2027-01-01"
+ },
+ {
+  "type": "listing",
+  "id": "ebay-cc8d698f04",
+  "title": "Canon PowerShot ELPH 135 Digital Camera – 16MP – 8x Optical Zoom",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/880246387533?hash=itemccf2c5f34d%3Ag%3AcGUAAeSwpClrNBDu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 149.99,
+  "comp_median": 289.0,
+  "comps": 101,
+  "model_key": "camera-canon-powershotelph",
+  "model_name": "Canon POWERSHOTELPH",
+  "condition": null,
+  "reasons": [
+   "48% below the median of 101 comparable listings",
+   "price dropped 25% (was $200)"
+  ],
+  "score": 73.1,
+  "is_new": false,
+  "deal_score": 100,
+  "score_why": [
+   "48% below the median of 101 comparable listings",
+   "28% of the new price ($529); used ones this age typically sell around 75%",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2027-01-02T06:25:22+00:00",
+  "date": "2027-01-02"
  }
 ]

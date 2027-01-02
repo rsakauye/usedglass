@@ -1,6 +1,6 @@
 {
- "run_at": "2027-01-01T20:47:16+00:00",
- "date": "2027-01-01",
+ "run_at": "2027-01-02T06:25:22+00:00",
+ "date": "2027-01-02",
  "dealers": {
   "mcbain": {
    "count": 0,
@@ -17,7 +17,7 @@
   "beauphoto": {
    "count": 365,
    "status": "ok",
-   "seconds": 20.0
+   "seconds": 22.1
   },
   "thecamerastore": {
    "count": 67,
@@ -26,7 +26,7 @@
   "camtec": {
    "count": 139,
    "status": "ok",
-   "seconds": 3.7
+   "seconds": 3.0
   },
   "plotcamera": {
    "count": 0,
@@ -45,24 +45,24 @@
    "status": "paused (permission pending)"
   },
   "cameracanada": {
-   "count": 181,
+   "count": 180,
    "status": "ok",
-   "seconds": 40.3
+   "seconds": 34.1
   },
   "ebay": {
    "count": 3000,
    "status": "ok",
-   "seconds": 37.5
+   "seconds": 38.2
   }
  },
  "errors": {
   "thecamerastore": "HTTPError: HTTP Error 429: Too Many Requests"
  },
- "total": 3745,
- "models": 1118,
- "new_today": 0,
- "price_dropped": 0,
- "deals": 132,
+ "total": 3744,
+ "models": 1116,
+ "new_today": 59,
+ "price_dropped": 19,
+ "deals": 131,
  "dealer_info": {
   "thecamerastore": {
    "name": "The Camera Store",

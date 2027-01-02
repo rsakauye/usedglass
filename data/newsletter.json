@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "note": "Data hook for the weekly Kit broadcast; regenerated daily.",
  "fx": {
   "USD": {
@@ -46,7 +46,7 @@
    "url": "https://www.ebay.com/itm/800387827859?_skw=Leica+Q3&hash=itemba5ad50893:g:P-MAAeSwmaVqYIll",
    "price": 30.51,
    "currency": "USD",
-   "as_of": "2027-01-01T20:47:16+00:00",
+   "as_of": "2027-01-02T06:25:22+00:00",
    "rate": 1.4434,
    "goods_cad": 44.04,
    "ship_cad": 9.31,
@@ -70,7 +70,7 @@
    "url": "https://www.ebay.com/itm/800874525846?_skw=Nikon+Z9&hash=itemba77d77496:g:yCoAAeSww~1q6swq",
    "price": 25.19,
    "currency": "USD",
-   "as_of": "2027-01-01T20:47:16+00:00",
+   "as_of": "2027-01-02T06:25:22+00:00",
    "rate": 1.4434,
    "goods_cad": 36.36,
    "ship_cad": 9.31,
@@ -94,7 +94,7 @@
    "url": "https://www.ebay.com/itm/801094918108?_skw=Canon+EOS+R5+Mark+II&hash=itemba84fa5fdc:g:micAAeSwPihrM1Mn",
    "price": 26.46,
    "currency": "USD",
-   "as_of": "2027-01-01T20:47:16+00:00",
+   "as_of": "2027-01-02T06:25:22+00:00",
    "rate": 1.4434,
    "goods_cad": 38.19,
    "ship_cad": 11.07,
@@ -118,7 +118,7 @@
    "url": "https://www.ebay.com/itm/387903320595?_skw=Sony+A7S+III&hash=item5a50d6f213:g:U~kAAeSwB9ZqzUGW",
    "price": 11.0,
    "currency": "USD",
-   "as_of": "2027-01-01T20:47:16+00:00",
+   "as_of": "2027-01-02T06:25:22+00:00",
    "rate": 1.4434,
    "goods_cad": 15.88,
    "ship_cad": 0.0,
@@ -142,7 +142,7 @@
    "url": "https://www.ebay.com/itm/236170303986?_skw=Sony+A7R+V&hash=item36fcd8d9f2:g:GAEAAOSw2Itk3B4o",
    "price": 38.0,
    "currency": "USD",
-   "as_of": "2027-01-01T20:47:16+00:00",
+   "as_of": "2027-01-02T06:25:22+00:00",
    "rate": 1.4434,
    "goods_cad": 54.85,
    "ship_cad": 15.34,
@@ -185,6 +185,19 @@
    "model_name": "Canon AE1"
   },
   {
+   "title": "Canon PowerShot ELPH 135 Digital Camera – 16MP – 8x Optical Zoom",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/880246387533?hash=itemccf2c5f34d%3Ag%3AcGUAAeSwpClrNBDu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 149.99,
+   "deal_score": 100,
+   "score_why": [
+    "48% below the median of 101 comparable listings",
+    "28% of the new price ($529); used ones this age typically sell around 75%",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "model_name": "Canon POWERSHOTELPH"
+  },
+  {
    "title": "Nikon COOLPIX P520 18.1MP DSLR-Styled Digital Ultrazoom Bridge Camera",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/366897416440?hash=item556cca48f8%3Ag%3A4WwAAeSw2wZrKZyh&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
@@ -215,7 +228,7 @@
    "price_cad": 100.0,
    "deal_score": 100,
    "score_why": [
-    "50% below the median of 20 comparable listings",
+    "50% below the median of 21 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "model_name": "Pentax MESUPER"
@@ -245,23 +258,10 @@
    "model_name": "Nikon 35mm (Nikon F)"
   },
   {
-   "title": "LCD ISSUE Canon PowerShot ELPH SD750 7.1MP Digital Camera Silver 3x Zoom Tested",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/880216304732?hash=itemccf0faec5c%3Ag%3AX1wAAeSw7plrJHN%7E&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 150.0,
-   "deal_score": 100,
-   "score_why": [
-    "48% below the median of 101 comparable listings",
-    "28% of the new price ($529); used ones this age typically sell around 75%",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "model_name": "Canon POWERSHOTELPH"
-  },
-  {
    "title": "Canon AE-1 35mm SLR Film Camera Osawa MC 28-80mm F3.5-4.5 Macro Lens Parts Repai",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/287829241303?hash=item4303f5add7%3Ag%3A8sAAAeSwyIlrGkSo&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 130.18,
+   "price_cad": 130.17,
    "deal_score": 100,
    "score_why": [
     "48% below the median of 50 comparable listings",
@@ -273,7 +273,7 @@
    "title": "LEICA LEITZ M3 RANGEFINDER CAMERA BODY DS 10150 IGEMO CAMERA EARLY #747181 MINT-",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/900175523200?hash=itemd196a46d80%3Ag%3ApUEAAeSwpIxrGCjH&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 2741.31,
+   "price_cad": 2741.12,
    "deal_score": 100,
    "score_why": [
     "52% below the median of 5 comparable listings",

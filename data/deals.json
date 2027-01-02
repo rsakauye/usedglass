@@ -1,22 +1,32 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T20:47:16+00:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:25:22+00:00",
  "deal_of_the_day": {
-  "type": "currency_gap",
-  "id": "gap-camera-nikon-z9-eBay US seller",
-  "title": "Nikon Z9 from eBay US seller (US)",
-  "dealer": "eBay US seller",
-  "url": "https://www.ebay.com/itm/800874525846?_skw=Nikon+Z9&hash=itemba77d77496:g:yCoAAeSww~1q6swq",
-  "price_cad": 72.95,
-  "model_key": "camera-nikon-z9",
-  "model_name": "Nikon Z9",
+  "type": "listing",
+  "id": "ebay-cc8d698f04",
+  "title": "Canon PowerShot ELPH 135 Digital Camera – 16MP – 8x Optical Zoom",
+  "dealer": "eBay (Canadian sellers)",
+  "url": "https://www.ebay.ca/itm/880246387533?hash=itemccf2c5f34d%3Ag%3AcGUAAeSwpClrNBDu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+  "price_cad": 149.99,
+  "comp_median": 289.0,
+  "comps": 101,
+  "model_key": "camera-canon-powershotelph",
+  "model_name": "Canon POWERSHOTELPH",
+  "condition": null,
   "reasons": [
-   "estimated landed cost $73 vs $6,999 at The Camera Store (estimate: shipping, brokerage and GST included; HST provinces pay more)"
+   "48% below the median of 101 comparable listings",
+   "price dropped 25% (was $200)"
   ],
-  "score": 0,
-  "deal_score": null,
+  "score": 73.1,
   "is_new": false,
-  "fetched_at": "2027-01-01T20:47:16+00:00"
+  "deal_score": 100,
+  "score_why": [
+   "48% below the median of 101 comparable listings",
+   "28% of the new price ($529); used ones this age typically sell around 75%",
+   "no release-date or successor data for this model yet, so the score uses price history only"
+  ],
+  "score_basis": "history only (no model metadata yet)",
+  "fetched_at": "2027-01-02T06:25:22+00:00"
  },
  "deals": [
   {
@@ -34,7 +44,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -51,7 +61,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -68,7 +78,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -85,7 +95,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -102,7 +112,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -119,7 +129,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -136,7 +146,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -153,7 +163,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -170,7 +180,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "currency_gap",
@@ -187,7 +197,7 @@
    "score": 0,
    "deal_score": null,
    "is_new": false,
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -212,7 +222,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -237,7 +247,34 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-cc8d698f04",
+   "title": "Canon PowerShot ELPH 135 Digital Camera – 16MP – 8x Optical Zoom",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/880246387533?hash=itemccf2c5f34d%3Ag%3AcGUAAeSwpClrNBDu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 149.99,
+   "comp_median": 289.0,
+   "comps": 101,
+   "model_key": "camera-canon-powershotelph",
+   "model_name": "Canon POWERSHOTELPH",
+   "condition": null,
+   "reasons": [
+    "48% below the median of 101 comparable listings",
+    "price dropped 25% (was $200)"
+   ],
+   "score": 73.1,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "48% below the median of 101 comparable listings",
+    "28% of the new price ($529); used ones this age typically sell around 75%",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -262,7 +299,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -287,7 +324,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -297,22 +334,22 @@
    "url": "https://www.ebay.ca/itm/960344500882?hash=itemdf98fe2a92%3Ag%3AgJ4AAeSwkHlrLD21&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
    "price_cad": 100.0,
    "comp_median": 200.0,
-   "comps": 20,
+   "comps": 21,
    "model_key": "camera-pentax-mesuper",
    "model_name": "Pentax MESUPER",
    "condition": null,
    "reasons": [
-    "50% below the median of 20 comparable listings"
+    "50% below the median of 21 comparable listings"
    ],
    "score": 60.0,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
-    "50% below the median of 20 comparable listings",
+    "50% below the median of 21 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -337,7 +374,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -362,33 +399,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-a2ebbb15ae",
-   "title": "LCD ISSUE Canon PowerShot ELPH SD750 7.1MP Digital Camera Silver 3x Zoom Tested",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/880216304732?hash=itemccf0faec5c%3Ag%3AX1wAAeSw7plrJHN%7E&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 150.0,
-   "comp_median": 289.0,
-   "comps": 101,
-   "model_key": "camera-canon-powershotelph",
-   "model_name": "Canon POWERSHOTELPH",
-   "condition": null,
-   "reasons": [
-    "48% below the median of 101 comparable listings"
-   ],
-   "score": 58.1,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "48% below the median of 101 comparable listings",
-    "28% of the new price ($529); used ones this age typically sell around 75%",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -396,7 +407,7 @@
    "title": "Canon AE-1 35mm SLR Film Camera Osawa MC 28-80mm F3.5-4.5 Macro Lens Parts Repai",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/287829241303?hash=item4303f5add7%3Ag%3A8sAAAeSwyIlrGkSo&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 130.18,
+   "price_cad": 130.17,
    "comp_median": 249.49,
    "comps": 50,
    "model_key": "camera-canon-ae1",
@@ -413,7 +424,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -421,7 +432,7 @@
    "title": "LEICA LEITZ M3 RANGEFINDER CAMERA BODY DS 10150 IGEMO CAMERA EARLY #747181 MINT-",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/900175523200?hash=itemd196a46d80%3Ag%3ApUEAAeSwpIxrGCjH&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 2741.31,
+   "price_cad": 2741.12,
    "comp_median": 5734.02,
    "comps": 5,
    "model_key": "camera-leica-m3",
@@ -438,7 +449,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -463,7 +474,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -488,7 +499,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -513,7 +524,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -538,7 +549,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -546,7 +557,7 @@
    "title": "Light Lens Lab 35mm f2 8-Element V.1 Black Paint Leica-M Mount Lens",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/820347312823?hash=itembf00829ab7%3Ag%3AuTEAAeSwYj1q9fI2&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 1121.12,
+   "price_cad": 1121.04,
    "comp_median": 2150.0,
    "comps": 5,
    "model_key": "lens-leica-leica-m-35mm-f2",
@@ -563,7 +574,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -571,7 +582,7 @@
    "title": "Canon AE-1 35mm Film SLR Camera w/ 50mm F1.8 Lens - TESTED - WORKING",
    "dealer": "eBay (Canadian sellers)",
    "url": "https://www.ebay.ca/itm/940159565795?hash=itemdae5e07fe3%3Ag%3A6U8AAeSwRkVrGxbi&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 144.59,
+   "price_cad": 144.58,
    "comp_median": 249.49,
    "comps": 50,
    "model_key": "camera-canon-ae1",
@@ -588,7 +599,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -598,22 +609,22 @@
    "url": "https://www.ebay.ca/itm/327482459509?hash=item4c3f79c575%3Ag%3AFBgAAeSwkddrC1o4&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
    "price_cad": 116.99,
    "comp_median": 200.0,
-   "comps": 20,
+   "comps": 21,
    "model_key": "camera-pentax-mesuper",
    "model_name": "Pentax MESUPER",
    "condition": "Good",
    "reasons": [
-    "42% below the median of 20 comparable listings"
+    "42% below the median of 21 comparable listings"
    ],
    "score": 51.5,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
-    "42% below the median of 20 comparable listings",
+    "42% below the median of 21 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -638,7 +649,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -663,7 +674,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -688,7 +699,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -713,32 +724,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-f09a0ef1b1",
-   "title": "Canon EOS Rebel XSi - body only",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/117576372866?hash=item1b60191282%3Ag%3AW0IAAeSwFVBrKIve&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 79.0,
-   "comp_median": 125.0,
-   "comps": 12,
-   "model_key": "camera-canon-rebelxsi",
-   "model_name": "Canon REBELXSI",
-   "condition": null,
-   "reasons": [
-    "37% below the median of 12 comparable listings"
-   ],
-   "score": 46.8,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "37% below the median of 12 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -763,7 +749,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -788,7 +774,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -813,7 +799,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -838,7 +824,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -863,7 +849,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -888,7 +874,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -913,7 +899,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -938,7 +924,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -963,7 +949,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -988,7 +974,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1013,33 +999,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-cc8d698f04",
-   "title": "Canon PowerShot ELPH 135 Digital Camera – 16MP – 8x Optical Zoom",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/880246387533?hash=itemccf2c5f34d%3Ag%3AcGUAAeSwpClrNBDu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 199.99,
-   "comp_median": 289.0,
-   "comps": 101,
-   "model_key": "camera-canon-powershotelph",
-   "model_name": "Canon POWERSHOTELPH",
-   "condition": null,
-   "reasons": [
-    "31% below the median of 101 comparable listings"
-   ],
-   "score": 40.8,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "31% below the median of 101 comparable listings",
-    "38% of the new price ($529); used ones this age typically sell around 75%",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1064,7 +1024,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1089,7 +1049,32 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-5f73442b25",
+   "title": "LEICA M4-2 M42 EARLY# CANADA LEITZ WETZLAR SCRIPT RARE CAMERA BODY +BOX SERVICED",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/287727636425?hash=item42fde74fc9%3Ag%3Ayb0AAeSwkPFqRrmx&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 4621.57,
+   "comp_median": 7250.0,
+   "comps": 3,
+   "model_key": "camera-leica-m4",
+   "model_name": "Leica M4",
+   "condition": null,
+   "reasons": [
+    "36% below the median of 3 comparable listings"
+   ],
+   "score": 39.3,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "36% below the median of 3 comparable listings",
+    "looks like a kit or a different version, so it is only compared with similar listings"
+   ],
+   "score_basis": "history only (bundle or version mismatch)",
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1114,32 +1099,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-5f73442b25",
-   "title": "LEICA M4-2 M42 EARLY# CANADA LEITZ WETZLAR SCRIPT RARE CAMERA BODY +BOX SERVICED",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/287727636425?hash=item42fde74fc9%3Ag%3Ayb0AAeSwkPFqRrmx&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 4621.89,
-   "comp_median": 7250.0,
-   "comps": 3,
-   "model_key": "camera-leica-m4",
-   "model_name": "Leica M4",
-   "condition": null,
-   "reasons": [
-    "36% below the median of 3 comparable listings"
-   ],
-   "score": 39.2,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "36% below the median of 3 comparable listings",
-    "looks like a kit or a different version, so it is only compared with similar listings"
-   ],
-   "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1164,7 +1124,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1190,7 +1150,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1215,7 +1175,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1240,7 +1200,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1265,7 +1225,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1290,7 +1250,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1315,7 +1275,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1340,7 +1300,32 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-74de2c41a7",
+   "title": "Canon EOS 5D Mark II 21.1MP Full Frame Digital Camera 103762 Shutter Count",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/237287818936?hash=item373f74c6b8%3Ag%3AoY0AAeSwUG5rN-QX&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 399.99,
+   "comp_median": 539.5,
+   "comps": 12,
+   "model_key": "camera-canon-5d-ii",
+   "model_name": "Canon 5D II",
+   "condition": null,
+   "reasons": [
+    "26% below the median of 12 comparable listings"
+   ],
+   "score": 35.9,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "26% below the median of 12 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1365,7 +1350,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1390,7 +1375,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1415,7 +1400,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1440,7 +1425,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1465,32 +1450,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-d2af10f1dc",
-   "title": "Canon EOS Rebel T4i 18.0MP Digital SLR DSLR Camera",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/377701711735?hash=item57f0c6bf77%3Ag%3Ah20AAeSwHA5rEi6r&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 149.5,
-   "comp_median": 201.19,
-   "comps": 8,
-   "model_key": "camera-canon-rebelt4i",
-   "model_name": "Canon REBELT4I",
-   "condition": null,
-   "reasons": [
-    "26% below the median of 8 comparable listings"
-   ],
-   "score": 33.7,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "26% below the median of 8 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1515,7 +1475,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1540,32 +1500,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-a76e885413",
-   "title": "Canon FD 28mm f/2.8 S.C. Wide-Angle MF Lens w/ Caps – Tested",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/940150249160?hash=itemdae55256c8%3Ag%3AJX4AAeSw2hdrFfA4&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 115.66,
-   "comp_median": 156.67,
-   "comps": 5,
-   "model_key": "lens-canon-canon-fd-28mm-f2_8",
-   "model_name": "Canon 28mm f/2.8 (Canon FD)",
-   "condition": null,
-   "reasons": [
-    "26% below the median of 5 comparable listings"
-   ],
-   "score": 31.2,
-   "is_new": false,
-   "deal_score": 100,
-   "score_why": [
-    "26% below the median of 5 comparable listings",
-    "no release-date or successor data for this model yet, so the score uses price history only"
-   ],
-   "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1575,22 +1510,47 @@
    "url": "https://www.ebay.ca/itm/138028936367?hash=item20232a6caf%3Ag%3AOIEAAeSwhmBrLXxQ&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
    "price_cad": 599.99,
    "comp_median": 800.0,
-   "comps": 6,
+   "comps": 7,
    "model_key": "lens-nikon-nikon-f-24-70mm-f2_8-afs",
    "model_name": "Nikon 24-70mm f/2.8 AFS (Nikon F)",
    "condition": null,
    "reasons": [
-    "25% below the median of 6 comparable listings"
+    "25% below the median of 7 comparable listings"
    ],
-   "score": 31.0,
+   "score": 32.0,
    "is_new": false,
    "deal_score": 100,
    "score_why": [
-    "25% below the median of 6 comparable listings",
+    "25% below the median of 7 comparable listings",
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-a76e885413",
+   "title": "Canon FD 28mm f/2.8 S.C. Wide-Angle MF Lens w/ Caps – Tested",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/940150249160?hash=itemdae55256c8%3Ag%3AJX4AAeSw2hdrFfA4&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 115.65,
+   "comp_median": 155.45,
+   "comps": 6,
+   "model_key": "lens-canon-canon-fd-28mm-f2_8",
+   "model_name": "Canon 28mm f/2.8 (Canon FD)",
+   "condition": null,
+   "reasons": [
+    "26% below the median of 6 comparable listings"
+   ],
+   "score": 31.6,
+   "is_new": false,
+   "deal_score": 100,
+   "score_why": [
+    "26% below the median of 6 comparable listings",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1615,7 +1575,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1641,7 +1601,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1667,7 +1627,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1692,7 +1652,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1717,7 +1677,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1744,7 +1704,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1771,7 +1731,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1798,7 +1758,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1823,7 +1783,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1850,7 +1810,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1877,7 +1837,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1904,7 +1864,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1931,7 +1891,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1957,7 +1917,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -1983,7 +1943,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2009,7 +1969,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2035,7 +1995,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2061,7 +2021,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2087,7 +2047,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2113,7 +2073,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2139,33 +2099,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
-  },
-  {
-   "type": "listing",
-   "id": "ebay-c07bcaaf2f",
-   "title": "Minolta X-370 35mm SLR Film Camera w/ Minolta MD 50mm 1:2 lens",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/227651295791?hash=item3501131a2f%3Ag%3A7VEAAeSwUnNrFurL&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "price_cad": 64.72,
-   "comp_median": 119.99,
-   "comps": 3,
-   "model_key": "camera-minolta-x370",
-   "model_name": "Minolta X370",
-   "condition": null,
-   "reasons": [
-    "46% below the median of 3 comparable listings"
-   ],
-   "score": 49.1,
-   "is_new": false,
-   "deal_score": 98,
-   "score_why": [
-    "46% below the median of 3 comparable listings",
-    "the lowest price we've recorded for this model in 90 days",
-    "looks like a kit or a different version, so it is only compared with similar listings"
-   ],
-   "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2191,7 +2125,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2217,7 +2151,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2243,7 +2177,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2269,7 +2203,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2295,7 +2229,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2321,7 +2255,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2347,7 +2281,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2373,7 +2307,7 @@
     "looks like a kit or a different version, so it is only compared with similar listings"
    ],
    "score_basis": "history only (bundle or version mismatch)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2399,7 +2333,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2424,7 +2358,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2450,7 +2384,7 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   },
   {
    "type": "listing",
@@ -2476,7 +2410,86 @@
     "no release-date or successor data for this model yet, so the score uses price history only"
    ],
    "score_basis": "history only (no model metadata yet)",
-   "fetched_at": "2027-01-01T20:47:16+00:00"
+   "fetched_at": "2027-01-02T06:25:22+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "camtec-ad6d807ea9",
+   "title": "Nikon ED AF-S VR NIKKOR 70-200mm f/2.8 G - A",
+   "dealer": "Camtec Photo",
+   "url": "https://www.camtecphoto.com/en/product/nikon-ed-af-s-vr-nikkor-70-200mm-f28-g-a",
+   "price_cad": 545.0,
+   "comp_median": 736.52,
+   "comps": 4,
+   "model_key": "lens-nikon-nikon-f-70-200mm-f2_8-afs_stab",
+   "model_name": "Nikon 70-200mm f/2.8 AFS STAB (Nikon F)",
+   "condition": "Excellent",
+   "reasons": [
+    "26% below the median of 4 comparable listings"
+   ],
+   "score": 30.0,
+   "is_new": false,
+   "deal_score": 98,
+   "score_why": [
+    "26% below the median of 4 comparable listings",
+    "the lowest price we've recorded for this model in 90 days",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-02T06:25:22+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-2337897964",
+   "title": "Canon FD 200mm f/4 S.S.C Lens",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/198849730527?hash=item2e4c5e17df%3Ag%3ApnUAAeSwiydrFdJd&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 60.0,
+   "comp_median": 79.99,
+   "comps": 3,
+   "model_key": "lens-canon-canon-fd-200mm-f4",
+   "model_name": "Canon 200mm f/4 (Canon FD)",
+   "condition": null,
+   "reasons": [
+    "25% below the median of 3 comparable listings"
+   ],
+   "score": 28.0,
+   "is_new": false,
+   "deal_score": 98,
+   "score_why": [
+    "25% below the median of 3 comparable listings",
+    "the lowest price we've recorded for this model in 90 days",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-02T06:25:22+00:00"
+  },
+  {
+   "type": "listing",
+   "id": "ebay-2bb84a1256",
+   "title": "Sigma 85mm f/1.4 DG HSM | Art - E-mount (for Sony) - Good",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/801086315626?hash=itemba84771c6a%3Ag%3AitUAAeSwTKdq%7E1T6&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "price_cad": 629.0,
+   "comp_median": 824.5,
+   "comps": 18,
+   "model_key": "lens-sigma-sony-e-85mm-f1_4-art",
+   "model_name": "Sigma 85mm f/1.4 ART (Sony E)",
+   "condition": "Good",
+   "reasons": [
+    "24% below the median of 18 comparable listings"
+   ],
+   "score": 33.7,
+   "is_new": false,
+   "deal_score": 97,
+   "score_why": [
+    "24% below the median of 18 comparable listings",
+    "the lowest price we've recorded for this model in 90 days",
+    "43% of the new price ($1,450); used ones this age typically sell around 75%",
+    "no release-date or successor data for this model yet, so the score uses price history only"
+   ],
+   "score_basis": "history only (no model metadata yet)",
+   "fetched_at": "2027-01-02T06:25:22+00:00"
   }
  ],
  "rules": {

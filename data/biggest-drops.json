@@ -1,39 +1,9 @@
 {
- "week_start": "2026-12-25",
- "week_end": "2027-01-01",
- "generated_at": "2027-01-01T20:47:16+00:00",
+ "week_start": "2026-12-26",
+ "week_end": "2027-01-02",
+ "generated_at": "2027-01-02T06:25:22+00:00",
  "count": 25,
  "items": [
-  {
-   "id": "ebay-c61d6fd242",
-   "title": "Konica Mermaid Big Mini Waterproof Camera 35 F3.5",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/840258175979?hash=itemc3a34a43eb%3Ag%3AfQgAAeSwgOBrNEDA&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 169,
-   "new_price": 99,
-   "pct": 0.414,
-   "saved_cad": 70,
-   "drop_date": "2026-12-31",
-   "model_path": null
-  },
-  {
-   "id": "ebay-8056130f50",
-   "title": "Olympus IS-20 DLX 35mm Panorama Film Camera 28-110mm Aspherical Lens",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/960282163331?hash=itemdf9546f883%3Ag%3A-VcAAeSw%7E9lrFg-B&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 99.9,
-   "new_price": 60,
-   "pct": 0.399,
-   "saved_cad": 39.9,
-   "drop_date": "2026-12-28",
-   "model_path": null
-  },
   {
    "id": "ebay-25be746ba7",
    "title": "Canon FD 100mm f/2.8 S.S.C. Portrait Prime Lens Breech Lock Japan + Canon Caps",
@@ -185,21 +155,6 @@
    "model_path": null
   },
   {
-   "id": "ebay-a6cf63c2b4",
-   "title": "Sony Cyber-shot DSC-S650 7.2MP Digital Camera, Silver, 3X Optical Zoom",
-   "dealer": "eBay (Canadian sellers)",
-   "url": "https://www.ebay.ca/itm/960300546906?hash=itemdf965f7b5a%3Ag%3Ac0EAAeSwl8NrHGDU&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
-   "model_key": null,
-   "model_name": null,
-   "category": "camera",
-   "old_price": 125,
-   "new_price": 85,
-   "pct": 0.32,
-   "saved_cad": 40,
-   "drop_date": "2026-12-28",
-   "model_path": null
-  },
-  {
    "id": "ebay-9f9f58dbc4",
    "title": "Canon AT-1 Macro Camera Kit - Angle Finder + Sima 100mm Soft Focus Lens + Extras",
    "dealer": "eBay (Canadian sellers)",
@@ -273,6 +228,21 @@
    "saved_cad": 30,
    "drop_date": "2027-01-01",
    "model_path": "/model/lens-ricoh-pentax-k-50mm-f2/"
+  },
+  {
+   "id": "ebay-dfcc60cacb",
+   "title": "USED PANASONIC LUMIX FZ10 LEICA DIGITAL CAMERA SILVER DMC-FZ10PP-S EVERYTHING",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/257911580544?hash=item3c0cba6780%3Ag%3AN3YAAeSwz19rKyO8&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": null,
+   "model_name": null,
+   "category": "camera",
+   "old_price": 114.88,
+   "new_price": 81,
+   "pct": 0.295,
+   "saved_cad": 33.88,
+   "drop_date": "2027-01-02",
+   "model_path": null
   },
   {
    "id": "ebay-b93825d636",
@@ -378,6 +348,36 @@
    "saved_cad": 100,
    "drop_date": "2026-12-31",
    "model_path": "/model/lens-rodenstock-50mm-f0_7/"
+  },
+  {
+   "id": "ebay-cdd77b2887",
+   "title": "Schneider-Kreuznach Arriflex-Cine-Xenon 25mm f/1.4 Arri-S Mount Lens 9951698",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/287820783588?hash=item4303749fe4%3Ag%3AeZMAAeSw3EFrMzhf&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "lens-schneider-25mm-f1_4",
+   "model_name": "Schneider 25mm f/1.4",
+   "category": "lens",
+   "old_price": 399.99,
+   "new_price": 299.99,
+   "pct": 0.25,
+   "saved_cad": 100,
+   "drop_date": "2026-12-31",
+   "model_path": "/model/lens-schneider-25mm-f1_4/"
+  },
+  {
+   "id": "ebay-cc8d698f04",
+   "title": "Canon PowerShot ELPH 135 Digital Camera – 16MP – 8x Optical Zoom",
+   "dealer": "eBay (Canadian sellers)",
+   "url": "https://www.ebay.ca/itm/880246387533?hash=itemccf2c5f34d%3Ag%3AcGUAAeSwpClrNBDu&mkevt=1&mkcid=1&mkrid=706-53473-19255-0&campid=5339231596&customid=&toolid=10049",
+   "model_key": "camera-canon-powershotelph",
+   "model_name": "Canon POWERSHOTELPH",
+   "category": "camera",
+   "old_price": 199.99,
+   "new_price": 149.99,
+   "pct": 0.25,
+   "saved_cad": 50,
+   "drop_date": "2027-01-02",
+   "model_path": "/model/camera-canon-powershotelph/"
   }
  ]
 }
